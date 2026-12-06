@@ -5,8 +5,8 @@
   "content_type": "irl",
   "created_at_epoch": 1796571659,
   "created_at": "2026-12-06T15:40:59Z",
-  "updated_at": "2026-12-06T15:51:27Z",
-  "updated_at_epoch": 1796572287,
+  "updated_at": "2026-12-06T16:00:00Z",
+  "updated_at_epoch": 1796572800,
   "expires_at_epoch": 1796658059,
   "state": "analyzing",
   "message": "",
@@ -21,10 +21,10 @@
     },
     "faces": {
       "name": "Faces",
-      "state": "running",
-      "message": "IRL faces analysis running",
-      "updated_at": "2026-12-06T15:51:27Z",
-      "percent": 10
+      "state": "ready",
+      "message": "faces assets uploaded; waiting for scene",
+      "updated_at": "2026-12-06T16:00:00Z",
+      "percent": 100
     }
   },
   "selected_files": [
