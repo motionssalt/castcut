@@ -1,0 +1,1562 @@
+{
+  "version": 1,
+  "job_id": "job-1796571659460-z0hd",
+  "source_kind": "magnet",
+  "torrent_name": "The Vampire Diaries (2009) S01-S08 (1080p BluRay x265 10bit EAC3 5.1 Celdra)",
+  "infohash": "F0252590C63A016044875D4223AC66EC412CC203",
+  "file_count": 221,
+  "total_bytes": 332715574468,
+  "files": [
+    {
+      "index": 1,
+      "path": "The Vampire Diaries (2009) S01/Featurettes/A New Breed of Vampires.mkv",
+      "length": 167501333,
+      "is_video": true
+    },
+    {
+      "index": 2,
+      "path": "The Vampire Diaries (2009) S01/Featurettes/A Second Bite - Gag Reel.mkv",
+      "length": 17109497,
+      "is_video": true
+    },
+    {
+      "index": 3,
+      "path": "The Vampire Diaries (2009) S01/Featurettes/Deleted Scenes.mkv",
+      "length": 43216089,
+      "is_video": true
+    },
+    {
+      "index": 4,
+      "path": "The Vampire Diaries (2009) S01/Featurettes/Into Mystic Falls.mkv",
+      "length": 385833176,
+      "is_video": true
+    },
+    {
+      "index": 5,
+      "path": "The Vampire Diaries (2009) S01/Featurettes/The Vampire Diaries - A Darker Truth.mkv",
+      "length": 285838904,
+      "is_video": true
+    },
+    {
+      "index": 6,
+      "path": "The Vampire Diaries (2009) S01/Featurettes/Vampires 101.mkv",
+      "length": 80929110,
+      "is_video": true
+    },
+    {
+      "index": 7,
+      "path": "The Vampire Diaries (2009) S01/Featurettes/When Vampires Don't Suck!.mkv",
+      "length": 294421226,
+      "is_video": true
+    },
+    {
+      "index": 8,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E01 - Pilot (1080p BluRay x265 Celdra).mkv",
+      "length": 1960491595,
+      "is_video": true
+    },
+    {
+      "index": 9,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E02 - The Night of the Comet (1080p BluRay x265 Celdra).mkv",
+      "length": 1893807246,
+      "is_video": true
+    },
+    {
+      "index": 10,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E03 - Friday Night Bites (1080p BluRay x265 Celdra).mkv",
+      "length": 1900058697,
+      "is_video": true
+    },
+    {
+      "index": 11,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E04 - Family Ties (1080p BluRay x265 Celdra).mkv",
+      "length": 1905715166,
+      "is_video": true
+    },
+    {
+      "index": 12,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E05 - You're Undead to Me (1080p BluRay x265 Celdra).mkv",
+      "length": 1887135534,
+      "is_video": true
+    },
+    {
+      "index": 13,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E06 - Lost Girls (1080p BluRay x265 Celdra).mkv",
+      "length": 1884621866,
+      "is_video": true
+    },
+    {
+      "index": 14,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E07 - Haunted (1080p BluRay x265 Celdra).mkv",
+      "length": 1863735606,
+      "is_video": true
+    },
+    {
+      "index": 15,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E08 - 162 Candles (1080p BluRay x265 Celdra).mkv",
+      "length": 1899023416,
+      "is_video": true
+    },
+    {
+      "index": 16,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E09 - History Repeating (1080p BluRay x265 Celdra).mkv",
+      "length": 1903693437,
+      "is_video": true
+    },
+    {
+      "index": 17,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E10 - The Turning Point (1080p BluRay x265 Celdra).mkv",
+      "length": 1801430845,
+      "is_video": true
+    },
+    {
+      "index": 18,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E11 - Bloodlines (1080p BluRay x265 Celdra).mkv",
+      "length": 1884952127,
+      "is_video": true
+    },
+    {
+      "index": 19,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E12 - Unpleasantville (1080p BluRay x265 Celdra).mkv",
+      "length": 1879137351,
+      "is_video": true
+    },
+    {
+      "index": 20,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E13 - Children of the Damned (1080p BluRay x265 Celdra).mkv",
+      "length": 1901757063,
+      "is_video": true
+    },
+    {
+      "index": 21,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E14 - Fool Me Once (1080p BluRay x265 Celdra).mkv",
+      "length": 1881973996,
+      "is_video": true
+    },
+    {
+      "index": 22,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E15 - A Few Good Men (1080p BluRay x265 Celdra).mkv",
+      "length": 1904745799,
+      "is_video": true
+    },
+    {
+      "index": 23,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E16 - There Goes the Neighborhood (1080p BluRay x265 Celdra).mkv",
+      "length": 1852069371,
+      "is_video": true
+    },
+    {
+      "index": 24,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E17 - Let the Right One In (1080p BluRay x265 Celdra).mkv",
+      "length": 1887527840,
+      "is_video": true
+    },
+    {
+      "index": 25,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E18 - Under Control (1080p BluRay x265 Celdra).mkv",
+      "length": 1901214771,
+      "is_video": true
+    },
+    {
+      "index": 26,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E19 - Miss Mystic Falls (1080p BluRay x265 Celdra).mkv",
+      "length": 1895960890,
+      "is_video": true
+    },
+    {
+      "index": 27,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E20 - Blood Brothers (1080p BluRay x265 Celdra).mkv",
+      "length": 1902482091,
+      "is_video": true
+    },
+    {
+      "index": 28,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E21 - Isobel (1080p BluRay x265 Celdra).mkv",
+      "length": 1903838839,
+      "is_video": true
+    },
+    {
+      "index": 29,
+      "path": "The Vampire Diaries (2009) S01/The Vampire Diaries (2009) - S01E22 - Founder's Day (1080p BluRay x265 Celdra).mkv",
+      "length": 1878671301,
+      "is_video": true
+    },
+    {
+      "index": 30,
+      "path": "The Vampire Diaries (2009) S02/Featurettes/Building the Beasts.mkv",
+      "length": 128327530,
+      "is_video": true
+    },
+    {
+      "index": 31,
+      "path": "The Vampire Diaries (2009) S02/Featurettes/Deleted Scenes.mkv",
+      "length": 55752380,
+      "is_video": true
+    },
+    {
+      "index": 32,
+      "path": "The Vampire Diaries (2009) S02/Featurettes/Her Own Worst Enemy... Elena, Katherine and Nina.mkv",
+      "length": 178634472,
+      "is_video": true
+    },
+    {
+      "index": 33,
+      "path": "The Vampire Diaries (2009) S02/Featurettes/Howling At the Moon.mkv",
+      "length": 109030248,
+      "is_video": true
+    },
+    {
+      "index": 34,
+      "path": "The Vampire Diaries (2009) S02/Featurettes/Second Bite - Gag Reel.mkv",
+      "length": 10544652,
+      "is_video": true
+    },
+    {
+      "index": 35,
+      "path": "The Vampire Diaries (2009) S02/Featurettes/The Myth and the Mystery.mkv",
+      "length": 80161481,
+      "is_video": true
+    },
+    {
+      "index": 36,
+      "path": "The Vampire Diaries (2009) S02/Featurettes/The Perfect Love Triangle - Vampires, Werewolves, Witches.mkv",
+      "length": 175369671,
+      "is_video": true
+    },
+    {
+      "index": 37,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E01 - The Return (1080p BluRay x265 Celdra).mkv",
+      "length": 1872610013,
+      "is_video": true
+    },
+    {
+      "index": 38,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E02 - Brave New World (1080p BluRay x265 Celdra).mkv",
+      "length": 1898267207,
+      "is_video": true
+    },
+    {
+      "index": 39,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E03 - Bad Moon Rising (1080p BluRay x265 Celdra).mkv",
+      "length": 1886656132,
+      "is_video": true
+    },
+    {
+      "index": 40,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E04 - Memory Lane (1080p BluRay x265 Celdra).mkv",
+      "length": 1898433827,
+      "is_video": true
+    },
+    {
+      "index": 41,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E05 - Kill or Be Killed (1080p BluRay x265 Celdra).mkv",
+      "length": 1866569544,
+      "is_video": true
+    },
+    {
+      "index": 42,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E06 - Plan B (1080p BluRay x265 Celdra).mkv",
+      "length": 1887784840,
+      "is_video": true
+    },
+    {
+      "index": 43,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E07 - Masquerade (1080p BluRay x265 Celdra).mkv",
+      "length": 1956357115,
+      "is_video": true
+    },
+    {
+      "index": 44,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E08 - Rose (1080p BluRay x265 Celdra).mkv",
+      "length": 1894637544,
+      "is_video": true
+    },
+    {
+      "index": 45,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E09 - Katerina (1080p BluRay x265 Celdra).mkv",
+      "length": 1900003092,
+      "is_video": true
+    },
+    {
+      "index": 46,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E10 - The Sacrifice (1080p BluRay x265 Celdra).mkv",
+      "length": 1863196713,
+      "is_video": true
+    },
+    {
+      "index": 47,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E11 - By the Light of the Moon (1080p BluRay x265 Celdra).mkv",
+      "length": 1884460088,
+      "is_video": true
+    },
+    {
+      "index": 48,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E12 - The Descent (1080p BluRay x265 Celdra).mkv",
+      "length": 1892418226,
+      "is_video": true
+    },
+    {
+      "index": 49,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E13 - Daddy Issues (1080p BluRay x265 Celdra).mkv",
+      "length": 1898881434,
+      "is_video": true
+    },
+    {
+      "index": 50,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E14 - Crying Wolf (1080p BluRay x265 Celdra).mkv",
+      "length": 1872548593,
+      "is_video": true
+    },
+    {
+      "index": 51,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E15 - The Dinner Party (1080p BluRay x265 Celdra).mkv",
+      "length": 1900559237,
+      "is_video": true
+    },
+    {
+      "index": 52,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E16 - The House Guest (1080p BluRay x265 Celdra).mkv",
+      "length": 1835677299,
+      "is_video": true
+    },
+    {
+      "index": 53,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E17 - Know Thy Enemy (1080p BluRay x265 Celdra).mkv",
+      "length": 1890166003,
+      "is_video": true
+    },
+    {
+      "index": 54,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E18 - The Last Dance (1080p BluRay x265 Celdra).mkv",
+      "length": 1875760427,
+      "is_video": true
+    },
+    {
+      "index": 55,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E19 - Klaus (1080p BluRay x265 Celdra).mkv",
+      "length": 1893794683,
+      "is_video": true
+    },
+    {
+      "index": 56,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E20 - The Last Day (1080p BluRay x265 Celdra).mkv",
+      "length": 1882067279,
+      "is_video": true
+    },
+    {
+      "index": 57,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E21 - The Sun Also Rises (1080p BluRay x265 Celdra).mkv",
+      "length": 1893546133,
+      "is_video": true
+    },
+    {
+      "index": 58,
+      "path": "The Vampire Diaries (2009) S02/The Vampire Diaries (2009) - S02E22 - As I Lay Dying (1080p BluRay x265 Celdra).mkv",
+      "length": 1886577711,
+      "is_video": true
+    },
+    {
+      "index": 59,
+      "path": "The Vampire Diaries (2009) S03/Featurettes/Deleted Scenes.mkv",
+      "length": 37225179,
+      "is_video": true
+    },
+    {
+      "index": 60,
+      "path": "The Vampire Diaries (2009) S03/Featurettes/Favorite Scenes.mkv",
+      "length": 226421423,
+      "is_video": true
+    },
+    {
+      "index": 61,
+      "path": "The Vampire Diaries (2009) S03/Featurettes/Second Bite - Gag Reel.mkv",
+      "length": 43489628,
+      "is_video": true
+    },
+    {
+      "index": 62,
+      "path": "The Vampire Diaries (2009) S03/Featurettes/Stefan's Descent Into Darkness.mkv",
+      "length": 128084552,
+      "is_video": true
+    },
+    {
+      "index": 63,
+      "path": "The Vampire Diaries (2009) S03/Featurettes/The Original Vampires - The Beginning.mkv",
+      "length": 323608505,
+      "is_video": true
+    },
+    {
+      "index": 64,
+      "path": "The Vampire Diaries (2009) S03/Featurettes/The Producer's Pages.mkv",
+      "length": 402311770,
+      "is_video": true
+    },
+    {
+      "index": 65,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E01 - The Birthday (1080p BluRay x265 Celdra).mkv",
+      "length": 1863979604,
+      "is_video": true
+    },
+    {
+      "index": 66,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E02 - The Hybrid (1080p BluRay x265 Celdra).mkv",
+      "length": 1835342139,
+      "is_video": true
+    },
+    {
+      "index": 67,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E03 - The End of the Affair (1080p BluRay x265 Celdra).mkv",
+      "length": 1888208206,
+      "is_video": true
+    },
+    {
+      "index": 68,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E04 - Disturbing Behavior (1080p BluRay x265 Celdra).mkv",
+      "length": 1843804009,
+      "is_video": true
+    },
+    {
+      "index": 69,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E05 - The Reckoning (1080p BluRay x265 Celdra).mkv",
+      "length": 1885844257,
+      "is_video": true
+    },
+    {
+      "index": 70,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E06 - Smells Like Teen Spirit (1080p BluRay x265 Celdra).mkv",
+      "length": 1871516153,
+      "is_video": true
+    },
+    {
+      "index": 71,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E07 - Ghost World (1080p BluRay x265 Celdra).mkv",
+      "length": 1891590094,
+      "is_video": true
+    },
+    {
+      "index": 72,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E08 - Ordinary People (1080p BluRay x265 Celdra).mkv",
+      "length": 1892864902,
+      "is_video": true
+    },
+    {
+      "index": 73,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E09 - Homecoming (1080p BluRay x265 Celdra).mkv",
+      "length": 1862454769,
+      "is_video": true
+    },
+    {
+      "index": 74,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E10 - The New Deal (1080p BluRay x265 Celdra).mkv",
+      "length": 1893014394,
+      "is_video": true
+    },
+    {
+      "index": 75,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E11 - Our Town (1080p BluRay x265 Celdra).mkv",
+      "length": 1896725536,
+      "is_video": true
+    },
+    {
+      "index": 76,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E12 - The Ties That Bind (1080p BluRay x265 Celdra).mkv",
+      "length": 1889779010,
+      "is_video": true
+    },
+    {
+      "index": 77,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E13 - Bringing Out the Dead (1080p BluRay x265 Celdra).mkv",
+      "length": 1892038307,
+      "is_video": true
+    },
+    {
+      "index": 78,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E14 - Dangerous Liaisons (1080p BluRay x265 Celdra).mkv",
+      "length": 1890240873,
+      "is_video": true
+    },
+    {
+      "index": 79,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E15 - All My Children (1080p BluRay x265 Celdra).mkv",
+      "length": 1890552950,
+      "is_video": true
+    },
+    {
+      "index": 80,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E16 - 1912 (1080p BluRay x265 Celdra).mkv",
+      "length": 1843870348,
+      "is_video": true
+    },
+    {
+      "index": 81,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E17 - Break On Through (1080p BluRay x265 Celdra).mkv",
+      "length": 1888414104,
+      "is_video": true
+    },
+    {
+      "index": 82,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E18 - The Murder of One (1080p BluRay x265 Celdra).mkv",
+      "length": 1835906754,
+      "is_video": true
+    },
+    {
+      "index": 83,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E19 - Heart of Darkness (1080p BluRay x265 Celdra).mkv",
+      "length": 1880668331,
+      "is_video": true
+    },
+    {
+      "index": 84,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E20 - Do Not Go Gentle (1080p BluRay x265 Celdra).mkv",
+      "length": 1886895888,
+      "is_video": true
+    },
+    {
+      "index": 85,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E21 - Before Sunset (1080p BluRay x265 Celdra).mkv",
+      "length": 1875191564,
+      "is_video": true
+    },
+    {
+      "index": 86,
+      "path": "The Vampire Diaries (2009) S03/The Vampire Diaries (2009) - S03E22 - The Departed (1080p BluRay x265 Celdra).mkv",
+      "length": 1884820924,
+      "is_video": true
+    },
+    {
+      "index": 87,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/Blood, Boys, and Bad Behavior -  Becoming a Vampire.mkv",
+      "length": 71755362,
+      "is_video": true
+    },
+    {
+      "index": 88,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/Creating Sila`s Island.mkv",
+      "length": 99213999,
+      "is_video": true
+    },
+    {
+      "index": 89,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/Deleted Scenes.mkv",
+      "length": 181685742,
+      "is_video": true
+    },
+    {
+      "index": 90,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/Fan Gallery.mkv",
+      "length": 1081112,
+      "is_video": true
+    },
+    {
+      "index": 91,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/Inking the Brotherhood - The Hunter's Mark.mkv",
+      "length": 82246109,
+      "is_video": true
+    },
+    {
+      "index": 92,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/Second Bite - Gag Reel.mkv",
+      "length": 36531003,
+      "is_video": true
+    },
+    {
+      "index": 93,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/The Evolution of Elena Gilbert.mkv",
+      "length": 105402842,
+      "is_video": true
+    },
+    {
+      "index": 94,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/The Impact of a Single Show - The Vampire Diaries.mkv",
+      "length": 24543835,
+      "is_video": true
+    },
+    {
+      "index": 95,
+      "path": "The Vampire Diaries (2009) S04/Featurettes/The Vampires Diaries - The Ultimate Prop Master.mkv",
+      "length": 83973155,
+      "is_video": true
+    },
+    {
+      "index": 96,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E01 - Growing Pains (1080p BluRay x265 Celdra).mkv",
+      "length": 1894602320,
+      "is_video": true
+    },
+    {
+      "index": 97,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E02 - Memorial (1080p BluRay x265 Celdra).mkv",
+      "length": 1888206695,
+      "is_video": true
+    },
+    {
+      "index": 98,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E03 - The Rager (1080p BluRay x265 Celdra).mkv",
+      "length": 1894379854,
+      "is_video": true
+    },
+    {
+      "index": 99,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E04 - The Five (1080p BluRay x265 Celdra).mkv",
+      "length": 1903043138,
+      "is_video": true
+    },
+    {
+      "index": 100,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E05 - The Killer (1080p BluRay x265 Celdra).mkv",
+      "length": 1905472722,
+      "is_video": true
+    },
+    {
+      "index": 101,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E06 - We All Go a Little Mad Sometimes (1080p BluRay x265 Celdra).mkv",
+      "length": 1888366436,
+      "is_video": true
+    },
+    {
+      "index": 102,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E07 - My Brother’s Keeper (1080p BluRay x265 Celdra).mkv",
+      "length": 1902195609,
+      "is_video": true
+    },
+    {
+      "index": 103,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E08 - We’ll Always Have Bourbon Street (1080p BluRay x265 Celdra).mkv",
+      "length": 1902343711,
+      "is_video": true
+    },
+    {
+      "index": 104,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E09 - O Come, All Ye Faithful (1080p BluRay x265 Celdra).mkv",
+      "length": 1897726782,
+      "is_video": true
+    },
+    {
+      "index": 105,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E10 - After School Special (1080p BluRay x265 Celdra).mkv",
+      "length": 1897108979,
+      "is_video": true
+    },
+    {
+      "index": 106,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E11 - Catch Me If You Can (1080p BluRay x265 Celdra).mkv",
+      "length": 1882769865,
+      "is_video": true
+    },
+    {
+      "index": 107,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E12 - A View to a Kill (1080p BluRay x265 Celdra).mkv",
+      "length": 1892597904,
+      "is_video": true
+    },
+    {
+      "index": 108,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E13 - Into the Wild (1080p BluRay x265 Celdra).mkv",
+      "length": 1898867289,
+      "is_video": true
+    },
+    {
+      "index": 109,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E14 - Down the Rabbit Hole (1080p BluRay x265 Celdra).mkv",
+      "length": 1890426161,
+      "is_video": true
+    },
+    {
+      "index": 110,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E15 - Stand by Me (1080p BluRay x265 Celdra).mkv",
+      "length": 1895472858,
+      "is_video": true
+    },
+    {
+      "index": 111,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E16 - Bring It On (1080p BluRay x265 Celdra).mkv",
+      "length": 1900930048,
+      "is_video": true
+    },
+    {
+      "index": 112,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E17 - Because the Night (1080p BluRay x265 Celdra).mkv",
+      "length": 1850652083,
+      "is_video": true
+    },
+    {
+      "index": 113,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E18 - American Gothic (1080p BluRay x265 Celdra).mkv",
+      "length": 1901286152,
+      "is_video": true
+    },
+    {
+      "index": 114,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E19 - Pictures of You (1080p BluRay x265 Celdra).mkv",
+      "length": 1899517499,
+      "is_video": true
+    },
+    {
+      "index": 115,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E20 - The Originals (1080p BluRay x265 Celdra).mkv",
+      "length": 1898242196,
+      "is_video": true
+    },
+    {
+      "index": 116,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E21 - She's Come Undone (1080p BluRay x265 Celdra).mkv",
+      "length": 1882802835,
+      "is_video": true
+    },
+    {
+      "index": 117,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E22 - The Walking Dead (1080p BluRay x265 Celdra).mkv",
+      "length": 1900801885,
+      "is_video": true
+    },
+    {
+      "index": 118,
+      "path": "The Vampire Diaries (2009) S04/The Vampire Diaries (2009) - S04E23 - Graduation (1080p BluRay x265 Celdra).mkv",
+      "length": 1904305994,
+      "is_video": true
+    },
+    {
+      "index": 119,
+      "path": "The Vampire Diaries (2009) S05/Featurettes/2013 Comic-Con Panel.mkv",
+      "length": 974125123,
+      "is_video": true
+    },
+    {
+      "index": 120,
+      "path": "The Vampire Diaries (2009) S05/Featurettes/A Day in the Afterlife.mkv",
+      "length": 155121402,
+      "is_video": true
+    },
+    {
+      "index": 121,
+      "path": "The Vampire Diaries (2009) S05/Featurettes/Deleted Scenes.mkv",
+      "length": 104820878,
+      "is_video": true
+    },
+    {
+      "index": 122,
+      "path": "The Vampire Diaries (2009) S05/Featurettes/I Know What You Did... In the Last 100 Episodes.mkv",
+      "length": 165112955,
+      "is_video": true
+    },
+    {
+      "index": 123,
+      "path": "The Vampire Diaries (2009) S05/Featurettes/Second Bite - Gag Reel.mkv",
+      "length": 60351213,
+      "is_video": true
+    },
+    {
+      "index": 124,
+      "path": "The Vampire Diaries (2009) S05/Featurettes/To the Other Side and Back.mkv",
+      "length": 116173387,
+      "is_video": true
+    },
+    {
+      "index": 125,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E01 - I Know What You Did Last Summer (1080p BluRay x265 Celdra).mkv",
+      "length": 1911887568,
+      "is_video": true
+    },
+    {
+      "index": 126,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E02 - True Lies (1080p BluRay x265 Celdra).mkv",
+      "length": 1914103932,
+      "is_video": true
+    },
+    {
+      "index": 127,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E03 - Original Sin (1080p BluRay x265 Celdra).mkv",
+      "length": 1904538859,
+      "is_video": true
+    },
+    {
+      "index": 128,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E04 - For Whom the Bell Tolls (1080p BluRay x265 Celdra).mkv",
+      "length": 1909970358,
+      "is_video": true
+    },
+    {
+      "index": 129,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E05 - Monster's Ball (1080p BluRay x265 Celdra).mkv",
+      "length": 1913641791,
+      "is_video": true
+    },
+    {
+      "index": 130,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E06 - Handle with Care (1080p BluRay x265 Celdra).mkv",
+      "length": 1893253710,
+      "is_video": true
+    },
+    {
+      "index": 131,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E07 - Death and the Maiden (1080p BluRay x265 Celdra).mkv",
+      "length": 1914069517,
+      "is_video": true
+    },
+    {
+      "index": 132,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E08 - Dead Man on Campus (1080p BluRay x265 Celdra).mkv",
+      "length": 1909132039,
+      "is_video": true
+    },
+    {
+      "index": 133,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E09 - The Cell (1080p BluRay x265 Celdra).mkv",
+      "length": 1904586262,
+      "is_video": true
+    },
+    {
+      "index": 134,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E10 - Fifty Shades of Grayson (1080p BluRay x265 Celdra).mkv",
+      "length": 1916221384,
+      "is_video": true
+    },
+    {
+      "index": 135,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E11 - 500 Years of Solitude (1080p BluRay x265 Celdra).mkv",
+      "length": 1906380223,
+      "is_video": true
+    },
+    {
+      "index": 136,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E12 - The Devil Inside (1080p BluRay x265 Celdra).mkv",
+      "length": 1910167970,
+      "is_video": true
+    },
+    {
+      "index": 137,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E13 - Total Eclipse of the Heart (1080p BluRay x265 Celdra).mkv",
+      "length": 1919725278,
+      "is_video": true
+    },
+    {
+      "index": 138,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E14 - No Exit (1080p BluRay x265 Celdra).mkv",
+      "length": 1913939674,
+      "is_video": true
+    },
+    {
+      "index": 139,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E15 - Gone Girl (1080p BluRay x265 Celdra).mkv",
+      "length": 1908325590,
+      "is_video": true
+    },
+    {
+      "index": 140,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E16 - While You Were Sleeping (1080p BluRay x265 Celdra).mkv",
+      "length": 1915702968,
+      "is_video": true
+    },
+    {
+      "index": 141,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E17 - Rescue Me (1080p BluRay x265 Celdra).mkv",
+      "length": 1898292809,
+      "is_video": true
+    },
+    {
+      "index": 142,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E18 - Resident Evil (1080p BluRay x265 Celdra).mkv",
+      "length": 1904838599,
+      "is_video": true
+    },
+    {
+      "index": 143,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E19 - Man on Fire (1080p BluRay x265 Celdra).mkv",
+      "length": 1868509741,
+      "is_video": true
+    },
+    {
+      "index": 144,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E20 - What Lies Beneath (1080p BluRay x265 Celdra).mkv",
+      "length": 1866123942,
+      "is_video": true
+    },
+    {
+      "index": 145,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E21 - Promised Land (1080p BluRay x265 Celdra).mkv",
+      "length": 1855528323,
+      "is_video": true
+    },
+    {
+      "index": 146,
+      "path": "The Vampire Diaries (2009) S05/The Vampire Diaries (2009) - S05E22 - Home (1080p BluRay x265 Celdra).mkv",
+      "length": 1906207780,
+      "is_video": true
+    },
+    {
+      "index": 147,
+      "path": "The Vampire Diaries (2009) S06/Featurettes/Best. Reactions. Ever.mkv",
+      "length": 65283866,
+      "is_video": true
+    },
+    {
+      "index": 148,
+      "path": "The Vampire Diaries (2009) S06/Featurettes/Come Visit Georgia PSA.mkv",
+      "length": 54156318,
+      "is_video": true
+    },
+    {
+      "index": 149,
+      "path": "The Vampire Diaries (2009) S06/Featurettes/Comic-Con Panel 2014.mkv",
+      "length": 765523281,
+      "is_video": true
+    },
+    {
+      "index": 150,
+      "path": "The Vampire Diaries (2009) S06/Featurettes/Deleted Scenes.mkv",
+      "length": 185083160,
+      "is_video": true
+    },
+    {
+      "index": 151,
+      "path": "The Vampire Diaries (2009) S06/Featurettes/Good Bite and Good Luck.mkv",
+      "length": 174433917,
+      "is_video": true
+    },
+    {
+      "index": 152,
+      "path": "The Vampire Diaries (2009) S06/Featurettes/Second Bite - Gag Reel.mkv",
+      "length": 73641893,
+      "is_video": true
+    },
+    {
+      "index": 153,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E01 - I'll Remember (1080p BluRay x265 Celdra).mkv",
+      "length": 1920542711,
+      "is_video": true
+    },
+    {
+      "index": 154,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E02 - Yellow Ledbetter (1080p BluRay x265 Celdra).mkv",
+      "length": 1914765431,
+      "is_video": true
+    },
+    {
+      "index": 155,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E03 - Welcome to Paradise (1080p BluRay x265 Celdra).mkv",
+      "length": 1914755779,
+      "is_video": true
+    },
+    {
+      "index": 156,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E04 - Black Hole Sun (1080p BluRay x265 Celdra).mkv",
+      "length": 1911830029,
+      "is_video": true
+    },
+    {
+      "index": 157,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E05 - The World Has Turned and Left Me Here (1080p BluRay x265 Celdra).mkv",
+      "length": 1906688960,
+      "is_video": true
+    },
+    {
+      "index": 158,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E06 - The More You Ignore Me, The Closer I Get (1080p BluRay x265 Celdra).mkv",
+      "length": 1911898267,
+      "is_video": true
+    },
+    {
+      "index": 159,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E07 - Do You Remember the First Time (1080p BluRay x265 Celdra).mkv",
+      "length": 1911622621,
+      "is_video": true
+    },
+    {
+      "index": 160,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E08 - Fade Into You (1080p BluRay x265 Celdra).mkv",
+      "length": 1912205252,
+      "is_video": true
+    },
+    {
+      "index": 161,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E09 - I Alone (1080p BluRay x265 Celdra).mkv",
+      "length": 1906203365,
+      "is_video": true
+    },
+    {
+      "index": 162,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E10 - Christmas Through Your Eyes (1080p BluRay x265 Celdra).mkv",
+      "length": 1881234952,
+      "is_video": true
+    },
+    {
+      "index": 163,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E11 - Woke Up With a Monster (1080p BluRay x265 Celdra).mkv",
+      "length": 1917215669,
+      "is_video": true
+    },
+    {
+      "index": 164,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E12 - Prayer for the Dying (1080p BluRay x265 Celdra).mkv",
+      "length": 1895663166,
+      "is_video": true
+    },
+    {
+      "index": 165,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E13 - The Day I Tried to Live (1080p BluRay x265 Celdra).mkv",
+      "length": 1912831566,
+      "is_video": true
+    },
+    {
+      "index": 166,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E14 - Stay (1080p BluRay x265 Celdra).mkv",
+      "length": 1913658099,
+      "is_video": true
+    },
+    {
+      "index": 167,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E15 - Let Her Go (1080p BluRay x265 Celdra).mkv",
+      "length": 1968113389,
+      "is_video": true
+    },
+    {
+      "index": 168,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E16 - The Downward Spiral (1080p BluRay x265 Celdra).mkv",
+      "length": 1908914429,
+      "is_video": true
+    },
+    {
+      "index": 169,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E17 - A Bird in a Gilded Cage (1080p BluRay x265 Celdra).mkv",
+      "length": 1919129046,
+      "is_video": true
+    },
+    {
+      "index": 170,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E18 - I Never Could Love Like That (1080p BluRay x265 Celdra).mkv",
+      "length": 1921568661,
+      "is_video": true
+    },
+    {
+      "index": 171,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E19 - Because (1080p BluRay x265 Celdra).mkv",
+      "length": 1905114897,
+      "is_video": true
+    },
+    {
+      "index": 172,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E20 - I'd Leave My Happy Home for You (1080p BluRay x265 Celdra).mkv",
+      "length": 1920812407,
+      "is_video": true
+    },
+    {
+      "index": 173,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E21 - I'll Wed You in the Golden Summertime (1080p BluRay x265 Celdra).mkv",
+      "length": 1921013702,
+      "is_video": true
+    },
+    {
+      "index": 174,
+      "path": "The Vampire Diaries (2009) S06/The Vampire Diaries (2009) - S06E22 - I'm Thinking of You All the While (1080p BluRay x265 Celdra).mkv",
+      "length": 1905460915,
+      "is_video": true
+    },
+    {
+      "index": 175,
+      "path": "The Vampire Diaries (2009) S07/Featurettes/Come Visit Georgia PSA.mkv",
+      "length": 104871657,
+      "is_video": true
+    },
+    {
+      "index": 176,
+      "path": "The Vampire Diaries (2009) S07/Featurettes/Comic-Con Panel 2015.mkv",
+      "length": 822497569,
+      "is_video": true
+    },
+    {
+      "index": 177,
+      "path": "The Vampire Diaries (2009) S07/Featurettes/Deleted Scenes.mkv",
+      "length": 133347461,
+      "is_video": true
+    },
+    {
+      "index": 178,
+      "path": "The Vampire Diaries (2009) S07/Featurettes/Directing Vampires.mkv",
+      "length": 124190428,
+      "is_video": true
+    },
+    {
+      "index": 179,
+      "path": "The Vampire Diaries (2009) S07/Featurettes/Second Bite - Gag Reel.mkv",
+      "length": 35369054,
+      "is_video": true
+    },
+    {
+      "index": 180,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E01 - Day One of Twenty-Two Thousand, Give or Take (1080p BluRay x265 Celdra).mkv",
+      "length": 1905157771,
+      "is_video": true
+    },
+    {
+      "index": 181,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E02 - Never Let Me Go (1080p BluRay x265 Celdra).mkv",
+      "length": 1906849989,
+      "is_video": true
+    },
+    {
+      "index": 182,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E03 - Age of Innocence (1080p BluRay x265 Celdra).mkv",
+      "length": 1901210116,
+      "is_video": true
+    },
+    {
+      "index": 183,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E04 - I Carry Your Heart with Me (1080p BluRay x265 Celdra).mkv",
+      "length": 1897968152,
+      "is_video": true
+    },
+    {
+      "index": 184,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E05 - Live Through This (1080p BluRay x265 Celdra).mkv",
+      "length": 1862381256,
+      "is_video": true
+    },
+    {
+      "index": 185,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E06 - Best Served Cold (1080p BluRay x265 Celdra).mkv",
+      "length": 1928236033,
+      "is_video": true
+    },
+    {
+      "index": 186,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E07 - Mommie Dearest (1080p BluRay x265 Celdra).mkv",
+      "length": 1906828841,
+      "is_video": true
+    },
+    {
+      "index": 187,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E08 - Hold Me, Thrill Me, Kiss Me, Kill Me (1080p BluRay x265 Celdra).mkv",
+      "length": 1894427529,
+      "is_video": true
+    },
+    {
+      "index": 188,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E09 - Cold as Ice (1080p BluRay x265 Celdra).mkv",
+      "length": 1866259988,
+      "is_video": true
+    },
+    {
+      "index": 189,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E10 - Hell Is Other People (1080p BluRay x265 Celdra).mkv",
+      "length": 1877919048,
+      "is_video": true
+    },
+    {
+      "index": 190,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E11 - Things We Lost in the Fire (1080p BluRay x265 Celdra).mkv",
+      "length": 1906951252,
+      "is_video": true
+    },
+    {
+      "index": 191,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E12 - Postcards from the Edge (1080p BluRay x265 Celdra).mkv",
+      "length": 1901453163,
+      "is_video": true
+    },
+    {
+      "index": 192,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E13 - This Woman's Work (1080p BluRay x265 Celdra).mkv",
+      "length": 1895812203,
+      "is_video": true
+    },
+    {
+      "index": 193,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E14 - Moonlight on the Bayou (I) (1080p BluRay x265 Celdra).mkv",
+      "length": 1869918688,
+      "is_video": true
+    },
+    {
+      "index": 194,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E15 - I Would for You (1080p BluRay x265 Celdra).mkv",
+      "length": 1908542651,
+      "is_video": true
+    },
+    {
+      "index": 195,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E16 - Days of Future Past (1080p BluRay x265 Celdra).mkv",
+      "length": 1875022971,
+      "is_video": true
+    },
+    {
+      "index": 196,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E17 - I Went to the Woods (1080p BluRay x265 Celdra).mkv",
+      "length": 1904516603,
+      "is_video": true
+    },
+    {
+      "index": 197,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E18 - One Way or Another (1080p BluRay x265 Celdra).mkv",
+      "length": 1908689853,
+      "is_video": true
+    },
+    {
+      "index": 198,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E19 - Somebody That I Used to Know (1080p BluRay x265 Celdra).mkv",
+      "length": 1902253292,
+      "is_video": true
+    },
+    {
+      "index": 199,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E20 - Kill 'Em All (1080p BluRay x265 Celdra).mkv",
+      "length": 1900813656,
+      "is_video": true
+    },
+    {
+      "index": 200,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E21 - Requiem for a Dream (1080p BluRay x265 Celdra).mkv",
+      "length": 1901373401,
+      "is_video": true
+    },
+    {
+      "index": 201,
+      "path": "The Vampire Diaries (2009) S07/The Vampire Diaries (2009) - S07E22 - Gods & Monsters (1080p BluRay x265 Celdra).mkv",
+      "length": 1896587683,
+      "is_video": true
+    },
+    {
+      "index": 202,
+      "path": "The Vampire Diaries (2009) S08/Featurettes/Come Visit Georgia PSA.mkv",
+      "length": 142704867,
+      "is_video": true
+    },
+    {
+      "index": 203,
+      "path": "The Vampire Diaries (2009) S08/Featurettes/Comic-Con Panel 2016.mkv",
+      "length": 314133432,
+      "is_video": true
+    },
+    {
+      "index": 204,
+      "path": "The Vampire Diaries (2009) S08/Featurettes/Deleted Scenes.mkv",
+      "length": 147758355,
+      "is_video": true
+    },
+    {
+      "index": 205,
+      "path": "The Vampire Diaries (2009) S08/Featurettes/Last Days as a Vampire.mkv",
+      "length": 231926204,
+      "is_video": true
+    },
+    {
+      "index": 206,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E01 - Hello, Brother (1080p BluRay x265 Celdra).mkv",
+      "length": 1897113181,
+      "is_video": true
+    },
+    {
+      "index": 207,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E02 - Today Will Be Different (1080p BluRay x265 Celdra).mkv",
+      "length": 1899378075,
+      "is_video": true
+    },
+    {
+      "index": 208,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E03 - You Decided That I Was Worth Saving (1080p BluRay x265 Celdra).mkv",
+      "length": 1858967402,
+      "is_video": true
+    },
+    {
+      "index": 209,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E04 - An Eternity of Misery (1080p BluRay x265 Celdra).mkv",
+      "length": 1897113261,
+      "is_video": true
+    },
+    {
+      "index": 210,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E05 - Coming Home Was a Mistake (1080p BluRay x265 Celdra).mkv",
+      "length": 1895831797,
+      "is_video": true
+    },
+    {
+      "index": 211,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E06 - Detoured on Some Random Backwoods Path to Hell (1080p BluRay x265 Celdra).mkv",
+      "length": 1895142726,
+      "is_video": true
+    },
+    {
+      "index": 212,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E07 - The Next Time I Hurt Somebody, It Could Be You (1080p BluRay x265 Celdra).mkv",
+      "length": 1895686485,
+      "is_video": true
+    },
+    {
+      "index": 213,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E08 - We Have History Together (1080p BluRay x265 Celdra).mkv",
+      "length": 1901514240,
+      "is_video": true
+    },
+    {
+      "index": 214,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E09 - The Simple Intimacy of the Near Touch (1080p BluRay x265 Celdra).mkv",
+      "length": 1896978041,
+      "is_video": true
+    },
+    {
+      "index": 215,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E10 - Nostalgia's a Bitch (1080p BluRay x265 Celdra).mkv",
+      "length": 1901912013,
+      "is_video": true
+    },
+    {
+      "index": 216,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E11 - You Made a Choice to Be Good (1080p BluRay x265 Celdra).mkv",
+      "length": 1893313639,
+      "is_video": true
+    },
+    {
+      "index": 217,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E12 - What Are You (1080p BluRay x265 Celdra).mkv",
+      "length": 1869646005,
+      "is_video": true
+    },
+    {
+      "index": 218,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E13 - The Lies Will Catch Up To You (1080p BluRay x265 Celdra).mkv",
+      "length": 1902996225,
+      "is_video": true
+    },
+    {
+      "index": 219,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E14 - It’s Been a Hell of a Ride (1080p BluRay x265 Celdra).mkv",
+      "length": 1875300317,
+      "is_video": true
+    },
+    {
+      "index": 220,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E15 - We’re Planning a June Wedding (1080p BluRay x265 Celdra).mkv",
+      "length": 1889618588,
+      "is_video": true
+    },
+    {
+      "index": 221,
+      "path": "The Vampire Diaries (2009) S08/The Vampire Diaries (2009) - S08E16 - I Was Feeling Epic (1080p BluRay x265 Celdra).mkv",
+      "length": 1887766181,
+      "is_video": true
+    }
+  ],
+  "video_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221
+  ],
+  "single_video": false,
+  "fetched_at_epoch": 1796571686
+}
