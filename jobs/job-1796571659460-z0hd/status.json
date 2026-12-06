@@ -1,0 +1,13 @@
+{
+  "job_id": "job-1796571659460-z0hd",
+  "title": "Damon aura",
+  "torrent_name": "",
+  "content_type": "irl",
+  "created_at_epoch": 1796571659,
+  "created_at": "2026-12-06T15:40:59Z",
+  "updated_at": "2026-12-06T15:40:59Z",
+  "updated_at_epoch": 1796571659,
+  "expires_at_epoch": 1796658059,
+  "state": "selecting",
+  "message": "Fetching torrent metadata (listing files — no content download)"
+}
