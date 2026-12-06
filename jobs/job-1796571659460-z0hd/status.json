@@ -5,11 +5,11 @@
   "content_type": "irl",
   "created_at_epoch": 1796571659,
   "created_at": "2026-12-06T15:40:59Z",
-  "updated_at": "2026-12-06T15:50:20Z",
-  "updated_at_epoch": 1796572220,
+  "updated_at": "2026-12-06T15:50:55Z",
+  "updated_at_epoch": 1796572255,
   "expires_at_epoch": 1796658059,
   "state": "analyzing",
-  "message": "Source ready. Analyzing faces and AI scene...",
+  "message": "",
   "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/47668515223",
   "tasks": {
     "ingest": {
@@ -18,6 +18,12 @@
       "message": "Source downloaded successfully",
       "percent": 100.0,
       "updated_at": "2026-12-06T15:50:20Z"
+    },
+    "faces": {
+      "name": "Faces",
+      "state": "queued",
+      "message": "Queued for analysis",
+      "updated_at": "2026-12-06T15:50:55Z"
     }
   },
   "selected_files": [
@@ -28,5 +34,6 @@
     }
   ],
   "release_tag": "castcut-job-1796571659460-z0hd",
-  "video_in_release": true
+  "video_in_release": true,
+  "release_verified": false
 }
