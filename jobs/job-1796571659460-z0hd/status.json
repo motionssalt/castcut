@@ -5,11 +5,11 @@
   "content_type": "irl",
   "created_at_epoch": 1796571659,
   "created_at": "2026-12-06T15:40:59Z",
-  "updated_at": "2026-12-06T15:41:16Z",
-  "updated_at_epoch": 1796571676,
+  "updated_at": "2026-12-06T15:41:26Z",
+  "updated_at_epoch": 1796571686,
   "expires_at_epoch": 1796658059,
-  "state": "selecting",
-  "message": "Fetching torrent metadata (listing files \u2014 no content download)",
+  "state": "awaiting_selection",
+  "message": "File list ready \u2014 pick which files to download.",
   "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/47668419949",
   "tasks": {}
 }
