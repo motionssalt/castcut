@@ -1,4 +1,4 @@
-import { startNativeDownload, verifiedExportAsset } from './download.js';
+import { startNativeDownload, downloadableExportAsset, exportActionsRunUrl } from './download.js';
 import { requireAuth, api, escapeHtml, formatBytes, formatSeconds, formatDate, toast, withButtonFeedback, setupPrefetching } from "./core.js";
 
 let projectId = null;
@@ -69,7 +69,7 @@ function renderExportsUI(data) {
 
   const exportItems = data.exports || [];
   const assets = data.assets || data.release?.assets || [];
-  subtitle.textContent = `${exportItems.length} export${exportItems.length === 1 ? "" : "s"} ready`;
+  subtitle.textContent = `${exportItems.length} export${exportItems.length === 1 ? "" : "s"}`;
 
   if (exportItems.length === 0 && !isExporting) {
     listEl.innerHTML = "";
@@ -86,9 +86,9 @@ function renderExportsUI(data) {
     const date = exp.created_at || (exp.created_at_epoch ? formatDate(new Date(exp.created_at_epoch * 1000).toISOString()) : "");
     const audioTrack = exp.audio_track !== undefined ? `Audio Track ${Number(exp.audio_track) + 1}` : "";
 
-    // Only offer the exact bytes that passed the current export/delivery gates.
-    const matchingAsset = verifiedExportAsset(exp, assets);
+    const matchingAsset = downloadableExportAsset(exp, assets);
     const canDownload = Boolean(matchingAsset);
+    const runUrl = exportActionsRunUrl(exp.workflow_run_url);
     const fileSize = matchingAsset?.size ? formatBytes(matchingAsset.size) : (exp.size_bytes ? formatBytes(exp.size_bytes) : "");
 
     return `
@@ -104,12 +104,10 @@ function renderExportsUI(data) {
               ${dur ? `<span class="metadata-sep" aria-hidden="true">·</span><span>Duration: ${escapeHtml(dur)}</span>` : ""}
             </div>
           </div>
-          <span class="status-badge ${canDownload ? 'status-ready' : 'status-awaiting'}">${canDownload ? '✓ Verified' : 'Not verified'}</span>
         </div>
 
         <div class="metadata-line" style="margin-bottom: 12px; font-size: 0.8125rem;">
           ${fileSize ? `<span>${escapeHtml(fileSize)}</span>` : ""}
-          ${canDownload ? `<span>${Number(exp.checks.size_bytes).toLocaleString()} bytes</span><span class="mono" style="overflow-wrap:anywhere;">SHA256: ${escapeHtml(exp.sha256)}</span>` : ""}
           ${audioTrack ? `<span class="metadata-sep" aria-hidden="true">·</span><span>${escapeHtml(audioTrack)}</span>` : ""}
         </div>
 
@@ -120,7 +118,11 @@ function renderExportsUI(data) {
                 ⬇ Download MP4
               </button>
             ` : `
-              <span style="font-size: 0.8125rem; color: var(--text-muted);">Not verified for download — export again to rebuild this older file</span>
+              <span style="font-size: 0.8125rem; color: var(--text-muted);">${escapeHtml(
+                exp.status === 'failed' ? (exp.failure_reason || 'Export failed; no reason was recorded.') :
+                  exp.status === 'done' ? 'The MP4 is no longer available in the release.' : 'The MP4 is not ready to download.'
+              )}</span>
+              ${exp.status === 'failed' && runUrl ? `<a href="${escapeHtml(runUrl)}" target="_blank" rel="noopener noreferrer">View Actions run</a>` : ''}
             `}
           </div>
           <button class="btn btn-ghost btn-sm btn-delete-export" data-id="${escapeHtml(expId)}" style="color: var(--state-error);">

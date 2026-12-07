@@ -3,19 +3,22 @@
  * owns transfer progress, disk writes, cancellation and byte-range resume.
  */
 import { loadPat } from './core.js';
-// Old exports must not stay downloadable just because their record says done.
-// Bind the actual asset to a successful decode AND post-upload SHA256 receipt.
-export const REQUIRED_REBUILD = 'clipforge-terminal-phone-diagnosis-v2';
-export function verifiedExportAsset(exp, assets) {
-  // A previous successful decode is not evidence of the current terminal delivery pass.
-  // Keep obsolete downloads distinct so a gallery cannot reopen the old file.
-  if (exp?.checks?.rebuild_version !== REQUIRED_REBUILD || !exp.checks.exact_frame_cadence) return null;
-  if (exp?.status !== 'done' || !exp.ok || !exp.checks?.ok || !exp.checks.full_decode_passed || !exp.delivery?.runner_release_download_identical) return null;
-  if (!/^[a-f0-9]{64}$/.test(exp.sha256 || '') || exp.sha256 !== exp.checks.sha256 || exp.sha256 !== exp.delivery.sha256) return null;
-  const name = exp.asset_name || `castcut-export-${exp.export_id || exp.id}.mp4`;
-  return assets.find(a => a.name === name && a.state === 'uploaded' && a.name.endsWith('.mp4') &&
-    Number(a.id) === Number(exp.delivery.asset_id) && Number(a.size) === Number(exp.checks.size_bytes) &&
-    a.digest === `sha256:${exp.sha256}`) || null;
+// New records name their release; older records may only name the asset.
+export function downloadableExportAsset(exp, assets) {
+  if (exp?.status !== 'done') return null;
+  const id = exp.export_id || exp.id;
+  const kind = exp.type === 'clips' || id?.endsWith('-clips') ? 'clips' : 'scene';
+  const job = exp.job_id || exp.project_id || id?.match(/^exp-(.+)-(?:clips|scene)$/)?.[1];
+  const names = exp.asset_name ? [exp.asset_name] : [
+    ...(id ? [`castcut-export-${id}.mp4`] : []),
+    ...(job && (!id || id === `exp-${job}-${kind}`) ? [`castcut-${kind}-${job}.mp4`] : []),
+  ];
+  return assets.find(a => a.state === 'uploaded' && a.name?.endsWith('.mp4') &&
+    names.includes(a.name) && (!exp.release_tag || exp.release_tag === a.release_tag)) || null;
+}
+
+export function exportActionsRunUrl(value) {
+  return typeof value === 'string' && /^https:\/\/github\.com\/motionssalt\/castcut\/actions\/runs\/\d+$/.test(value) ? value : '';
 }
 
 export async function startNativeDownload(asset) {

@@ -17,8 +17,8 @@ export async function onRequest({ request, params, data, env }) {
   const metadata = await fetch(endpoint, { headers });
   if (!metadata.ok) return new Response('Release asset unavailable', { status: metadata.status, headers: noStore });
   const asset = await metadata.json();
-  if (asset.state !== 'uploaded' || !asset.name?.endsWith('.mp4') || !/^sha256:[a-f0-9]{64}$/.test(asset.digest || '') || !(asset.size > 12)) {
-    return new Response('No verified MP4 asset', { status: 409, headers: noStore });
+  if (asset.state !== 'uploaded' || !asset.name?.endsWith('.mp4')) {
+    return new Response('No uploaded MP4 asset', { status: 409, headers: noStore });
   }
   if (request.method === 'POST') {
     try {
@@ -57,7 +57,6 @@ export async function onRequest({ request, params, data, env }) {
     ...noStore, 'Content-Type': 'video/mp4', 'Content-Length': String(expected),
     'Content-Disposition': `attachment; filename="CastCut-${params.assetId}.mp4"`,
     'Accept-Ranges': 'bytes', 'X-Content-Type-Options': 'nosniff',
-    'X-Asset-SHA256': asset.digest.slice(7), 'ETag': `"${asset.digest}"`,
   };
   if (partial) outputHeaders['Content-Range'] = contentRange;
   if (request.method === 'HEAD') await response.body.cancel();
