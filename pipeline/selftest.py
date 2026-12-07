@@ -115,8 +115,9 @@ def run_selftest(keep_artifacts: bool = False) -> None:
         # Step 4b: Test encode_final_export (Issue 1 & 2 verification)
         print("[selftest] Step 4b: Testing encode_final_export and stream validation...")
         final_video = os.path.join(work_dir, "final.mp4")
-        from pipeline.utils import encode_final_export, clean_and_parse_json
-        verif = encode_final_export(
+        from pipeline.export_checks import probe
+        from pipeline.utils import encode_final_export, clean_and_parse_json, human_size
+        rendered = encode_final_export(
             output_video,
             final_video,
             has_audio=True,
@@ -126,9 +127,10 @@ def run_selftest(keep_artifacts: bool = False) -> None:
             audio_bitrate="128k",
         )
         assert os.path.isfile(final_video)
-        assert verif["audio_streams"] == 1, "Expected exactly 1 audio stream"
-        assert verif["audio_codec"] == "aac", "Expected AAC audio"
-        print(f"[selftest] Final export validated: {verif['size_human']}, {verif['bitrate_kbps']} kbps")
+        streams = probe(final_video)['streams']
+        assert [s['codec_name'] for s in streams if s['codec_type'] == 'audio'] == ['aac']
+        assert rendered['size_bytes'] == os.path.getsize(final_video) > 0
+        print(f"[selftest] Final MP4 rendered: {human_size(rendered['size_bytes'])}, {rendered['bitrate_kbps']} kbps")
 
         # Step 4c: Test tolerant clean_and_parse_json (Issue 3 & 4)
         print("[selftest] Step 4c: Testing tolerant clean_and_parse_json...")

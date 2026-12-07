@@ -31,16 +31,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
+      - name: Check export identifiers
+        id: input
+        run: |
+          [[ "$JOB_ID" =~ ^[a-zA-Z0-9_-]+$ && "$EXPORT_ID" =~ ^[a-zA-Z0-9_-]*$ ]]
+
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg aria2
           python -m pip install -q requests
-
-      - name: Check export identifiers
-        id: input
-        run: |
-          [[ "$JOB_ID" =~ ^[a-zA-Z0-9_-]+$ && "$EXPORT_ID" =~ ^[a-zA-Z0-9_-]*$ ]]
 
       - name: Status — exporting
         id: status
@@ -65,7 +65,7 @@ jobs:
           if [ -n "${EXPORT_ID}" ]; then cmd+=(--export-id "${EXPORT_ID}"); fi
           if [ -n "${AUDIO_TRACK}" ]; then cmd+=(--audio-track "${AUDIO_TRACK}"); fi
           if [ -n "${RESOLUTION}" ]; then cmd+=(--resolution "${RESOLUTION}"); fi
-          "${cmd[@]}" 
+          "${cmd[@]}" 2>&1 | tee work/render.log
 
       - name: Upload final MP4 to release
         id: upload
@@ -104,7 +104,12 @@ jobs:
           RECEIPT_OUTCOME: ${{ steps.receipt.outcome }}
         run: |
           if [ "$SOURCE_OUTCOME" = failure ]; then reason="Could not retrieve the source video."
-          elif [ "$RENDER_OUTCOME" = failure ]; then reason="Could not render an MP4 with a video stream."
+          elif [ "$RENDER_OUTCOME" = failure ]; then
+            reason="Rendering failed; see the Export step."
+            if grep -q '^RuntimeError: Rendered output is missing or empty' work/render.log; then reason="The rendered MP4 was missing or empty."
+            elif grep -q '^RuntimeError: Rendered output has no video stream' work/render.log; then reason="The rendered MP4 did not contain a video stream."
+            elif grep -q '^ValueError: Selected audio track is unavailable' work/render.log; then reason="The selected audio track is unavailable."
+            elif grep -Eq '^subprocess.CalledProcessError:.*ffmpeg|failed \(exit [0-9]+\): ffmpeg' work/render.log; then reason="FFmpeg failed to render the MP4."; fi
           elif [ "$UPLOAD_OUTCOME" = failure ]; then reason="GitHub did not accept the MP4 upload."
           elif [ "$RECEIPT_OUTCOME" = failure ]; then reason="The MP4 uploaded, but its export record could not be written."
           elif [ "$START_OUTCOME" = failure ]; then reason="Could not publish the initial export status."
@@ -118,7 +123,7 @@ jobs:
           python -m pipeline.sync_job "$JOB_ID"
 
       - name: Status — cancelled
-        if: cancelled()
+        if: cancelled() && steps.input.outcome == 'success'
         run: |
           prev=$(python -c "import json;print(json.load(open('jobs/${JOB_ID}/status.json')).get('state',''))" 2>/dev/null || true)
           python -m pipeline.status "${JOB_ID}" --state cancelled \
