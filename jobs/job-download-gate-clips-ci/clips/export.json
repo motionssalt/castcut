@@ -1,10 +1,35 @@
 {
-  "export_id": "exp-job-download-gate-clips-ci-invalid-audio",
-  "job_id": "job-download-gate-clips-ci",
+  "version": 1,
+  "export_id": "exp-job-download-gate-clips-ci-final",
   "project_id": "job-download-gate-clips-ci",
+  "job_id": "job-download-gate-clips-ci",
   "type": "clips",
-  "status": "failed",
-  "ok": false,
-  "failure_reason": "The selected audio track is unavailable.",
-  "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/47768386578"
+  "label": "test-pattern",
+  "order": [
+    "test-pattern"
+  ],
+  "per_char_segments": {
+    "test-pattern": 1
+  },
+  "total_segments": 1,
+  "total_duration": 2.0,
+  "size_before_bytes": 122333,
+  "size_after_bytes": 316343,
+  "size_bytes": 316343,
+  "size_before_human": "119.5 KB",
+  "size_after_human": "308.9 KB",
+  "size_human": "308.9 KB",
+  "bitrate_kbps": 1238.928,
+  "video_bitrate_kbps": 1102.452,
+  "bitrate_bps": 1238928,
+  "effective_bitrate": "1238.928 kbps",
+  "audio_track": 0,
+  "resolution": "900p",
+  "audio_track_label": "Track 1 \u00b7 UND \u00b7 mono \u00b7 aac \u00b7 (Default)",
+  "asset_name": "castcut-export-exp-job-download-gate-clips-ci-final.mp4",
+  "encode_path": "Mobile profile: H.264 Main@L4.1, 900p, 0 B-frames, mp42, faststart, AAC 128k stereo, <=2000 kbps",
+  "status": "done",
+  "ok": true,
+  "release_tag": "castcut-job-download-gate-clips-ci",
+  "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/47768568151"
 }
