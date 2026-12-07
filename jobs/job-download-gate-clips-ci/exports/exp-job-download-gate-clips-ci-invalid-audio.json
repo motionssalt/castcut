@@ -1,0 +1,10 @@
+{
+  "export_id": "exp-job-download-gate-clips-ci-invalid-audio",
+  "job_id": "job-download-gate-clips-ci",
+  "project_id": "job-download-gate-clips-ci",
+  "type": "clips",
+  "status": "failed",
+  "ok": false,
+  "failure_reason": "The selected audio track is unavailable.",
+  "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/47768386578"
+}
