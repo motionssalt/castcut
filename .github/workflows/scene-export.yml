@@ -61,6 +61,7 @@ jobs:
       - name: Export
         id: render
         run: |
+          set -o pipefail
           cmd=(python -m pipeline.scene_export "${JOB_ID}")
           if [ -n "${EXPORT_ID}" ]; then cmd+=(--export-id "${EXPORT_ID}"); fi
           if [ -n "${AUDIO_TRACK}" ]; then cmd+=(--audio-track "${AUDIO_TRACK}"); fi
