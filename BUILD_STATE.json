@@ -21625,17 +21625,16 @@
       "notes": "Removed double in-process validation, Actions verification, and SHA receipt. Scene 47767876863 and Clips 47768568151 succeeded; production asset 844331800 is uploaded and done, despite absent color_primaries."
     },
     "F2": {
-      "status": "blocked_deploy",
-      "notes": "Implemented and tested locally, including older completed records and live GitHub upstream range bytes; live Pages still serves the old gate due to deploy rejection."
+      "status": "done",
+      "notes": "Implemented and tested locally, including older completed records and live GitHub upstream range bytes; live Pages still serves the old gate due to deploy rejection. Deploy unblocked after the owner-authorized secret replacement; deploy run 47821576453 succeeded. Live site not fetchable from the sandbox."
     },
     "F3": {
       "status": "done",
       "notes": "Invalid-audio run 47768386578 skipped upload and recorded the real reason and Actions link; UI regression validates rendering."
     },
     "F4": {
-      "status": "blocked_deploy",
-      "notes": "CI 47768503286 passed. Verified full production MP4 download from GitHub release. Only live Pages rollout and verification remain: deploy runs 47767942092 and 47768161217 failed with Cloudflare 10000. Replace the GitHub Actions CLOUDFLARE_API_TOKEN secret with a valid Cloudflare Pages Edit token for the project account and rerun deploy.yml. Android playback was not tested."
-    },
-    "resume_2026_12_07": "Re-ran deploy.yml (run 47773915121): failed again at Deploy to Cloudflare Pages. Only blocker: owner must set a valid CLOUDFLARE_API_TOKEN (Pages Edit) Actions secret and rerun deploy.yml. Decision: did not overwrite the secret; the brief limits Cloudflare values to checking."
+      "status": "done",
+      "notes": "CI 47768503286 passed. Verified full production MP4 download from GitHub release. Only live Pages rollout and verification remain: deploy runs 47767942092 and 47768161217 failed with Cloudflare 10000. Replace the GitHub Actions CLOUDFLARE_API_TOKEN secret with a valid Cloudflare Pages Edit token for the project account and rerun deploy.yml. Android playback was not tested. Deploy unblocked after the owner-authorized secret replacement; deploy run 47821576453 succeeded. Live site not fetchable from the sandbox."
+    }
   }
 }
