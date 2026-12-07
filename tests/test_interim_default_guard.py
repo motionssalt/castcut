@@ -90,7 +90,8 @@ class TestResolutionToggleGuard(unittest.TestCase):
         
         # 900p export (1600x900)
         out_900 = self.tmp_path / "export_900p.mp4"
-        report_900 = export_segments(source, [(0.0, 1.5)], out_900, audio_track=0, resolution="900p", temp_dir=self.tmp_path)
+        export_segments(source, [(0.0, 1.5)], out_900, audio_track=0, resolution="900p", temp_dir=self.tmp_path)
+        report_900 = validate(out_900, source=source, resolution="900p")
         self.assertTrue(report_900["ok"])
         self.assertEqual(report_900["vcodec"], "h264")
         self.assertEqual(report_900["profile"], "Main")
@@ -104,7 +105,8 @@ class TestResolutionToggleGuard(unittest.TestCase):
 
         # 1080p export (1920x1080)
         out_1080 = self.tmp_path / "export_1080p.mp4"
-        report_1080 = export_segments(source, [(0.0, 1.5)], out_1080, audio_track=0, resolution="1080p", temp_dir=self.tmp_path)
+        export_segments(source, [(0.0, 1.5)], out_1080, audio_track=0, resolution="1080p", temp_dir=self.tmp_path)
+        report_1080 = validate(out_1080, source=source, resolution="1080p")
         self.assertTrue(report_1080["ok"])
         self.assertEqual(report_1080["width"], 1920)
         self.assertEqual(report_1080["height"], 1080)

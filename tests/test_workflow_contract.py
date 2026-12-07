@@ -53,6 +53,8 @@ def extract_pipeline_calls():
                 if m:
                     mod_name = m.group(1)
                     raw_args = m.group(2).strip()
+                    if mod_name == 'releases' and full_cmd.startswith('target_tag=$('):
+                        raw_args = raw_args.removesuffix(')').rstrip()
                     # A shell command array's closing ')' is syntax, not part
                     # of its last CLI flag (e.g. --failed in cmd=(python ...)).
                     if re.search(r'\w+=\(python -m pipeline\.', full_cmd):
@@ -76,6 +78,7 @@ def substitute_actions_exprs(raw_args: str) -> str:
     s = re.sub(r"\$\{GITHUB_SERVER_URL\}/\$\{GITHUB_REPOSITORY\}/actions/runs/\$\{GITHUB_RUN_ID\}",
                "https://github.com/motionssalt/castcut/actions/runs/12345", s)
     # Replace any remaining ${...} or $prev, $vir, etc.
+    s = s.replace("${RUN_URL}", "https://github.com/motionssalt/castcut/actions/runs/12345")
     s = re.sub(r"\$\{[^}]+\}", "dummy_val", s)
     s = re.sub(r"\$prev", "ingested", s)
     s = re.sub(r"\$vir", "true", s)

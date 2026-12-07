@@ -4,7 +4,7 @@ import json
 import subprocess
 import pytest
 from pipeline.clipforge_export import export_segments
-from pipeline.delivery_pass import timescale as frame_timescale, VERSION as REBUILD_VERSION
+from pipeline.delivery_pass import timescale as frame_timescale
 from pipeline.export_checks import validate, probe, mp4_boxes, flatten_boxes
 
 
@@ -23,8 +23,8 @@ def test_fractional_source_rebuilt_with_selected_audio_and_exact_ticks(tmp_path)
                     '-c:a','ac3',str(source)],check=True)
     destination=tmp_path/'fresh.mp4'
     report=export_segments(source,[(.125,1.375),(2.25,4.5)],destination,audio_track=1,temp_dir=tmp_path)
-    assert report['rebuild_version']==REBUILD_VERSION
     assert report['source_audio_index']==1
+    report=validate(destination,source=source)  # diagnostics, not a publishing requirement
     assert report['exact_frame_cadence']
     assert report['video_sample_duration_ticks']==[1001]
     video=probe(destination)['streams'][0]
@@ -38,11 +38,11 @@ def test_fractional_source_rebuilt_with_selected_audio_and_exact_ticks(tmp_path)
     assert destination.read_bytes()[4:12]==b'ftypmp42'
     assert not any(b['type'] in ('elst','edts','ctts') for b in flatten_boxes(mp4_boxes(destination)))
     assert len(probe(destination)['streams'])==2
-    validate(destination,source=source)
     # No intermediate raw image forest / WAV / stale candidate remains.
     assert not list(tmp_path.glob('decoded-pcm-*'))
-    assert 'pipe:0' not in report['terminal_command']
-    assert 'rawvideo' not in report['terminal_command']
+    command=json.loads(destination.with_suffix('.command.json').read_text())
+    assert 'pipe:0' not in command
+    assert 'rawvideo' not in command
     assert report['max_av_interleave_bytes']<=500000
     assert video['color_space']=='bt709'
     assert not list(tmp_path.glob('*.compressing.mp4'))

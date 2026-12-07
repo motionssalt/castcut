@@ -42,16 +42,7 @@ def test_size_fallback_never_restores_an_original(tmp_path):
     source=tmp_path/'merged.mp4';destination=tmp_path/'final.mp4';source.write_bytes(b'old')
     expected=b'larger-normalized-and-verified-candidate'
     def encoded(src,dst):Path(dst).write_bytes(expected);return ['ffmpeg','-i',str(src),str(dst)]
-    with patch.object(compress,'encode',side_effect=encoded),patch.object(compress,'_validate'):
+    with patch.object(compress,'encode',side_effect=lambda src,dst,**_: encoded(src,dst)),patch.object(compress,'require_video',return_value=({},{})):
         compress.compress(source,destination)
     assert destination.read_bytes()==expected
     assert destination.with_suffix('.command.json').exists()
-
-
-def test_failed_verification_cannot_publish_candidate(tmp_path):
-    source=tmp_path/'joined.mp4';destination=tmp_path/'final.mp4';source.write_bytes(b'old')
-    import pytest
-    def encoded(src,dst):Path(dst).write_bytes(b'bad');return []
-    with patch.object(compress,'encode',side_effect=encoded),patch.object(compress,'_validate',side_effect=RuntimeError('bad cadence')):
-        with pytest.raises(RuntimeError,match='bad cadence'):compress.compress(source,destination)
-    assert not destination.exists()

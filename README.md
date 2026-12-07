@@ -281,15 +281,13 @@ the owner gives those ClipForge flags priority. Source-fps clocks keep 15360
 where exact; fractional fps uses its numerator (24000/1001 ->24000), and
 25fps uses25000. No smaller-source fallback may bypass normalization.
 
-Prepublish gates check full decoding, streams, profile/level/pixel format,
-source-fps/no-upscale, sample-table cadence, contiguous nonnegative timestamps,
-A/V duration difference within a frame, interleaving <=500000 bytes, color,
-faststart/no fragments/edit lists and average/sliding10s video <=2000k. After
-upload, the entire release asset is downloaded and its SHA256 and byte size
-must match. Every normal export publishes `.mp4.sha256` and
-`.mp4.integrity.json` sidecars, and the export card shows exact bytes/hash.
-The real Cloudflare route has also been checked for byte-identical transfer,
-video/mp4 Content-Type, attachment disposition, length and Range206 resume.
+The regular export path requires a nonempty rendered MP4 with a video stream,
+then records the export as done after GitHub accepts the upload. The Exports
+page offers the corresponding uploaded asset, including older successful
+exports without verification receipts. Failed exports record the failing
+stage and link to the Actions run. Playback diagnostics remain available
+separately and do not block publication. Native downloads still use owner
+authorization, an asset-bound ticket and HTTP byte ranges.
 
 ### Compatibility experiment
 

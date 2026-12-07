@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { webcrypto } from 'node:crypto';
 import fs from 'node:fs';
-import { startNativeDownload, verifiedExportAsset } from '../web/download.js';
+import { startNativeDownload, downloadableExportAsset, exportActionsRunUrl } from '../web/download.js';
 import { issueTicket, readTicket, ticketCookie, COOKIE, TTL } from '../web/functions/_lib/download-ticket.js';
 import { onRequest as route } from '../web/functions/api/release-assets/[assetId].js';
 import { onRequest as middleware } from '../web/functions/_middleware.js';
@@ -10,7 +10,7 @@ import { onRequest as middleware } from '../web/functions/_middleware.js';
 const pat = 'test-only-not-a-real-credential';
 const env = { DOWNLOAD_TOKEN_KEY: '12'.repeat(32) };
 const bytes = new Uint8Array([0,0,0,16,102,116,121,112,109,112,52,50,0,0,0,0]);
-const asset = { id:123, name:'export.mp4', size:bytes.length, state:'uploaded', digest:'sha256:'+'1'.repeat(64) };
+const asset = { id:123, name:'export.mp4', size:bytes.length, state:'uploaded' };
 globalThis.localStorage={ getItem:()=>pat };
 if (!globalThis.crypto) globalThis.crypto=webcrypto;
 const ctx=(method='GET', headers={})=>({request:new Request('https://castcut.pages.dev/api/release-assets/123?download=1',{method,headers}),params:{assetId:'123'},data:{pat},env});
@@ -78,7 +78,6 @@ test('GET streams bytes with gallery MIME and short MP4 filename without credent
   assert.equal(response.headers.get('Content-Disposition'),'attachment; filename="CastCut-123.mp4"');
   assert.equal(response.headers.get('Content-Length'),String(bytes.length));
   assert.deepEqual(new Uint8Array(await response.arrayBuffer()),bytes);
-  assert.equal(response.headers.get('X-Asset-SHA256'),asset.digest.slice(7));
 });
 
 test('Range resume and HEAD preserve HTTP semantics',async()=>{
@@ -110,17 +109,27 @@ test('Cookie only authorizes native GET/HEAD for the scoped asset; other APIs st
   assert.equal((await check('/api/jobs')).status,401);
 });
 
-test('Old done records and mismatched bytes cannot still offer the obsolete export',()=>{
-  assert.equal(verifiedExportAsset({status:'done',asset_name:asset.name},[asset]),null);
-  const digest=asset.digest.slice(7);
-  const exp={status:'done',ok:true,asset_name:asset.name,sha256:digest,checks:{ok:true,full_decode_passed:true,sha256:digest,size_bytes:asset.size,rebuild_version:'clipforge-terminal-phone-diagnosis-v2',exact_frame_cadence:true},delivery:{runner_release_download_identical:true,sha256:digest,asset_id:asset.id}};
-  assert.equal(verifiedExportAsset(exp,[asset]),asset);
-  assert.equal(verifiedExportAsset({...exp,checks:{...exp.checks,rebuild_version:undefined}},[asset]),null);
-  assert.equal(verifiedExportAsset({...exp,checks:{...exp.checks,exact_frame_cadence:false}},[asset]),null);
-  assert.equal(verifiedExportAsset(exp,[{...asset,digest:'sha256:'+'0'.repeat(64)}]),null);
-  assert.equal(verifiedExportAsset(exp,[{...asset,id:124}]),null);
-  assert.equal(verifiedExportAsset(exp,[{...asset,size:asset.size-1}]),null);
-  assert.equal(verifiedExportAsset(exp,[{...asset,name:'export.mp4-old.mp4'}]),null);
+test('Completed exports offer exact uploaded MP4s without old metadata or receipts',()=>{
+  const exp={status:'done',asset_name:asset.name};
+  assert.equal(downloadableExportAsset(exp,[asset]),asset);
+  assert.equal(downloadableExportAsset({...exp, checks:{ok:false}},[asset]),asset);
+  for (const status of ['failed','rendered','queued']) assert.equal(downloadableExportAsset({...exp,status},[asset]),null);
+  assert.equal(downloadableExportAsset(exp,[]),null);
+  assert.equal(downloadableExportAsset(exp,[{...asset,state:'starter'}]),null);
+  assert.equal(downloadableExportAsset(exp,[{...asset,name:'export.mp4-old.mp4'}]),null);
+  const primary={...asset,release_tag:'castcut-job-a'};
+  const overflow={...asset,id:124,release_tag:'castcut-job-a-out-2'};
+  assert.equal(downloadableExportAsset({...exp,release_tag:overflow.release_tag},[primary,overflow]),overflow);
+  const legacy={...asset,name:'castcut-scene-job-a.mp4'};
+  assert.equal(downloadableExportAsset({status:'done',id:'exp-job-a-scene'},[legacy]),legacy);
+  assert.equal(downloadableExportAsset({status:'done',job_id:'job-a',id:'exp-job-a-scene-other'},[legacy]),null);
+});
+
+test('Only repository Actions links can be shown in export failures',()=>{
+  const run='https://github.com/motionssalt/castcut/actions/runs/123';
+  assert.equal(exportActionsRunUrl(run),run);
+  assert.equal(exportActionsRunUrl('javascript:alert(1)'),'');
+  assert.equal(exportActionsRunUrl(run+'/../../'),'');
 });
 
 test('Export UI starts native download and never claims an async transfer was saved',()=>{
