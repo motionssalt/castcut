@@ -136,3 +136,33 @@ test('Export UI starts native download and never claims an async transfer was sa
   const text=fs.readFileSync(new URL('../web/exports.js',import.meta.url),'utf8');
   assert.match(text,/startNativeDownload\(asset/);assert.doesNotMatch(text,/verifiedDownload|saveMp4|MP4 verified and saved|a\.name\.includes\(expId\)/);
 });
+
+test('Exports page offers old completed files and shows actionable failures', async () => {
+  const elements = new Map();
+  const listeners = {};
+  const getElementById = id => {
+    if (!elements.has(id)) elements.set(id,{querySelectorAll:()=>[]});
+    return elements.get(id);
+  };
+  Object.defineProperty(globalThis, "navigator", {configurable:true, value:{onLine:true}});
+  globalThis.document = {documentElement:{removeAttribute(){}}, addEventListener(){}, querySelectorAll:()=>[], getElementById};
+  globalThis.window = {location:{search:'?id=job-a'}, addEventListener:(name, cb)=>{ listeners[name]=cb; }};
+  globalThis.localStorage = {getItem:key=>key==='castcut.pat'?pat:null, setItem(){}};
+  const run = 'https://github.com/motionssalt/castcut/actions/runs/123';
+  globalThis.fetch = async url => {
+    assert.equal(url,'/api/jobs/job-a');
+    return Response.json({assets:[asset], exports:[
+      {id:'legacy', status:'done',asset_name:asset.name},
+      {id:'failed', status:'failed',failure_reason:'The selected <audio> track is unavailable.',workflow_run_url:run},
+    ]});
+  };
+  await import('../web/exports.js');
+  listeners.DOMContentLoaded();
+  await new Promise(setImmediate);
+  const html = getElementById('exportsList').innerHTML;
+  assert.equal((html.match(/btn-download-export/g)||[]).length,1);
+  assert.match(html,/data-asset-id="123"/);
+  assert.ok(html.includes('The selected &lt;audio&gt; track is unavailable.'));
+  assert.ok(html.includes(`href="${run}"`));
+  assert.doesNotMatch(html,/Not verified|SHA256/);
+});
