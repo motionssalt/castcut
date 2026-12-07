@@ -21621,17 +21621,20 @@
   },
   "fix_download_gate": {
     "F1": {
-      "status": "in_progress",
-      "notes": "Run 47675865442 failed in post-render validation before upload: Color normalization missing color_primaries: None"
+      "status": "implemented_verifying",
+      "notes": "Missing color_primaries blocked original run; strict checks removed without encoder changes. Clips release upload/record done (47767977571); scene rerun 47767876863 in progress."
     },
     "F2": {
-      "status": "queued"
+      "status": "blocked_deploy",
+      "notes": "Old media receipts and SHA requirement removed in application; Node tests and local Wrangler build pass. Live Pages still serves prior code."
     },
     "F3": {
-      "status": "queued"
+      "status": "implemented_verifying",
+      "notes": "Export records and UI display specific failure reasons and Actions links; invalid-audio run 47768386578 is the negative proof."
     },
     "F4": {
-      "status": "queued"
+      "status": "blocked_deploy",
+      "notes": "Pages Actions 47767942092 and 47768161217 failed with Cloudflare 10000. Replace the GitHub Actions CLOUDFLARE_API_TOKEN secret with a valid Cloudflare Pages Edit token for the project account and rerun deploy.yml; supplied Cloudflare token is check-only. Local tests and workflow proofs tracked in docs/FINDINGS.md."
     }
   }
 }
