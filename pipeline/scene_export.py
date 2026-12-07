@@ -145,15 +145,15 @@ def main() -> None:
     export_id = args.export_id or f"exp-{args.job_id}-scene"
     asset_name = f"castcut-export-{export_id}.mp4" if args.export_id else f"castcut-scene-{args.job_id}.mp4"
     final = os.path.join(args.work_dir, asset_name)
-    verif = export_segments(src, segments, final, audio_track=chosen_audio_track,
+    rendered = export_segments(src, segments, final, audio_track=chosen_audio_track,
                             resolution=chosen_resolution, temp_dir=args.work_dir)
-    s_before = verif['size_before_bytes']
-    s_after = verif["size_bytes"]
+    s_before = rendered['size_before_bytes']
+    s_after = rendered["size_bytes"]
 
     print(f"[scene-export] size before compression: {human_size(s_before)}", flush=True)
     print(f"[scene-export] size after  compression: {human_size(s_after)} "
           f"({100 * s_after / max(1, s_before):.0f}% of intermediate)", flush=True)
-    print(f"[scene-export] effective bitrate: {verif['bitrate_kbps']} kbps ({verif['bitrate_bps']} bps)", flush=True)
+    print(f"[scene-export] effective bitrate: {rendered['bitrate_kbps']} kbps ({rendered['bitrate_bps']} bps)", flush=True)
 
     ai_label = data.get("title", "") or "AI Scene Edit"
     summary = {
@@ -163,7 +163,7 @@ def main() -> None:
         "job_id": args.job_id,
         "type": "ai",
         "label": ai_label,
-        "ok": True,
+        "ok": False,
         "title": ai_label,
         "segments": len(segments),
         "total_duration": round(total_cut_duration, 1),
@@ -173,16 +173,16 @@ def main() -> None:
         "size_before_human": human_size(s_before),
         "size_after_human": human_size(s_after),
         "size_human": human_size(s_after),
-        "bitrate_kbps": verif["bitrate_kbps"],
-        "video_bitrate_kbps": verif["video_bitrate_kbps"],
-        "bitrate_bps": verif["bitrate_bps"],
-        "effective_bitrate": f"{verif['bitrate_kbps']} kbps",
+        "bitrate_kbps": rendered["bitrate_kbps"],
+        "video_bitrate_kbps": rendered["video_bitrate_kbps"],
+        "bitrate_bps": rendered["bitrate_bps"],
+        "effective_bitrate": f"{rendered['bitrate_kbps']} kbps",
         "audio_track": chosen_audio_track,
         "resolution": chosen_resolution,
         "audio_track_label": chosen_track_info.get("label") if chosen_track_info else ("No audio" if not has_audio else None),
         "asset_name": os.path.basename(final),
         "encode_path": f"Mobile profile: H.264 Main@L4.1, {chosen_resolution}, 0 B-frames, mp42, faststart, AAC 128k stereo, <=2000 kbps",
-        "status": "done",
+        "status": "rendered",
     }
 
     # Write legacy scene/export.json

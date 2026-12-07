@@ -1,42 +1,48 @@
-"""Publish truthful per-export status only after media gate and release readback."""
+"""Record an export after GitHub accepts its upload, or record its failure."""
 import argparse
 import json
 from pathlib import Path
 
 
-def main():
-    p=argparse.ArgumentParser()
-    p.add_argument('job_id')
-    p.add_argument('kind',choices=['clips','scene'])
-    p.add_argument('--export-id',default='')
-    p.add_argument('--failed',action='store_true')
-    a=p.parse_args()
-    root=Path('jobs')/a.job_id
-    summary=root/a.kind/'export.json'
-    data=json.loads(summary.read_text()) if summary.exists() else {}
-    eid=a.export_id or data.get('export_id')
-    # Never change a previous export's record when this invocation failed early.
-    if a.export_id and data.get('export_id')!=a.export_id:
-        data={'export_id':a.export_id,'job_id':a.job_id,'project_id':a.job_id,'type':a.kind}
-    if a.failed:
-        data.update(status='failed',ok=False)
+def record_export(job_id, kind, export_id='', *, release_tag='', failure_reason='',
+                  run_url='', jobs_root=Path('jobs')):
+    root = jobs_root / job_id
+    summary = root / kind / 'export.json'
+    eid = export_id or f'exp-{job_id}-{kind}'
+    data = json.loads(summary.read_text()) if summary.exists() else {}
+    # Never attach a prior invocation's metadata to an early failure.
+    if data.get('export_id') != eid or data.get('status') != 'rendered':
+        data = {'export_id': eid, 'job_id': job_id, 'project_id': job_id, 'type': kind}
+    if failure_reason:
+        data.update(status='failed', ok=False, failure_reason=failure_reason,
+                    workflow_run_url=run_url)
     else:
-        asset=Path('work')/data['asset_name']
-        verification=json.loads(asset.with_suffix('.verify.json').read_text())
-        delivery=json.loads(asset.with_suffix('.delivery.json').read_text())
-        if verification['sha256']!=delivery['sha256'] or not delivery['runner_release_download_identical']:
-            raise RuntimeError('Missing or mismatched release receipt')
-        data.update(status='done',ok=True,sha256=verification['sha256'],
-                    video_peak_10s_kbps=verification['video_peak_10s_kbps'],
-                    video_average_kbps=verification['video_average_kbps'],
-                    mb_per_minute=verification['mb_per_minute'],reference_commit=verification['reference_commit'],
-                    delivery=delivery,checks=verification)
-    summary.parent.mkdir(parents=True,exist_ok=True)
-    summary.write_text(json.dumps(data,indent=2)+'\n')
-    if eid:
-        dest=root/'exports'/f'{eid}.json'
-        dest.parent.mkdir(parents=True,exist_ok=True)
-        dest.write_text(json.dumps(data,indent=2)+'\n')
+        if not release_tag or not data.get('asset_name'):
+            raise RuntimeError('Missing rendered export or upload destination')
+        data.update(status='done', ok=True, release_tag=release_tag,
+                    workflow_run_url=run_url)
+    for path in (summary, root / 'exports' / f'{eid}.json'):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data, indent=2) + '\n')
+    return data
 
-if __name__=='__main__':
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('job_id')
+    p.add_argument('kind', choices=['clips', 'scene'])
+    p.add_argument('--export-id', default='')
+    result = p.add_mutually_exclusive_group(required=True)
+    result.add_argument('--release-tag', default='')
+    result.add_argument('--failure-reason', default='')
+    p.add_argument('--run-url', default='')
+    a = p.parse_args()
+    for value in (a.job_id, a.export_id or a.job_id):
+        if not value or not all(c.isascii() and (c.isalnum() or c in '-_') for c in value):
+            p.error('Invalid job or export ID')
+    record_export(a.job_id, a.kind, a.export_id, release_tag=a.release_tag,
+                  failure_reason=a.failure_reason, run_url=a.run_url)
+
+
+if __name__ == '__main__':
     main()

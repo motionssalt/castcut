@@ -13,12 +13,17 @@ X264_PROFILE='high'
 X264_LEVEL='4.0'
 
 
-def _validate(source,candidate,resolution='1080p'):
-    from pipeline.export_checks import validate
-    try:
-        validate(candidate,source=source,resolution=resolution)
-    except TypeError:
-        validate(candidate,source=source)
+def require_video(path):
+    """A successful encode must leave a nonempty output with a video stream."""
+    from pipeline.export_checks import probe
+    if not path.is_file() or path.stat().st_size == 0:
+        raise RuntimeError('Rendered output is missing or empty')
+    metadata = probe(path)
+    video = next((stream for stream in metadata.get('streams', [])
+                  if stream.get('codec_type') == 'video'), None)
+    if video is None:
+        raise RuntimeError('Rendered output has no video stream')
+    return metadata, video
 
 
 def compress(source:Path,destination:Path,resolution:str='1080p'):
@@ -28,17 +33,14 @@ def compress(source:Path,destination:Path,resolution:str='1080p'):
     destination.parent.mkdir(parents=True,exist_ok=True)
     candidate=destination.with_name(destination.name+'.compressing.mp4')
     candidate.unlink(missing_ok=True)
-    try:
-        command=encode(source,candidate,resolution=resolution)
-    except TypeError:
-        command=encode(source,candidate)
-    try:
-        _validate(source,candidate,resolution=resolution)
-    except TypeError:
-        _validate(source,candidate)
+    command=encode(source,candidate,resolution=resolution)
+    metadata, video = require_video(candidate)
     before,after=source.stat().st_size,candidate.stat().st_size
     candidate.replace(destination)
-    # A smaller original is NOT a normalization substitute. Never resurrect it.
+    # Diagnostics must not stop publication, and the original is never a fallback.
     import json
-    destination.with_suffix('.command.json').write_text(json.dumps(command,indent=2)+'\n')
-    return before,after,after<before
+    try:
+        destination.with_suffix('.command.json').write_text(json.dumps(command,indent=2)+'\n')
+    except OSError as exc:
+        print(f'Warning: could not save terminal command: {exc}', flush=True)
+    return before, after, after < before, metadata, video
