@@ -5,12 +5,12 @@
   "content_type": "irl",
   "created_at_epoch": 1796571659,
   "created_at": "2026-12-06T15:40:59Z",
-  "updated_at": "2026-12-06T17:05:11Z",
-  "updated_at_epoch": 1796576711,
+  "updated_at": "2026-12-07T06:57:51Z",
+  "updated_at_epoch": 1796626671,
   "expires_at_epoch": 1796658059,
   "state": "ready",
   "message": "Project ready \u2014 required release assets verified.",
-  "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/47675865442",
+  "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/47767876863",
   "tasks": {
     "ingest": {
       "name": "Ingest",
