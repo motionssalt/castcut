@@ -21621,20 +21621,20 @@
   },
   "fix_download_gate": {
     "F1": {
-      "status": "implemented_verifying",
-      "notes": "Missing color_primaries blocked original run; strict checks removed without encoder changes. Clips release upload/record done (47767977571); scene rerun 47767876863 in progress."
+      "status": "done",
+      "notes": "Removed double in-process validation, Actions verification, and SHA receipt. Scene 47767876863 and Clips 47768568151 succeeded; production asset 844331800 is uploaded and done, despite absent color_primaries."
     },
     "F2": {
       "status": "blocked_deploy",
-      "notes": "Old media receipts and SHA requirement removed in application; Node tests and local Wrangler build pass. Live Pages still serves prior code."
+      "notes": "Implemented and tested locally, including older completed records and live GitHub upstream range bytes; live Pages still serves the old gate due to deploy rejection."
     },
     "F3": {
-      "status": "implemented_verifying",
-      "notes": "Export records and UI display specific failure reasons and Actions links; invalid-audio run 47768386578 is the negative proof."
+      "status": "done",
+      "notes": "Invalid-audio run 47768386578 skipped upload and recorded the real reason and Actions link; UI regression validates rendering."
     },
     "F4": {
       "status": "blocked_deploy",
-      "notes": "Pages Actions 47767942092 and 47768161217 failed with Cloudflare 10000. Replace the GitHub Actions CLOUDFLARE_API_TOKEN secret with a valid Cloudflare Pages Edit token for the project account and rerun deploy.yml; supplied Cloudflare token is check-only. Local tests and workflow proofs tracked in docs/FINDINGS.md."
+      "notes": "CI 47768503286 passed. Verified full production MP4 download from GitHub release. Only live Pages rollout and verification remain: deploy runs 47767942092 and 47768161217 failed with Cloudflare 10000. Replace the GitHub Actions CLOUDFLARE_API_TOKEN secret with a valid Cloudflare Pages Edit token for the project account and rerun deploy.yml. Android playback was not tested."
     }
   }
 }
