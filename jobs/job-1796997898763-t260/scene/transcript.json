@@ -1,0 +1,3634 @@
+{
+  "version": 1,
+  "source": "speech_recognition",
+  "language": "en",
+  "language_probability": 0.981,
+  "model": "faster-whisper/tiny",
+  "segments": [
+    {
+      "start": 1.81,
+      "end": 3.51,
+      "text": "Previously on the Vampire Diaries."
+    },
+    {
+      "start": 3.51,
+      "end": 6.51,
+      "text": "Rover Century, I have lived in secret until now."
+    },
+    {
+      "start": 6.51,
+      "end": 8.51,
+      "text": "I know the risk, but I have to know her."
+    },
+    {
+      "start": 8.51,
+      "end": 10.01,
+      "text": "What are you?"
+    },
+    {
+      "start": 10.01,
+      "end": 11.01,
+      "text": "I'm a vampire."
+    },
+    {
+      "start": 11.01,
+      "end": 12.31,
+      "text": "You must be in this pierce."
+    },
+    {
+      "start": 12.31,
+      "end": 13.61,
+      "text": "Please, call me Catherine."
+    },
+    {
+      "start": 13.61,
+      "end": 15.61,
+      "text": "I was never in love with you, Catherine."
+    },
+    {
+      "start": 15.61,
+      "end": 16.81,
+      "text": "None of my feelings were real."
+    },
+    {
+      "start": 16.81,
+      "end": 18.31,
+      "text": "I believe what you want, step in."
+    },
+    {
+      "start": 18.31,
+      "end": 19.31,
+      "text": "And I know the truth."
+    },
+    {
+      "start": 19.31,
+      "end": 21.31,
+      "text": "So the black sheep returns."
+    },
+    {
+      "start": 21.31,
+      "end": 23.31,
+      "text": "Tyler, who's the guy with Carol?"
+    },
+    {
+      "start": 23.31,
+      "end": 24.31,
+      "text": "Mason Lockeway."
+    },
+    {
+      "start": 24.31,
+      "end": 26.31,
+      "text": "You know where I'm finding family artifacts stuff?"
+    },
+    {
+      "start": 26.31,
+      "end": 28.31,
+      "text": "I'm just looking for this old piece of my mom's."
+    },
+    {
+      "start": 28.31,
+      "end": 29.31,
+      "text": "It's a moonstone."
+    },
+    {
+      "start": 29.31,
+      "end": 30.91,
+      "text": "I think the Lockewood's in the family secret."
+    },
+    {
+      "start": 30.91,
+      "end": 34.91,
+      "text": "They're not vampires or something else, but I can throw up."
+    },
+    {
+      "start": 34.91,
+      "end": 35.91,
+      "text": "Where wills?"
+    },
+    {
+      "start": 35.91,
+      "end": 37.91,
+      "text": "Who's you?"
+    },
+    {
+      "start": 37.91,
+      "end": 40.91,
+      "text": "I've had a blood and catholic killer."
+    },
+    {
+      "start": 40.91,
+      "end": 42.91,
+      "text": "Maybe this would be equals."
+    },
+    {
+      "start": 42.91,
+      "end": 44.91,
+      "text": "Because I'm starving."
+    },
+    {
+      "start": 44.91,
+      "end": 46.91,
+      "text": "I love Catherine."
+    },
+    {
+      "start": 46.91,
+      "end": 48.91,
+      "text": "Don't be frightened."
+    },
+    {
+      "start": 48.91,
+      "end": 50.91,
+      "text": "We're going to have so much fun together."
+    },
+    {
+      "start": 50.91,
+      "end": 55.64,
+      "text": "Look who found his dancing shoes."
+    },
+    {
+      "start": 55.64,
+      "end": 60.64,
+      "text": "Uh, no touching Mr. Salvatore, those are the roles."
+    },
+    {
+      "start": 60.64,
+      "end": 63.64,
+      "text": "I thought you didn't believe in the rules."
+    },
+    {
+      "start": 63.64,
+      "end": 67.64,
+      "text": "My brother's still upset that he chose me to escort you."
+    },
+    {
+      "start": 67.64,
+      "end": 71.64,
+      "text": "Well, Damon needs to concede that his younger brother is a better dancer."
+    },
+    {
+      "start": 71.64,
+      "end": 73.64,
+      "text": "Hmm."
+    },
+    {
+      "start": 73.64,
+      "end": 74.64,
+      "text": "Hmm."
+    },
+    {
+      "start": 74.64,
+      "end": 75.64,
+      "text": "Hmm."
+    },
+    {
+      "start": 75.64,
+      "end": 77.64,
+      "text": "Looks like he found someone to occupy his time."
+    },
+    {
+      "start": 77.64,
+      "end": 89.49,
+      "text": "Stuff in don't."
+    },
+    {
+      "start": 89.49,
+      "end": 95.84,
+      "text": "Elena."
+    },
+    {
+      "start": 95.84,
+      "end": 112.39,
+      "text": "It's your turn."
+    },
+    {
+      "start": 112.39,
+      "end": 117.75,
+      "text": "I'm paired alone."
+    },
+    {
+      "start": 117.75,
+      "end": 124.86,
+      "text": "It hurts."
+    },
+    {
+      "start": 124.86,
+      "end": 125.86,
+      "text": "Doesn't it?"
+    },
+    {
+      "start": 125.86,
+      "end": 133.11,
+      "text": "You know how I feel."
+    },
+    {
+      "start": 133.11,
+      "end": 134.11,
+      "text": "Don't fight at stuff."
+    },
+    {
+      "start": 135.11,
+      "end": 136.11,
+      "text": "You love me once."
+    },
+    {
+      "start": 136.11,
+      "end": 139.55,
+      "text": "You love me again."
+    },
+    {
+      "start": 143.44,
+      "end": 145.44,
+      "text": "I love you, stuff."
+    },
+    {
+      "start": 145.44,
+      "end": 147.44,
+      "text": "We'll be together again."
+    },
+    {
+      "start": 147.44,
+      "end": 163.99,
+      "text": "Hey, okay."
+    },
+    {
+      "start": 163.99,
+      "end": 186.38,
+      "text": "You have to admit I am getting better at this."
+    },
+    {
+      "start": 186.38,
+      "end": 193.08,
+      "text": "It was easy to get inside of your head."
+    },
+    {
+      "start": 193.08,
+      "end": 196.08,
+      "text": "You completely forsaken your nature."
+    },
+    {
+      "start": 196.08,
+      "end": 201.07,
+      "text": "We're really going to do this again."
+    },
+    {
+      "start": 201.07,
+      "end": 206.07,
+      "text": "Well, now I could grip your shreds and do my nails at the same time."
+    },
+    {
+      "start": 206.07,
+      "end": 207.07,
+      "text": "What do you want?"
+    },
+    {
+      "start": 207.07,
+      "end": 208.07,
+      "text": "I wanted to see you."
+    },
+    {
+      "start": 209.07,
+      "end": 211.07,
+      "text": "Mr. Stefan."
+    },
+    {
+      "start": 211.07,
+      "end": 213.07,
+      "text": "Dolls me for a little while, please."
+    },
+    {
+      "start": 213.07,
+      "end": 216.48,
+      "text": "Why are you back in town?"
+    },
+    {
+      "start": 216.48,
+      "end": 217.48,
+      "text": "Three reasons."
+    },
+    {
+      "start": 217.48,
+      "end": 218.48,
+      "text": "You?"
+    },
+    {
+      "start": 218.48,
+      "end": 219.48,
+      "text": "You?"
+    },
+    {
+      "start": 219.48,
+      "end": 220.48,
+      "text": "And you?"
+    },
+    {
+      "start": 220.48,
+      "end": 222.48,
+      "text": "So I can't point get that down."
+    },
+    {
+      "start": 222.48,
+      "end": 223.48,
+      "text": "It's just kind of..."
+    },
+    {
+      "start": 223.48,
+      "end": 224.48,
+      "text": "Hmm."
+    },
+    {
+      "start": 224.48,
+      "end": 225.48,
+      "text": "Get stuck in my throat."
+    },
+    {
+      "start": 225.48,
+      "end": 227.48,
+      "text": "Well, you know, it's the truth."
+    },
+    {
+      "start": 227.48,
+      "end": 230.48,
+      "text": "Deep down inside that gorgeous body of yours."
+    },
+    {
+      "start": 230.48,
+      "end": 232.48,
+      "text": "It's the stuff in the found love with me."
+    },
+    {
+      "start": 232.48,
+      "end": 245.76,
+      "text": "What do you want?"
+    },
+    {
+      "start": 245.76,
+      "end": 249.76,
+      "text": "So this is where you spend your time when you're not just having people in the back."
+    },
+    {
+      "start": 249.76,
+      "end": 251.76,
+      "text": "I tricked you into telling you the truth."
+    },
+    {
+      "start": 251.76,
+      "end": 253.76,
+      "text": "That's not stopping you in the back."
+    },
+    {
+      "start": 253.76,
+      "end": 255.76,
+      "text": "It's using your own tactics against you."
+    },
+    {
+      "start": 255.76,
+      "end": 257.76,
+      "text": "Where are you going?"
+    },
+    {
+      "start": 257.76,
+      "end": 259.76,
+      "text": "Made myself clear, Damon."
+    },
+    {
+      "start": 259.76,
+      "end": 261.76,
+      "text": "I want nothing to do with you."
+    },
+    {
+      "start": 261.76,
+      "end": 262.76,
+      "text": "Okay."
+    },
+    {
+      "start": 262.76,
+      "end": 263.76,
+      "text": "See you, Jenna's barbecue."
+    },
+    {
+      "start": 263.76,
+      "end": 268.84,
+      "text": "How did you know about Jenna's barbecue?"
+    },
+    {
+      "start": 268.84,
+      "end": 270.84,
+      "text": "It was my idea."
+    },
+    {
+      "start": 270.84,
+      "end": 272.84,
+      "text": "Jenna went to high school in the Mason Law School."
+    },
+    {
+      "start": 272.84,
+      "end": 276.84,
+      "text": "So I figured a social gathering would be a good way to get to know the guy."
+    },
+    {
+      "start": 276.84,
+      "end": 279.84,
+      "text": "So I told Rick to tell Jenna and..."
+    },
+    {
+      "start": 279.84,
+      "end": 283.84,
+      "text": "Does Jenna know that you're going to be there because she's not exactly a fan of yours?"
+    },
+    {
+      "start": 283.84,
+      "end": 284.84,
+      "text": "All right."
+    },
+    {
+      "start": 284.84,
+      "end": 285.84,
+      "text": "Thank you."
+    },
+    {
+      "start": 285.84,
+      "end": 288.84,
+      "text": "I'm hoping this peach probably will pay her away."
+    },
+    {
+      "start": 288.84,
+      "end": 290.84,
+      "text": "What do you up to?"
+    },
+    {
+      "start": 290.84,
+      "end": 296.98,
+      "text": "I'm going to put some silver in the Mason Law School and put these where I will."
+    },
+    {
+      "start": 296.98,
+      "end": 297.98,
+      "text": "See the barbecue."
+    },
+    {
+      "start": 297.98,
+      "end": 302.44,
+      "text": "Your Mason, you guys second."
+    },
+    {
+      "start": 302.44,
+      "end": 304.44,
+      "text": "No, I'm going to barbecue with Jenna's son or something."
+    },
+    {
+      "start": 304.44,
+      "end": 305.44,
+      "text": "Come on, man. Give me two minutes."
+    },
+    {
+      "start": 305.44,
+      "end": 307.44,
+      "text": "All right. You can't keep dodging me."
+    },
+    {
+      "start": 307.44,
+      "end": 308.44,
+      "text": "I'm freaking out over here."
+    },
+    {
+      "start": 308.44,
+      "end": 309.44,
+      "text": "Tyler."
+    },
+    {
+      "start": 309.44,
+      "end": 311.44,
+      "text": "When you want me to say, man."
+    },
+    {
+      "start": 311.44,
+      "end": 313.44,
+      "text": "Yes, I turned into a fool."
+    },
+    {
+      "start": 313.44,
+      "end": 314.44,
+      "text": "No, it's not going to happen to you."
+    },
+    {
+      "start": 314.44,
+      "end": 316.44,
+      "text": "How do you know that?"
+    },
+    {
+      "start": 316.44,
+      "end": 318.44,
+      "text": "Because you're not going to trigger the curse."
+    },
+    {
+      "start": 318.44,
+      "end": 320.44,
+      "text": "Your dad didn't know anything about any of this."
+    },
+    {
+      "start": 320.44,
+      "end": 321.44,
+      "text": "Neither did I until it happened to me."
+    },
+    {
+      "start": 321.44,
+      "end": 322.44,
+      "text": "How does it get triggered?"
+    },
+    {
+      "start": 322.44,
+      "end": 324.44,
+      "text": "Ignorance is bliss. Trust me."
+    },
+    {
+      "start": 324.44,
+      "end": 327.44,
+      "text": "You blow back into town with some supernatural family secret."
+    },
+    {
+      "start": 327.44,
+      "end": 329.44,
+      "text": "And you expect me not to ask questions?"
+    },
+    {
+      "start": 329.44,
+      "end": 330.44,
+      "text": "I can't say anything more."
+    },
+    {
+      "start": 330.44,
+      "end": 332.44,
+      "text": "I'm sorry, Tyler."
+    },
+    {
+      "start": 332.44,
+      "end": 334.44,
+      "text": "It's just better for you if I don't."
+    },
+    {
+      "start": 334.44,
+      "end": 343.07,
+      "text": "You ever find that moonstone?"
+    },
+    {
+      "start": 343.07,
+      "end": 345.44,
+      "text": "Do you know where it is?"
+    },
+    {
+      "start": 345.44,
+      "end": 347.44,
+      "text": "It's so special about it."
+    },
+    {
+      "start": 347.44,
+      "end": 348.44,
+      "text": "I told you."
+    },
+    {
+      "start": 348.44,
+      "end": 351.44,
+      "text": "It was my mom's sentimental."
+    },
+    {
+      "start": 351.44,
+      "end": 353.44,
+      "text": "What?"
+    },
+    {
+      "start": 354.44,
+      "end": 355.44,
+      "text": "Don't worry about it."
+    },
+    {
+      "start": 355.44,
+      "end": 359.36,
+      "text": "Forget I even brought it up, right?"
+    },
+    {
+      "start": 359.36,
+      "end": 370.76,
+      "text": "See you later."
+    },
+    {
+      "start": 370.76,
+      "end": 373.76,
+      "text": "Shouldn't read someone's journal."
+    },
+    {
+      "start": 373.76,
+      "end": 374.76,
+      "text": "I know."
+    },
+    {
+      "start": 374.76,
+      "end": 375.76,
+      "text": "I'm sorry."
+    },
+    {
+      "start": 375.76,
+      "end": 377.76,
+      "text": "It was just too tempting all of here."
+    },
+    {
+      "start": 377.76,
+      "end": 379.76,
+      "text": "You heard thoughts and feelings."
+    },
+    {
+      "start": 379.76,
+      "end": 381.76,
+      "text": "Laying there on your desk for me to read."
+    },
+    {
+      "start": 381.76,
+      "end": 387.16,
+      "text": "Damien's private stuck."
+    },
+    {
+      "start": 387.16,
+      "end": 390.75,
+      "text": "It's right."
+    },
+    {
+      "start": 390.75,
+      "end": 392.75,
+      "text": "You don't do human."
+    },
+    {
+      "start": 392.75,
+      "end": 394.75,
+      "text": "I read that."
+    },
+    {
+      "start": 394.75,
+      "end": 398.75,
+      "text": "I was a read about your recent wearable of sighting."
+    },
+    {
+      "start": 398.75,
+      "end": 400.75,
+      "text": "That must've come as his rise."
+    },
+    {
+      "start": 400.75,
+      "end": 402.75,
+      "text": "Do you know about wearables?"
+    },
+    {
+      "start": 402.75,
+      "end": 405.75,
+      "text": "I know not about one."
+    },
+    {
+      "start": 405.75,
+      "end": 408.75,
+      "text": "They're bite-killed, stuffin'."
+    },
+    {
+      "start": 408.75,
+      "end": 411.75,
+      "text": "It's best to stay clear of them drinkable moon."
+    },
+    {
+      "start": 411.75,
+      "end": 413.75,
+      "text": "And how do you know this?"
+    },
+    {
+      "start": 413.75,
+      "end": 418.75,
+      "text": "Who do you think was responsible for ridding this town of vampires in 1864?"
+    },
+    {
+      "start": 418.75,
+      "end": 420.75,
+      "text": "Founding families."
+    },
+    {
+      "start": 420.75,
+      "end": 425.37,
+      "text": "Spear headed by."
+    },
+    {
+      "start": 425.37,
+      "end": 426.37,
+      "text": "Walkwoods."
+    },
+    {
+      "start": 426.37,
+      "end": 430.72,
+      "text": "You remember the founders' well, don't you?"
+    },
+    {
+      "start": 430.72,
+      "end": 433.72,
+      "text": "No one that you were dreaming about?"
+    },
+    {
+      "start": 434.72,
+      "end": 436.72,
+      "text": "That was your escort."
+    },
+    {
+      "start": 436.72,
+      "end": 439.72,
+      "text": "That was before you and Damien, you got my little secret."
+    },
+    {
+      "start": 439.72,
+      "end": 442.72,
+      "text": "Everyone, when you please join me in raising your glasses"
+    },
+    {
+      "start": 442.72,
+      "end": 445.72,
+      "text": "to my good friend, George Lockwood."
+    },
+    {
+      "start": 445.72,
+      "end": 448.72,
+      "text": "George, thank you for so bravely defending the south."
+    },
+    {
+      "start": 448.72,
+      "end": 450.72,
+      "text": "My honor, Mr. Salvatore."
+    },
+    {
+      "start": 450.72,
+      "end": 453.72,
+      "text": "After all, someone had to do it."
+    },
+    {
+      "start": 453.72,
+      "end": 454.72,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 458.72,
+      "end": 461.38,
+      "text": "You have a word, Mr. Catherine."
+    },
+    {
+      "start": 461.38,
+      "end": 463.38,
+      "text": "Grab a glass, Henry."
+    },
+    {
+      "start": 463.38,
+      "end": 464.38,
+      "text": "It's a celebration."
+    },
+    {
+      "start": 464.38,
+      "end": 470.86,
+      "text": "Please, Mr. Catherine."
+    },
+    {
+      "start": 470.86,
+      "end": 472.86,
+      "text": "I looked up at those attacks from the other night."
+    },
+    {
+      "start": 472.86,
+      "end": 474.86,
+      "text": "It wasn't vampires."
+    },
+    {
+      "start": 474.86,
+      "end": 476.86,
+      "text": "That's good news, Henry."
+    },
+    {
+      "start": 476.86,
+      "end": 477.86,
+      "text": "I mean, there's nothing to worry about."
+    },
+    {
+      "start": 477.86,
+      "end": 479.86,
+      "text": "I'm afraid you don't understand."
+    },
+    {
+      "start": 479.86,
+      "end": 482.86,
+      "text": "Those folks were torn apart in ways I've never seen before."
+    },
+    {
+      "start": 482.86,
+      "end": 490.87,
+      "text": "Then, we'll be long before the founders drop in our investigation."
+    },
+    {
+      "start": 490.87,
+      "end": 493.87,
+      "text": "We'll leave town immediately. I'll tell the others."
+    },
+    {
+      "start": 493.87,
+      "end": 496.87,
+      "text": "Relax. Henry, this town is our home"
+    },
+    {
+      "start": 496.87,
+      "end": 498.87,
+      "text": "and the vampires are my family."
+    },
+    {
+      "start": 498.87,
+      "end": 500.87,
+      "text": "I won't let anything happen to us."
+    },
+    {
+      "start": 500.87,
+      "end": 510.86,
+      "text": "From the moment I met George, I knew he'd be a problem."
+    },
+    {
+      "start": 510.86,
+      "end": 515.11,
+      "text": "So, you're saying that all the lockwoods are where wolves."
+    },
+    {
+      "start": 515.11,
+      "end": 519.11,
+      "text": "The where wolf gene runs in the lockwood family, not that there are wolves."
+    },
+    {
+      "start": 519.11,
+      "end": 521.11,
+      "text": "How many other where wolves are out there?"
+    },
+    {
+      "start": 521.11,
+      "end": 524.11,
+      "text": "I mean, is it just limited to the lockwoods?"
+    },
+    {
+      "start": 524.11,
+      "end": 528.11,
+      "text": "No. There are others. Not many."
+    },
+    {
+      "start": 528.11,
+      "end": 533.11,
+      "text": "The practically extinct, the main thing is now in books and really bad movies."
+    },
+    {
+      "start": 533.11,
+      "end": 541.57,
+      "text": "Yeah, that's a question."
+    },
+    {
+      "start": 543.57,
+      "end": 545.57,
+      "text": "Why did you keep this picture?"
+    },
+    {
+      "start": 545.57,
+      "end": 552.5,
+      "text": "Why not burn it?"
+    },
+    {
+      "start": 552.5,
+      "end": 554.5,
+      "text": "Tear it up."
+    },
+    {
+      "start": 554.5,
+      "end": 556.5,
+      "text": "You want to know why I came back?"
+    },
+    {
+      "start": 556.5,
+      "end": 558.5,
+      "text": "I'll have a better question."
+    },
+    {
+      "start": 558.5,
+      "end": 560.5,
+      "text": "Why did you?"
+    },
+    {
+      "start": 560.5,
+      "end": 562.5,
+      "text": "For Elena?"
+    },
+    {
+      "start": 562.5,
+      "end": 564.5,
+      "text": "No."
+    },
+    {
+      "start": 564.5,
+      "end": 568.5,
+      "text": "You came back here to follow with me all over again."
+    },
+    {
+      "start": 568.5,
+      "end": 569.5,
+      "text": "Didn't you?"
+    },
+    {
+      "start": 569.5,
+      "end": 649.05,
+      "text": "It's right here we're going to tell me why you came back to Mystic Falls, aren't you?"
+    },
+    {
+      "start": 649.05,
+      "end": 650.05,
+      "text": "You didn't have to do this."
+    },
+    {
+      "start": 650.05,
+      "end": 652.05,
+      "text": "Answer the question."
+    },
+    {
+      "start": 653.05,
+      "end": 654.05,
+      "text": "I came back for you."
+    },
+    {
+      "start": 654.05,
+      "end": 682.16,
+      "text": "We're going to play by my rules now."
+    },
+    {
+      "start": 682.16,
+      "end": 689.76,
+      "text": "What do you mean now?"
+    },
+    {
+      "start": 689.76,
+      "end": 690.76,
+      "text": "We're going to do that night at the Founder's Ball."
+    },
+    {
+      "start": 690.76,
+      "end": 692.76,
+      "text": "No, I don't want to hear any more stories about the past."
+    },
+    {
+      "start": 692.76,
+      "end": 694.76,
+      "text": "Yes, you do, Stefan."
+    },
+    {
+      "start": 694.76,
+      "end": 696.76,
+      "text": "That's exactly what you want to hear."
+    },
+    {
+      "start": 696.76,
+      "end": 706.12,
+      "text": "Does this mean I can finally have you all to myself?"
+    },
+    {
+      "start": 706.12,
+      "end": 709.12,
+      "text": "Your father's outdone himself."
+    },
+    {
+      "start": 709.12,
+      "end": 712.12,
+      "text": "Yeah, I know my father. He'll want to throw a founders party every year."
+    },
+    {
+      "start": 712.12,
+      "end": 713.12,
+      "text": "Hmm."
+    },
+    {
+      "start": 713.12,
+      "end": 719.85,
+      "text": "I must admit, I have rather surprised that you'd come looking for me."
+    },
+    {
+      "start": 719.85,
+      "end": 722.85,
+      "text": "Because you're the rope and the saver to a brother's toe before."
+    },
+    {
+      "start": 722.85,
+      "end": 725.85,
+      "text": "No, because I'm a vampire who could kill you in your sleep."
+    },
+    {
+      "start": 725.85,
+      "end": 730.0,
+      "text": "I beg your pardon."
+    },
+    {
+      "start": 730.0,
+      "end": 732.0,
+      "text": "Relax, Strahd."
+    },
+    {
+      "start": 732.0,
+      "end": 734.0,
+      "text": "I know you know my secret."
+    },
+    {
+      "start": 734.0,
+      "end": 736.0,
+      "text": "This conversation is over."
+    },
+    {
+      "start": 737.0,
+      "end": 739.0,
+      "text": "And I know your secret, too."
+    },
+    {
+      "start": 739.0,
+      "end": 743.0,
+      "text": "And I know that your extra strong only not as strong."
+    },
+    {
+      "start": 743.0,
+      "end": 751.01,
+      "text": "How do you know who I am?"
+    },
+    {
+      "start": 751.01,
+      "end": 754.01,
+      "text": "I think that I would settle and do it down without knowing my enemies."
+    },
+    {
+      "start": 754.01,
+      "end": 758.12,
+      "text": "What do you want?"
+    },
+    {
+      "start": 758.12,
+      "end": 761.62,
+      "text": "What do you want?"
+    },
+    {
+      "start": 776.06,
+      "end": 778.06,
+      "text": "Thanks for letting me invite Caroline."
+    },
+    {
+      "start": 778.06,
+      "end": 780.06,
+      "text": "She could use a day of distraction."
+    },
+    {
+      "start": 780.06,
+      "end": 782.06,
+      "text": "She's not the plus one I'm worried about."
+    },
+    {
+      "start": 782.06,
+      "end": 784.06,
+      "text": "Why is Damon coming?"
+    },
+    {
+      "start": 784.06,
+      "end": 787.06,
+      "text": "Because Alaric is a pity to take her."
+    },
+    {
+      "start": 787.06,
+      "end": 788.06,
+      "text": "Mom's going to be nice."
+    },
+    {
+      "start": 788.06,
+      "end": 794.43,
+      "text": "Be nice when Damon learns to keep his paws off you."
+    },
+    {
+      "start": 794.43,
+      "end": 797.43,
+      "text": "Ah, good news. Found the shot glasses."
+    },
+    {
+      "start": 797.43,
+      "end": 799.43,
+      "text": "That would be my answer."
+    },
+    {
+      "start": 799.43,
+      "end": 802.43,
+      "text": "We're here 10 minutes and already I'm back under the bleachers at the pet rally."
+    },
+    {
+      "start": 802.43,
+      "end": 804.43,
+      "text": "Just like all the time, sir."
+    },
+    {
+      "start": 804.43,
+      "end": 807.43,
+      "text": "Only I didn't swipe this bottle from my old man."
+    },
+    {
+      "start": 807.43,
+      "end": 810.43,
+      "text": "Oh, the expensive stuff."
+    },
+    {
+      "start": 810.43,
+      "end": 811.43,
+      "text": "Like you already."
+    },
+    {
+      "start": 811.43,
+      "end": 813.43,
+      "text": "Just happy to be invited."
+    },
+    {
+      "start": 813.43,
+      "end": 815.43,
+      "text": "Oh, thank Rick. This was his idea."
+    },
+    {
+      "start": 815.43,
+      "end": 816.43,
+      "text": "Really?"
+    },
+    {
+      "start": 816.43,
+      "end": 819.43,
+      "text": "Yeah, I thought it'd be nice to meet some of Jenna's old high school friends."
+    },
+    {
+      "start": 819.43,
+      "end": 821.43,
+      "text": "Think a little dirt."
+    },
+    {
+      "start": 821.43,
+      "end": 822.43,
+      "text": "Oh, I've got dirt."
+    },
+    {
+      "start": 822.43,
+      "end": 823.43,
+      "text": "I've got dirt."
+    },
+    {
+      "start": 823.43,
+      "end": 824.43,
+      "text": "I have no secrets."
+    },
+    {
+      "start": 824.43,
+      "end": 826.43,
+      "text": "Only dirty shame."
+    },
+    {
+      "start": 826.43,
+      "end": 828.43,
+      "text": "To dirty shame."
+    },
+    {
+      "start": 828.43,
+      "end": 829.43,
+      "text": "Cheers."
+    },
+    {
+      "start": 829.43,
+      "end": 830.43,
+      "text": "Hey."
+    },
+    {
+      "start": 830.43,
+      "end": 833.22,
+      "text": "Damon."
+    },
+    {
+      "start": 833.22,
+      "end": 835.22,
+      "text": "We're just doing shots."
+    },
+    {
+      "start": 835.22,
+      "end": 837.22,
+      "text": "Let me do you shot glass, buddy."
+    },
+    {
+      "start": 837.22,
+      "end": 838.22,
+      "text": "Here."
+    },
+    {
+      "start": 838.22,
+      "end": 843.45,
+      "text": "New line."
+    },
+    {
+      "start": 843.45,
+      "end": 845.45,
+      "text": "He doesn't like me very much."
+    },
+    {
+      "start": 845.45,
+      "end": 846.45,
+      "text": "We have a met."
+    },
+    {
+      "start": 846.45,
+      "end": 847.45,
+      "text": "Mason Lockwood."
+    },
+    {
+      "start": 847.45,
+      "end": 848.45,
+      "text": "Oh, sure."
+    },
+    {
+      "start": 848.45,
+      "end": 850.45,
+      "text": "Hey, Damon's old toy."
+    },
+    {
+      "start": 850.45,
+      "end": 851.45,
+      "text": "I know."
+    },
+    {
+      "start": 851.45,
+      "end": 853.45,
+      "text": "There's great things about you."
+    },
+    {
+      "start": 853.45,
+      "end": 854.45,
+      "text": "Really?"
+    },
+    {
+      "start": 854.45,
+      "end": 855.45,
+      "text": "That's weird."
+    },
+    {
+      "start": 855.45,
+      "end": 857.45,
+      "text": "Some a dick."
+    },
+    {
+      "start": 857.45,
+      "end": 858.45,
+      "text": "Hey."
+    },
+    {
+      "start": 858.45,
+      "end": 860.45,
+      "text": "I'm just checking in."
+    },
+    {
+      "start": 860.45,
+      "end": 862.45,
+      "text": "Did you get my message about Jenna's barbecue?"
+    },
+    {
+      "start": 862.45,
+      "end": 866.92,
+      "text": "Call me when he can."
+    },
+    {
+      "start": 866.92,
+      "end": 868.92,
+      "text": "Is that stuff in?"
+    },
+    {
+      "start": 868.92,
+      "end": 869.92,
+      "text": "Yeah."
+    },
+    {
+      "start": 869.92,
+      "end": 870.92,
+      "text": "He hasn't called me back."
+    },
+    {
+      "start": 870.92,
+      "end": 872.92,
+      "text": "I'm trying to decide if I should be worried."
+    },
+    {
+      "start": 872.92,
+      "end": 874.92,
+      "text": "I'm sure he's fine."
+    },
+    {
+      "start": 874.92,
+      "end": 875.92,
+      "text": "Dot."
+    },
+    {
+      "start": 875.92,
+      "end": 877.92,
+      "text": "I cannot stop eating."
+    },
+    {
+      "start": 877.92,
+      "end": 880.92,
+      "text": "Stephens has a great way to supplement the cravings."
+    },
+    {
+      "start": 880.92,
+      "end": 882.92,
+      "text": "Well, it's horrible."
+    },
+    {
+      "start": 882.92,
+      "end": 887.92,
+      "text": "Just fighting the urge for blood every minute of every day."
+    },
+    {
+      "start": 887.92,
+      "end": 889.92,
+      "text": "I know that stuff really hates that part."
+    },
+    {
+      "start": 889.92,
+      "end": 890.92,
+      "text": "So."
+    },
+    {
+      "start": 890.92,
+      "end": 891.92,
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 891.92,
+      "end": 896.61,
+      "text": "I mean, he hates that you're a constant temptation."
+    },
+    {
+      "start": 896.61,
+      "end": 897.61,
+      "text": "He said that."
+    },
+    {
+      "start": 897.61,
+      "end": 900.61,
+      "text": "The desire to rip out your jugular every time he's with you."
+    },
+    {
+      "start": 900.61,
+      "end": 901.61,
+      "text": "Trust me."
+    },
+    {
+      "start": 901.61,
+      "end": 902.61,
+      "text": "It's there."
+    },
+    {
+      "start": 902.61,
+      "end": 905.61,
+      "text": "Well, it's why I had to break up with math."
+    },
+    {
+      "start": 905.61,
+      "end": 909.14,
+      "text": "Hey."
+    },
+    {
+      "start": 909.14,
+      "end": 910.14,
+      "text": "Who's ready?"
+    },
+    {
+      "start": 910.14,
+      "end": 911.14,
+      "text": "Come get him."
+    },
+    {
+      "start": 911.14,
+      "end": 912.14,
+      "text": "Finally."
+    },
+    {
+      "start": 912.14,
+      "end": 914.14,
+      "text": "I'm starving."
+    },
+    {
+      "start": 914.14,
+      "end": 921.0,
+      "text": "Yeah, we could sit here as long as you want."
+    },
+    {
+      "start": 921.0,
+      "end": 924.0,
+      "text": "And when he started to desiccate,"
+    },
+    {
+      "start": 924.0,
+      "end": 927.0,
+      "text": "there's a tune when you're a name on it."
+    },
+    {
+      "start": 927.0,
+      "end": 930.28,
+      "text": "I've been doing all the talking."
+    },
+    {
+      "start": 930.28,
+      "end": 932.28,
+      "text": "It's your turn."
+    },
+    {
+      "start": 932.28,
+      "end": 935.28,
+      "text": "Do you pretend to be human when you're with Atlanta?"
+    },
+    {
+      "start": 935.28,
+      "end": 936.28,
+      "text": "Is that the appeal?"
+    },
+    {
+      "start": 936.28,
+      "end": 939.28,
+      "text": "Actually, I don't pretend to be anything when I'm with her."
+    },
+    {
+      "start": 939.28,
+      "end": 941.28,
+      "text": "That's a whole point."
+    },
+    {
+      "start": 941.28,
+      "end": 943.28,
+      "text": "I get to just be myself."
+    },
+    {
+      "start": 943.28,
+      "end": 944.28,
+      "text": "Does she know that you love me?"
+    },
+    {
+      "start": 944.28,
+      "end": 949.26,
+      "text": "I don't."
+    },
+    {
+      "start": 949.26,
+      "end": 951.26,
+      "text": "That's where you're wrong, Stephens."
+    },
+    {
+      "start": 951.26,
+      "end": 956.72,
+      "text": "Bring me home that night."
+    },
+    {
+      "start": 956.72,
+      "end": 963.84,
+      "text": "I'd love that time, Stephens."
+    },
+    {
+      "start": 963.84,
+      "end": 965.84,
+      "text": "I'm going to be fun on staying in Mississippi Falls."
+    },
+    {
+      "start": 965.84,
+      "end": 967.84,
+      "text": "As long as I'm wanted."
+    },
+    {
+      "start": 967.84,
+      "end": 970.84,
+      "text": "Your father has been very kind to give me shelter."
+    },
+    {
+      "start": 970.84,
+      "end": 971.84,
+      "text": "I could be not."
+    },
+    {
+      "start": 971.84,
+      "end": 973.84,
+      "text": "I was in your family in the fire."
+    },
+    {
+      "start": 973.84,
+      "end": 974.84,
+      "text": "Great for you."
+    },
+    {
+      "start": 974.84,
+      "end": 976.84,
+      "text": "Made it out of Atlanta."
+    },
+    {
+      "start": 976.84,
+      "end": 979.84,
+      "text": "So I gather and want it."
+    },
+    {
+      "start": 979.84,
+      "end": 985.24,
+      "text": "Very much so."
+    },
+    {
+      "start": 985.24,
+      "end": 990.24,
+      "text": "I know we've only known each other for a short while."
+    },
+    {
+      "start": 990.24,
+      "end": 997.63,
+      "text": "And I know I've been in competition for your factions."
+    },
+    {
+      "start": 997.63,
+      "end": 1002.63,
+      "text": "I've never met a woman quite like you."
+    },
+    {
+      "start": 1002.63,
+      "end": 1005.63,
+      "text": "I look at you and I see."
+    },
+    {
+      "start": 1005.63,
+      "end": 1044.79,
+      "text": "Do you see what you don't know about me, Stephens?"
+    },
+    {
+      "start": 1044.79,
+      "end": 1046.79,
+      "text": "More to learn and love."
+    },
+    {
+      "start": 1046.79,
+      "end": 1047.79,
+      "text": "I'm going to say good night."
+    },
+    {
+      "start": 1047.79,
+      "end": 1050.68,
+      "text": "Have upset you?"
+    },
+    {
+      "start": 1050.68,
+      "end": 1051.68,
+      "text": "No."
+    },
+    {
+      "start": 1051.68,
+      "end": 1054.85,
+      "text": "You haven't upset me."
+    },
+    {
+      "start": 1054.85,
+      "end": 1055.85,
+      "text": "You've just harassed me."
+    },
+    {
+      "start": 1055.85,
+      "end": 1071.45,
+      "text": "What are you doing here?"
+    },
+    {
+      "start": 1071.45,
+      "end": 1074.89,
+      "text": "Told you I would come."
+    },
+    {
+      "start": 1074.89,
+      "end": 1076.89,
+      "text": "Well, I'm tired."
+    },
+    {
+      "start": 1076.89,
+      "end": 1078.89,
+      "text": "You should go."
+    },
+    {
+      "start": 1078.89,
+      "end": 1081.89,
+      "text": "Did my little brother's confession overwhelm you?"
+    },
+    {
+      "start": 1081.89,
+      "end": 1083.89,
+      "text": "You shouldn't ease strong."
+    },
+    {
+      "start": 1083.89,
+      "end": 1090.53,
+      "text": "What's my love, no, no?"
+    },
+    {
+      "start": 1090.53,
+      "end": 1092.53,
+      "text": "I told you."
+    },
+    {
+      "start": 1092.53,
+      "end": 1093.53,
+      "text": "I'm tired."
+    },
+    {
+      "start": 1093.53,
+      "end": 1095.53,
+      "text": "I wish to be alone tonight."
+    },
+    {
+      "start": 1095.53,
+      "end": 1096.53,
+      "text": "Please."
+    },
+    {
+      "start": 1096.53,
+      "end": 1101.05,
+      "text": "Leave."
+    },
+    {
+      "start": 1101.05,
+      "end": 1117.96,
+      "text": "Go ahead, Stephens."
+    },
+    {
+      "start": 1117.96,
+      "end": 1119.96,
+      "text": "Torture me."
+    },
+    {
+      "start": 1119.96,
+      "end": 1120.96,
+      "text": "Keep me captive."
+    },
+    {
+      "start": 1120.96,
+      "end": 1122.96,
+      "text": "Drane, we have my blood until my body turns to dust."
+    },
+    {
+      "start": 1122.96,
+      "end": 1124.96,
+      "text": "It'll never change the truth."
+    },
+    {
+      "start": 1124.96,
+      "end": 1129.33,
+      "text": "I never compelled your love."
+    },
+    {
+      "start": 1129.33,
+      "end": 1133.15,
+      "text": "It was real."
+    },
+    {
+      "start": 1133.15,
+      "end": 1134.15,
+      "text": "And so was mine."
+    },
+    {
+      "start": 1134.15,
+      "end": 1146.09,
+      "text": "That too, too."
+    },
+    {
+      "start": 1146.09,
+      "end": 1147.09,
+      "text": "No."
+    },
+    {
+      "start": 1147.09,
+      "end": 1148.09,
+      "text": "You dog."
+    },
+    {
+      "start": 1148.09,
+      "end": 1149.09,
+      "text": "Hound dogs."
+    },
+    {
+      "start": 1149.09,
+      "end": 1150.09,
+      "text": "You're my dog."
+    },
+    {
+      "start": 1150.09,
+      "end": 1151.09,
+      "text": "It's a wolf."
+    },
+    {
+      "start": 1153.09,
+      "end": 1154.09,
+      "text": "Ration wins."
+    },
+    {
+      "start": 1154.09,
+      "end": 1155.09,
+      "text": "Again."
+    },
+    {
+      "start": 1155.09,
+      "end": 1157.09,
+      "text": "How is that a wolf?"
+    },
+    {
+      "start": 1157.09,
+      "end": 1160.09,
+      "text": "And Jenna is getting tipsy."
+    },
+    {
+      "start": 1161.09,
+      "end": 1163.09,
+      "text": "You stopped lying here with alcohol?"
+    },
+    {
+      "start": 1163.09,
+      "end": 1165.09,
+      "text": "I wanted to light me."
+    },
+    {
+      "start": 1165.09,
+      "end": 1167.09,
+      "text": "How's Operation Lockwood?"
+    },
+    {
+      "start": 1167.09,
+      "end": 1169.09,
+      "text": "He's going to be at the..."
+    },
+    {
+      "start": 1169.09,
+      "end": 1170.09,
+      "text": "There you are."
+    },
+    {
+      "start": 1170.09,
+      "end": 1172.09,
+      "text": "Isn't this fun?"
+    },
+    {
+      "start": 1172.09,
+      "end": 1173.09,
+      "text": "Yes."
+    },
+    {
+      "start": 1173.09,
+      "end": 1175.09,
+      "text": "Thank you so much for inviting me."
+    },
+    {
+      "start": 1175.09,
+      "end": 1176.09,
+      "text": "Did I have a choice?"
+    },
+    {
+      "start": 1176.09,
+      "end": 1178.09,
+      "text": "I know what you must think about me."
+    },
+    {
+      "start": 1178.09,
+      "end": 1179.09,
+      "text": "No."
+    },
+    {
+      "start": 1179.09,
+      "end": 1180.09,
+      "text": "You don't."
+    },
+    {
+      "start": 1180.09,
+      "end": 1181.09,
+      "text": "You've never dated you."
+    },
+    {
+      "start": 1181.09,
+      "end": 1183.09,
+      "text": "I have dated many years."
+    },
+    {
+      "start": 1183.09,
+      "end": 1186.09,
+      "text": "Well, I'm not working progress."
+    },
+    {
+      "start": 1186.09,
+      "end": 1194.14,
+      "text": "These are fancy."
+    },
+    {
+      "start": 1194.14,
+      "end": 1195.14,
+      "text": "Thanks."
+    },
+    {
+      "start": 1195.14,
+      "end": 1207.57,
+      "text": "My mother's silver set."
+    },
+    {
+      "start": 1207.57,
+      "end": 1210.57,
+      "text": "Hearing the truth after a century and a half of denial"
+    },
+    {
+      "start": 1210.57,
+      "end": 1212.57,
+      "text": "must be overwhelming."
+    },
+    {
+      "start": 1212.57,
+      "end": 1213.57,
+      "text": "Wasn't real."
+    },
+    {
+      "start": 1213.57,
+      "end": 1215.57,
+      "text": "I remember you compelling me."
+    },
+    {
+      "start": 1215.57,
+      "end": 1218.57,
+      "text": "Only after I showed you who I really was."
+    },
+    {
+      "start": 1218.57,
+      "end": 1220.57,
+      "text": "He was so scared of me."
+    },
+    {
+      "start": 1220.57,
+      "end": 1222.57,
+      "text": "I had to take away your fear."
+    },
+    {
+      "start": 1222.57,
+      "end": 1224.57,
+      "text": "Well, whatever feelings I had back then,"
+    },
+    {
+      "start": 1224.57,
+      "end": 1228.75,
+      "text": "you've all turned to heat."
+    },
+    {
+      "start": 1228.75,
+      "end": 1229.75,
+      "text": "Love."
+    },
+    {
+      "start": 1229.75,
+      "end": 1231.75,
+      "text": "Paint such a fine line."
+    },
+    {
+      "start": 1231.75,
+      "end": 1235.16,
+      "text": "How can wait?"
+    },
+    {
+      "start": 1236.16,
+      "end": 1239.16,
+      "text": "Anyway, George Lockwood was causing all sorts of trouble."
+    },
+    {
+      "start": 1239.16,
+      "end": 1243.16,
+      "text": "He used the vampires to cover up his own tracks."
+    },
+    {
+      "start": 1243.16,
+      "end": 1245.16,
+      "text": "Told the founding families about us."
+    },
+    {
+      "start": 1245.16,
+      "end": 1249.95,
+      "text": "But he was willing to strike a deal."
+    },
+    {
+      "start": 1249.95,
+      "end": 1250.95,
+      "text": "What kind of a deal?"
+    },
+    {
+      "start": 1250.95,
+      "end": 1253.95,
+      "text": "A deal to rid the town of vampires."
+    },
+    {
+      "start": 1253.95,
+      "end": 1255.95,
+      "text": "I just spoke to just set myself a tour."
+    },
+    {
+      "start": 1255.95,
+      "end": 1257.95,
+      "text": "The round-up happens tonight."
+    },
+    {
+      "start": 1257.95,
+      "end": 1258.95,
+      "text": "Good."
+    },
+    {
+      "start": 1258.95,
+      "end": 1260.95,
+      "text": "And since they do a body count,"
+    },
+    {
+      "start": 1260.95,
+      "end": 1262.95,
+      "text": "before the church set ablaze."
+    },
+    {
+      "start": 1262.95,
+      "end": 1264.95,
+      "text": "Twenty-seven vampires."
+    },
+    {
+      "start": 1265.95,
+      "end": 1267.95,
+      "text": "Once the flames create chaos,"
+    },
+    {
+      "start": 1267.95,
+      "end": 1269.95,
+      "text": "crawl to the exit under the choir loft."
+    },
+    {
+      "start": 1269.95,
+      "end": 1271.95,
+      "text": "I'll be there to set you free."
+    },
+    {
+      "start": 1272.95,
+      "end": 1274.95,
+      "text": "Make sure you're not falling."
+    },
+    {
+      "start": 1274.95,
+      "end": 1277.95,
+      "text": "I need everyone to believe that a parish in that fire."
+    },
+    {
+      "start": 1277.95,
+      "end": 1282.95,
+      "text": "You knew that they were going to burn the vampires in the church."
+    },
+    {
+      "start": 1283.95,
+      "end": 1285.95,
+      "text": "I practiced with them."
+    },
+    {
+      "start": 1285.95,
+      "end": 1286.95,
+      "text": "You were your friends."
+    },
+    {
+      "start": 1286.95,
+      "end": 1288.95,
+      "text": "They were your family."
+    },
+    {
+      "start": 1288.95,
+      "end": 1290.95,
+      "text": "And you sold them out."
+    },
+    {
+      "start": 1291.95,
+      "end": 1292.95,
+      "text": "Without blinking."
+    },
+    {
+      "start": 1292.95,
+      "end": 1297.5,
+      "text": "Mason?"
+    },
+    {
+      "start": 1297.5,
+      "end": 1301.42,
+      "text": "Why don't you start us off?"
+    },
+    {
+      "start": 1301.42,
+      "end": 1306.0,
+      "text": "Sure."
+    },
+    {
+      "start": 1306.0,
+      "end": 1316.57,
+      "text": "What am I?"
+    },
+    {
+      "start": 1316.57,
+      "end": 1317.57,
+      "text": "I apologize."
+    },
+    {
+      "start": 1317.57,
+      "end": 1318.57,
+      "text": "I'm an animal."
+    },
+    {
+      "start": 1318.57,
+      "end": 1325.52,
+      "text": "So, Mason, you and Jen are never dated?"
+    },
+    {
+      "start": 1325.52,
+      "end": 1328.52,
+      "text": "She was always lost in Logan, fell in."
+    },
+    {
+      "start": 1328.52,
+      "end": 1330.52,
+      "text": "My first mistake."
+    },
+    {
+      "start": 1330.52,
+      "end": 1332.52,
+      "text": "Mason was a catch."
+    },
+    {
+      "start": 1332.52,
+      "end": 1334.52,
+      "text": "He'd girls line it up."
+    },
+    {
+      "start": 1334.52,
+      "end": 1335.52,
+      "text": "Really?"
+    },
+    {
+      "start": 1335.52,
+      "end": 1336.52,
+      "text": "Huh."
+    },
+    {
+      "start": 1336.52,
+      "end": 1339.52,
+      "text": "I was pegged you for a lone wolf."
+    },
+    {
+      "start": 1339.52,
+      "end": 1342.52,
+      "text": "Oh, I'm sure I wasn't half the lady killer you were."
+    },
+    {
+      "start": 1342.52,
+      "end": 1347.11,
+      "text": "How about a toast?"
+    },
+    {
+      "start": 1348.11,
+      "end": 1349.11,
+      "text": "It's a new friend."
+    },
+    {
+      "start": 1349.11,
+      "end": 1352.76,
+      "text": "Cheers, cheers."
+    },
+    {
+      "start": 1352.76,
+      "end": 1353.76,
+      "text": "Cheers, cheers."
+    },
+    {
+      "start": 1354.76,
+      "end": 1358.78,
+      "text": "What happened to the worst friend in the world"
+    },
+    {
+      "start": 1358.78,
+      "end": 1360.78,
+      "text": "if I abandoned you and wanted to stuff friends?"
+    },
+    {
+      "start": 1360.78,
+      "end": 1361.78,
+      "text": "You want to leave?"
+    },
+    {
+      "start": 1361.78,
+      "end": 1363.78,
+      "text": "It's just that he hasn't gotten back to me."
+    },
+    {
+      "start": 1363.78,
+      "end": 1365.78,
+      "text": "I'm sorry to get this bad feeling."
+    },
+    {
+      "start": 1365.78,
+      "end": 1367.78,
+      "text": "I don't think that's a good idea, Lena."
+    },
+    {
+      "start": 1367.78,
+      "end": 1369.78,
+      "text": "David's got a room to control here."
+    },
+    {
+      "start": 1369.78,
+      "end": 1370.78,
+      "text": "Take it from me."
+    },
+    {
+      "start": 1370.78,
+      "end": 1372.78,
+      "text": "There is nothing worse than a clingy girlfriend."
+    },
+    {
+      "start": 1372.78,
+      "end": 1375.78,
+      "text": "I'm not being clingy, I'm just concerned."
+    },
+    {
+      "start": 1375.78,
+      "end": 1376.78,
+      "text": "You understand?"
+    },
+    {
+      "start": 1376.78,
+      "end": 1377.78,
+      "text": "Right?"
+    },
+    {
+      "start": 1377.78,
+      "end": 1379.78,
+      "text": "Um, how about I drive you?"
+    },
+    {
+      "start": 1380.78,
+      "end": 1382.78,
+      "text": "Yeah, okay, that'd be great."
+    },
+    {
+      "start": 1382.78,
+      "end": 1383.78,
+      "text": "Thanks."
+    },
+    {
+      "start": 1383.78,
+      "end": 1407.88,
+      "text": "Yeah."
+    },
+    {
+      "start": 1407.88,
+      "end": 1412.96,
+      "text": "The George get her a turn for giving you your freedom."
+    },
+    {
+      "start": 1412.96,
+      "end": 1414.96,
+      "text": "Something you wanted desperately."
+    },
+    {
+      "start": 1414.96,
+      "end": 1419.96,
+      "text": "So you sent 26 of your friends to their death,"
+    },
+    {
+      "start": 1419.96,
+      "end": 1423.63,
+      "text": "just to fake your own."
+    },
+    {
+      "start": 1423.63,
+      "end": 1425.63,
+      "text": "Now you were running from something what was it?"
+    },
+    {
+      "start": 1425.63,
+      "end": 1428.91,
+      "text": "Everyone has a past."
+    },
+    {
+      "start": 1428.91,
+      "end": 1431.91,
+      "text": "Stefan, my needed to stay far far away."
+    },
+    {
+      "start": 1431.91,
+      "end": 1433.91,
+      "text": "Thanks to you."
+    },
+    {
+      "start": 1433.91,
+      "end": 1436.91,
+      "text": "I plan nearly failed before you even began."
+    },
+    {
+      "start": 1437.91,
+      "end": 1440.91,
+      "text": "Once George told me that the roundup was imminent,"
+    },
+    {
+      "start": 1440.91,
+      "end": 1443.91,
+      "text": "I made sure I could see you one last time."
+    },
+    {
+      "start": 1445.91,
+      "end": 1446.91,
+      "text": "What?"
+    },
+    {
+      "start": 1446.91,
+      "end": 1450.91,
+      "text": "But your father used your love for me against you."
+    },
+    {
+      "start": 1450.91,
+      "end": 1452.91,
+      "text": "He poisoned your blood."
+    },
+    {
+      "start": 1452.91,
+      "end": 1460.71,
+      "text": "Then Damon, being Damon,"
+    },
+    {
+      "start": 1460.71,
+      "end": 1462.71,
+      "text": "nearly ruined everything."
+    },
+    {
+      "start": 1462.71,
+      "end": 1473.89,
+      "text": "I don't know. I just saved you."
+    },
+    {
+      "start": 1473.89,
+      "end": 1475.89,
+      "text": "I didn't want to be saved."
+    },
+    {
+      "start": 1475.89,
+      "end": 1477.89,
+      "text": "So then Damon and I died for nothing."
+    },
+    {
+      "start": 1477.89,
+      "end": 1478.89,
+      "text": "No, nothing!"
+    },
+    {
+      "start": 1478.89,
+      "end": 1484.99,
+      "text": "You died for love."
+    },
+    {
+      "start": 1484.99,
+      "end": 1486.99,
+      "text": "Genages brought out guitar hero."
+    },
+    {
+      "start": 1486.99,
+      "end": 1488.99,
+      "text": "Might be time to mutate."
+    },
+    {
+      "start": 1488.99,
+      "end": 1490.99,
+      "text": "Well, I just happened to like guitar hero."
+    },
+    {
+      "start": 1490.99,
+      "end": 1494.99,
+      "text": "So you, my friend, embarking up the wrong tree."
+    },
+    {
+      "start": 1494.99,
+      "end": 1496.99,
+      "text": "Okay, enough with the anyone as you win."
+    },
+    {
+      "start": 1496.99,
+      "end": 1497.99,
+      "text": "You're hilarious."
+    },
+    {
+      "start": 1497.99,
+      "end": 1498.99,
+      "text": "Thank you."
+    },
+    {
+      "start": 1498.99,
+      "end": 1499.99,
+      "text": "Come on, man."
+    },
+    {
+      "start": 1499.99,
+      "end": 1501.99,
+      "text": "You don't think I know what this barbecue is about."
+    },
+    {
+      "start": 1501.99,
+      "end": 1503.99,
+      "text": "How do you know about me?"
+    },
+    {
+      "start": 1503.99,
+      "end": 1505.99,
+      "text": "Your brother was completely closed."
+    },
+    {
+      "start": 1505.99,
+      "end": 1506.99,
+      "text": "Doesn't matter."
+    },
+    {
+      "start": 1506.99,
+      "end": 1508.99,
+      "text": "I'm not your enemy, Damon."
+    },
+    {
+      "start": 1508.99,
+      "end": 1510.99,
+      "text": "You tried to kill my brother."
+    },
+    {
+      "start": 1511.99,
+      "end": 1513.99,
+      "text": "That was a mistake."
+    },
+    {
+      "start": 1513.99,
+      "end": 1514.99,
+      "text": "Really?"
+    },
+    {
+      "start": 1514.99,
+      "end": 1515.99,
+      "text": "There was confusion."
+    },
+    {
+      "start": 1515.99,
+      "end": 1516.99,
+      "text": "I couldn't chase myself up in time."
+    },
+    {
+      "start": 1516.99,
+      "end": 1517.99,
+      "text": "I have no control once I shift."
+    },
+    {
+      "start": 1517.99,
+      "end": 1518.99,
+      "text": "Oh, what? No."
+    },
+    {
+      "start": 1518.99,
+      "end": 1520.99,
+      "text": "Oh, beating in school?"
+    },
+    {
+      "start": 1520.99,
+      "end": 1521.99,
+      "text": "I'm serious."
+    },
+    {
+      "start": 1521.99,
+      "end": 1525.99,
+      "text": "I'm not spark some age old feud that doesn't apply to us."
+    },
+    {
+      "start": 1525.99,
+      "end": 1527.99,
+      "text": "I'm expecting to believe that you're in mystic balls,"
+    },
+    {
+      "start": 1527.99,
+      "end": 1529.99,
+      "text": "planting peas trees."
+    },
+    {
+      "start": 1529.99,
+      "end": 1531.99,
+      "text": "I lost my brother."
+    },
+    {
+      "start": 1531.99,
+      "end": 1533.99,
+      "text": "My nephew lost his father."
+    },
+    {
+      "start": 1533.99,
+      "end": 1534.99,
+      "text": "I'm here for my family."
+    },
+    {
+      "start": 1534.99,
+      "end": 1540.22,
+      "text": "Let's be above this."
+    },
+    {
+      "start": 1540.22,
+      "end": 1565.0,
+      "text": "Thanks for those."
+    },
+    {
+      "start": 1565.0,
+      "end": 1566.0,
+      "text": "I appreciate it."
+    },
+    {
+      "start": 1566.0,
+      "end": 1567.0,
+      "text": "Here we come."
+    },
+    {
+      "start": 1568.0,
+      "end": 1570.0,
+      "text": "Do the rescue."
+    },
+    {
+      "start": 1570.0,
+      "end": 1571.0,
+      "text": "Why are you being so stupid?"
+    },
+    {
+      "start": 1571.0,
+      "end": 1573.0,
+      "text": "That's my own drama."
+    },
+    {
+      "start": 1573.0,
+      "end": 1576.0,
+      "text": "But I'm sure that you two will beat the odds."
+    },
+    {
+      "start": 1576.0,
+      "end": 1578.0,
+      "text": "Not the thers."
+    },
+    {
+      "start": 1578.0,
+      "end": 1581.0,
+      "text": "Any study to pull odds from?"
+    },
+    {
+      "start": 1581.0,
+      "end": 1585.0,
+      "text": "What is the ratio of success for the empire human coupling?"
+    },
+    {
+      "start": 1585.0,
+      "end": 1587.0,
+      "text": "Well, I'm guessing no."
+    },
+    {
+      "start": 1587.0,
+      "end": 1590.0,
+      "text": "Okay, Carol, I'm sorry."
+    },
+    {
+      "start": 1590.0,
+      "end": 1600.22,
+      "text": "Well, I'm the song."
+    },
+    {
+      "start": 1600.22,
+      "end": 1604.65,
+      "text": "What's playing playing?"
+    },
+    {
+      "start": 1604.65,
+      "end": 1605.65,
+      "text": "We radiate."
+    },
+    {
+      "start": 1605.65,
+      "end": 1606.65,
+      "text": "Bye."
+    },
+    {
+      "start": 1606.65,
+      "end": 1607.65,
+      "text": "Goldcraft."
+    },
+    {
+      "start": 1607.65,
+      "end": 1615.06,
+      "text": "No takers for more drinks at the grill."
+    },
+    {
+      "start": 1615.06,
+      "end": 1618.06,
+      "text": "It's like I'm with a bunch of adults here."
+    },
+    {
+      "start": 1618.06,
+      "end": 1621.06,
+      "text": "I prefer the term role model."
+    },
+    {
+      "start": 1621.06,
+      "end": 1622.06,
+      "text": "Okay."
+    },
+    {
+      "start": 1622.06,
+      "end": 1624.06,
+      "text": "Well, thanks for having me."
+    },
+    {
+      "start": 1624.06,
+      "end": 1625.06,
+      "text": "It's awesome."
+    },
+    {
+      "start": 1625.06,
+      "end": 1626.06,
+      "text": "Clark."
+    },
+    {
+      "start": 1626.06,
+      "end": 1628.06,
+      "text": "Catch that game next week."
+    },
+    {
+      "start": 1628.06,
+      "end": 1629.06,
+      "text": "Yeah, I look forward to it."
+    },
+    {
+      "start": 1629.06,
+      "end": 1631.06,
+      "text": "You know, I should probably head out too."
+    },
+    {
+      "start": 1631.06,
+      "end": 1641.34,
+      "text": "Jenna, you are wonderful hostess."
+    },
+    {
+      "start": 1641.34,
+      "end": 1644.34,
+      "text": "And you are a terrible artist."
+    },
+    {
+      "start": 1644.34,
+      "end": 1647.34,
+      "text": "Is that the only thing that makes me terrible?"
+    },
+    {
+      "start": 1648.34,
+      "end": 1649.34,
+      "text": "Still beside him."
+    },
+    {
+      "start": 1649.34,
+      "end": 1650.34,
+      "text": "Good enough for me."
+    },
+    {
+      "start": 1650.34,
+      "end": 1657.0,
+      "text": "Clark, let's not catch that game next week."
+    },
+    {
+      "start": 1657.0,
+      "end": 1661.91,
+      "text": "I'm sure the toast coming."
+    },
+    {
+      "start": 1661.91,
+      "end": 1662.91,
+      "text": "We're waiting forever."
+    },
+    {
+      "start": 1662.91,
+      "end": 1664.91,
+      "text": "I know, it's weird."
+    },
+    {
+      "start": 1664.91,
+      "end": 1666.91,
+      "text": "And they said they'd be here by now."
+    },
+    {
+      "start": 1666.91,
+      "end": 1670.08,
+      "text": "I'm just going to call Jenna."
+    },
+    {
+      "start": 1670.08,
+      "end": 1671.08,
+      "text": "No."
+    },
+    {
+      "start": 1671.08,
+      "end": 1674.08,
+      "text": "But let me try the topey boy again."
+    },
+    {
+      "start": 1674.08,
+      "end": 1676.08,
+      "text": "And I'll use my agro voice."
+    },
+    {
+      "start": 1676.08,
+      "end": 1677.08,
+      "text": "Dream just walk from here."
+    },
+    {
+      "start": 1677.08,
+      "end": 1679.08,
+      "text": "I can't leave my car."
+    },
+    {
+      "start": 1679.08,
+      "end": 1680.08,
+      "text": "We'll come back for it."
+    },
+    {
+      "start": 1680.08,
+      "end": 1681.08,
+      "text": "Just give me a minute, Elena."
+    },
+    {
+      "start": 1681.08,
+      "end": 1684.08,
+      "text": "You're only what part of I'm worried about stuff and didn't sink in."
+    },
+    {
+      "start": 1685.08,
+      "end": 1686.08,
+      "text": "What's the rush?"
+    },
+    {
+      "start": 1686.08,
+      "end": 1689.08,
+      "text": "Why are you hurrying to get to a relationship that'll never work?"
+    },
+    {
+      "start": 1690.08,
+      "end": 1693.08,
+      "text": "Okay, look, I know that you're upset over map,"
+    },
+    {
+      "start": 1693.08,
+      "end": 1696.08,
+      "text": "but will you stop projecting it on to me and stuff in police?"
+    },
+    {
+      "start": 1696.08,
+      "end": 1698.08,
+      "text": "I'm not projecting anything."
+    },
+    {
+      "start": 1698.08,
+      "end": 1701.08,
+      "text": "Your human he's a vampire."
+    },
+    {
+      "start": 1701.08,
+      "end": 1704.08,
+      "text": "You're going to be 70 in in diapers and he's still going to be smoking hot."
+    },
+    {
+      "start": 1704.08,
+      "end": 1707.08,
+      "text": "And you will never have his children, Elena."
+    },
+    {
+      "start": 1707.08,
+      "end": 1710.08,
+      "text": "And you were too maternal to not have children."
+    },
+    {
+      "start": 1710.08,
+      "end": 1712.08,
+      "text": "Where's this coming from?"
+    },
+    {
+      "start": 1713.08,
+      "end": 1715.08,
+      "text": "I'm just trying to be your friend."
+    },
+    {
+      "start": 1715.08,
+      "end": 1717.08,
+      "text": "Okay, we'll do me a favor and stop trying."
+    },
+    {
+      "start": 1717.08,
+      "end": 1719.52,
+      "text": "Here's the toe."
+    },
+    {
+      "start": 1719.52,
+      "end": 1720.52,
+      "text": "I'm going to walk."
+    },
+    {
+      "start": 1720.52,
+      "end": 1721.52,
+      "text": "No, Elena, don't."
+    },
+    {
+      "start": 1722.52,
+      "end": 1723.52,
+      "text": "Carolina, you're hurting me."
+    },
+    {
+      "start": 1723.52,
+      "end": 1725.52,
+      "text": "Don't leave me alone."
+    },
+    {
+      "start": 1725.52,
+      "end": 1729.06,
+      "text": "What's wrong with you?"
+    },
+    {
+      "start": 1730.06,
+      "end": 1731.06,
+      "text": "Hey there."
+    },
+    {
+      "start": 1732.06,
+      "end": 1734.06,
+      "text": "We'll call about a flat tire."
+    },
+    {
+      "start": 1734.06,
+      "end": 1735.06,
+      "text": "Cheated."
+    },
+    {
+      "start": 1735.06,
+      "end": 1748.6,
+      "text": "Dayton?"
+    },
+    {
+      "start": 1750.6,
+      "end": 1751.6,
+      "text": "What more dog jokes?"
+    },
+    {
+      "start": 1751.6,
+      "end": 1752.6,
+      "text": "Nah."
+    },
+    {
+      "start": 1752.6,
+      "end": 1753.6,
+      "text": "It was got old."
+    },
+    {
+      "start": 1753.6,
+      "end": 1765.39,
+      "text": "You know,"
+    },
+    {
+      "start": 1765.39,
+      "end": 1770.18,
+      "text": "I think it was werewolves who started this whole silver myth."
+    },
+    {
+      "start": 1771.18,
+      "end": 1773.18,
+      "text": "Probably for moments like this."
+    },
+    {
+      "start": 1773.18,
+      "end": 1775.68,
+      "text": "Do we know it?"
+    },
+    {
+      "start": 1775.68,
+      "end": 1782.11,
+      "text": "That was really looking forward to last call."
+    },
+    {
+      "start": 1782.11,
+      "end": 1789.12,
+      "text": "Now you made an enemy."
+    },
+    {
+      "start": 1789.12,
+      "end": 1798.74,
+      "text": "You're going to tell me where you came back here"
+    },
+    {
+      "start": 1798.74,
+      "end": 1800.74,
+      "text": "where you just played another game."
+    },
+    {
+      "start": 1800.74,
+      "end": 1802.74,
+      "text": "Have you not heard a word that I've said?"
+    },
+    {
+      "start": 1802.74,
+      "end": 1806.74,
+      "text": "I've answered that question five times over now."
+    },
+    {
+      "start": 1806.74,
+      "end": 1807.74,
+      "text": "All right, good. Make it six."
+    },
+    {
+      "start": 1807.74,
+      "end": 1815.49,
+      "text": "I want one. I want stuff and I don't care what I have to do to get it."
+    },
+    {
+      "start": 1816.49,
+      "end": 1818.49,
+      "text": "I list of victims is a long one."
+    },
+    {
+      "start": 1818.49,
+      "end": 1821.49,
+      "text": "I have no problem adding one more name to that list."
+    },
+    {
+      "start": 1821.49,
+      "end": 1822.49,
+      "text": "Come on, Katherine."
+    },
+    {
+      "start": 1822.49,
+      "end": 1825.49,
+      "text": "If you wanted Elena dead, you would have done it by now."
+    },
+    {
+      "start": 1825.49,
+      "end": 1827.49,
+      "text": "Still can."
+    },
+    {
+      "start": 1827.49,
+      "end": 1829.49,
+      "text": "If I have to,"
+    },
+    {
+      "start": 1829.49,
+      "end": 1832.49,
+      "text": "I will snap her neck like a twig and you know it."
+    },
+    {
+      "start": 1834.49,
+      "end": 1848.4,
+      "text": "Guess you don't hate me as much as you thought you did."
+    },
+    {
+      "start": 1848.4,
+      "end": 1853.52,
+      "text": "I don't want you seeing Elena anymore."
+    },
+    {
+      "start": 1853.52,
+      "end": 1855.52,
+      "text": "If you don't remove her from your life,"
+    },
+    {
+      "start": 1856.52,
+      "end": 1858.52,
+      "text": "I will kill everyone that she loves."
+    },
+    {
+      "start": 1858.52,
+      "end": 1859.52,
+      "text": "Wash you, watch it."
+    },
+    {
+      "start": 1859.52,
+      "end": 1861.52,
+      "text": "And then I will kill her while you watch it."
+    },
+    {
+      "start": 1863.52,
+      "end": 1865.52,
+      "text": "Don't you ever think for one moment"
+    },
+    {
+      "start": 1865.52,
+      "end": 1867.52,
+      "text": "that I will not kill you."
+    },
+    {
+      "start": 1867.52,
+      "end": 1878.76,
+      "text": "I have been sitting for vain every single day for the last 145 years."
+    },
+    {
+      "start": 1878.76,
+      "end": 1882.76,
+      "text": "You can't be by surprise once that was a kill that had happened again."
+    },
+    {
+      "start": 1882.76,
+      "end": 1884.76,
+      "text": "It doesn't hurt me, Stefan."
+    },
+    {
+      "start": 1884.76,
+      "end": 1886.76,
+      "text": "What? What are you doing?"
+    },
+    {
+      "start": 1886.76,
+      "end": 1887.76,
+      "text": "I told you."
+    },
+    {
+      "start": 1887.76,
+      "end": 1889.76,
+      "text": "I've missed you, Stefan."
+    },
+    {
+      "start": 1890.76,
+      "end": 1892.76,
+      "text": "I just wanted to spend some time with you."
+    },
+    {
+      "start": 1893.76,
+      "end": 1894.76,
+      "text": "What?"
+    },
+    {
+      "start": 1894.76,
+      "end": 1934.27,
+      "text": "Stefan, you must be Elena."
+    },
+    {
+      "start": 1934.27,
+      "end": 1939.04,
+      "text": "First is possible."
+    },
+    {
+      "start": 1939.04,
+      "end": 1941.04,
+      "text": "How do we look exactly alike?"
+    },
+    {
+      "start": 1941.04,
+      "end": 1959.88,
+      "text": "You're asking the wrong questions."
+    },
+    {
+      "start": 1960.88,
+      "end": 1961.88,
+      "text": "Elena."
+    },
+    {
+      "start": 1975.14,
+      "end": 1976.14,
+      "text": "Are you okay?"
+    },
+    {
+      "start": 1976.14,
+      "end": 2001.55,
+      "text": "Care to share how you couldn't fall through with one simple task?"
+    },
+    {
+      "start": 2001.55,
+      "end": 2002.55,
+      "text": "I tried."
+    },
+    {
+      "start": 2002.55,
+      "end": 2007.55,
+      "text": "Okay, but I couldn't exactly kidnap my best friend,"
+    },
+    {
+      "start": 2007.55,
+      "end": 2008.55,
+      "text": "occupier."
+    },
+    {
+      "start": 2008.55,
+      "end": 2010.55,
+      "text": "That's all I asked."
+    },
+    {
+      "start": 2010.55,
+      "end": 2012.55,
+      "text": "I told her that her relationship was doomed"
+    },
+    {
+      "start": 2012.55,
+      "end": 2015.55,
+      "text": "and all that mortality stuff."
+    },
+    {
+      "start": 2015.55,
+      "end": 2020.55,
+      "text": "And I think I really think that I got to her."
+    },
+    {
+      "start": 2020.55,
+      "end": 2022.55,
+      "text": "I hope so."
+    },
+    {
+      "start": 2022.55,
+      "end": 2024.55,
+      "text": "Because that's not forget."
+    },
+    {
+      "start": 2024.55,
+      "end": 2026.55,
+      "text": "I already killed you once."
+    },
+    {
+      "start": 2026.55,
+      "end": 2028.55,
+      "text": "I can easily do it again."
+    },
+    {
+      "start": 2028.55,
+      "end": 2040.04,
+      "text": "As I've over here, not great."
+    },
+    {
+      "start": 2040.04,
+      "end": 2041.04,
+      "text": "You still pissed?"
+    },
+    {
+      "start": 2041.04,
+      "end": 2043.04,
+      "text": "You still keeping secrets?"
+    },
+    {
+      "start": 2043.04,
+      "end": 2044.04,
+      "text": "Yep."
+    },
+    {
+      "start": 2044.04,
+      "end": 2045.04,
+      "text": "And I'm still pissed."
+    },
+    {
+      "start": 2045.04,
+      "end": 2051.12,
+      "text": "Hey, no, it's thinking about that stone you're looking for."
+    },
+    {
+      "start": 2051.12,
+      "end": 2052.12,
+      "text": "Am I no couple places?"
+    },
+    {
+      "start": 2052.12,
+      "end": 2053.12,
+      "text": "It could be."
+    },
+    {
+      "start": 2054.12,
+      "end": 2056.12,
+      "text": "Do you think this is a joke?"
+    },
+    {
+      "start": 2057.12,
+      "end": 2059.12,
+      "text": "If you know where it is, then tell me."
+    },
+    {
+      "start": 2059.12,
+      "end": 2060.12,
+      "text": "Tell me how the curse is triggered."
+    },
+    {
+      "start": 2060.12,
+      "end": 2062.12,
+      "text": "If I tell you, you won't be able to think about anything else."
+    },
+    {
+      "start": 2062.12,
+      "end": 2063.12,
+      "text": "I don't want that for you."
+    },
+    {
+      "start": 2063.12,
+      "end": 2064.12,
+      "text": "I think I can handle no one."
+    },
+    {
+      "start": 2064.12,
+      "end": 2066.12,
+      "text": "Yeah, you think you can handle the tough guy?"
+    },
+    {
+      "start": 2066.12,
+      "end": 2067.12,
+      "text": "You have no idea."
+    },
+    {
+      "start": 2067.12,
+      "end": 2069.12,
+      "text": "You want your stupid rock or not?"
+    },
+    {
+      "start": 2069.12,
+      "end": 2070.12,
+      "text": "Tell me where it is."
+    },
+    {
+      "start": 2070.12,
+      "end": 2071.12,
+      "text": "Tell me what trick it's a curse."
+    },
+    {
+      "start": 2071.12,
+      "end": 2072.12,
+      "text": "You have to kill somebody."
+    },
+    {
+      "start": 2072.12,
+      "end": 2073.12,
+      "text": "Human blood."
+    },
+    {
+      "start": 2073.12,
+      "end": 2075.12,
+      "text": "You take another person's life away from them"
+    },
+    {
+      "start": 2075.12,
+      "end": 2077.12,
+      "text": "than the curse is yours forever."
+    },
+    {
+      "start": 2077.12,
+      "end": 2081.89,
+      "text": "Can you handle that?"
+    },
+    {
+      "start": 2081.89,
+      "end": 2096.14,
+      "text": "Elena."
+    },
+    {
+      "start": 2096.14,
+      "end": 2105.34,
+      "text": "Hey, oh my god, I am so sorry about earlier today."
+    },
+    {
+      "start": 2105.34,
+      "end": 2107.34,
+      "text": "I don't, I don't know what came over me."
+    },
+    {
+      "start": 2107.34,
+      "end": 2109.34,
+      "text": "It's okay, Caroline."
+    },
+    {
+      "start": 2109.34,
+      "end": 2112.34,
+      "text": "Everything that you were saying was right."
+    },
+    {
+      "start": 2112.34,
+      "end": 2115.34,
+      "text": "It's just harsh for me to hear."
+    },
+    {
+      "start": 2115.34,
+      "end": 2117.34,
+      "text": "You know?"
+    },
+    {
+      "start": 2117.34,
+      "end": 2121.34,
+      "text": "So, you're not mad at me."
+    },
+    {
+      "start": 2121.34,
+      "end": 2125.71,
+      "text": "You're just being good friend."
+    },
+    {
+      "start": 2126.71,
+      "end": 2127.71,
+      "text": "In your own way."
+    },
+    {
+      "start": 2127.71,
+      "end": 2128.71,
+      "text": "Yeah."
+    },
+    {
+      "start": 2128.71,
+      "end": 2134.71,
+      "text": "Like, on the head case, horrible way."
+    },
+    {
+      "start": 2134.71,
+      "end": 2156.35,
+      "text": "Elena, I really am sorry."
+    },
+    {
+      "start": 2156.35,
+      "end": 2157.35,
+      "text": "Starting."
+    },
+    {
+      "start": 2157.35,
+      "end": 2160.35,
+      "text": "Well, spending a day with your jealous ex will do that to you."
+    },
+    {
+      "start": 2160.35,
+      "end": 2164.04,
+      "text": "Listen, I know you're upset, right?"
+    },
+    {
+      "start": 2164.04,
+      "end": 2168.04,
+      "text": "But if you could seriously do this all about the lengths it should go to."
+    },
+    {
+      "start": 2168.04,
+      "end": 2171.58,
+      "text": "She was going to hurt me."
+    },
+    {
+      "start": 2171.58,
+      "end": 2172.58,
+      "text": "She would have."
+    },
+    {
+      "start": 2172.58,
+      "end": 2176.5,
+      "text": "You know, you caught her off a guard."
+    },
+    {
+      "start": 2176.5,
+      "end": 2178.5,
+      "text": "It doesn't mean they're just safe."
+    },
+    {
+      "start": 2178.5,
+      "end": 2179.5,
+      "text": "I'm not afraid of her."
+    },
+    {
+      "start": 2179.5,
+      "end": 2181.5,
+      "text": "Well, you shouldn't be."
+    },
+    {
+      "start": 2181.5,
+      "end": 2184.5,
+      "text": "If Katherine had her way, we'll be breaking up right now."
+    },
+    {
+      "start": 2184.5,
+      "end": 2188.5,
+      "text": "And if today taught me anything, is that Katherine's usually getting away?"
+    },
+    {
+      "start": 2188.5,
+      "end": 2192.5,
+      "text": "You're not actually saying that we should do what you said."
+    },
+    {
+      "start": 2192.5,
+      "end": 2195.5,
+      "text": "Listen, she's mystic, okay?"
+    },
+    {
+      "start": 2195.5,
+      "end": 2197.5,
+      "text": "She threatened you."
+    },
+    {
+      "start": 2197.5,
+      "end": 2198.5,
+      "text": "She threatened everyone."
+    },
+    {
+      "start": 2198.5,
+      "end": 2201.5,
+      "text": "Yeah, no, I get it, okay? She's dangerous."
+    },
+    {
+      "start": 2201.5,
+      "end": 2205.5,
+      "text": "But every day that we're together, it's dangerous."
+    },
+    {
+      "start": 2205.5,
+      "end": 2208.5,
+      "text": "Why are you giving her so much power over our relationship?"
+    },
+    {
+      "start": 2208.5,
+      "end": 2210.5,
+      "text": "Because it's a reality of her situation."
+    },
+    {
+      "start": 2210.5,
+      "end": 2212.5,
+      "text": "A reality of sucks."
+    },
+    {
+      "start": 2212.5,
+      "end": 2219.77,
+      "text": "She wants us to fight."
+    },
+    {
+      "start": 2219.77,
+      "end": 2221.77,
+      "text": "She wants to get between us."
+    },
+    {
+      "start": 2221.77,
+      "end": 2269.85,
+      "text": "She already has Elena."
+    },
+    {
+      "start": 2269.85,
+      "end": 2270.85,
+      "text": "Ad-day?"
+    },
+    {
+      "start": 2271.85,
+      "end": 2272.85,
+      "text": "Bed century."
+    },
+    {
+      "start": 2272.85,
+      "end": 2276.64,
+      "text": "Where'd you run the loose?"
+    },
+    {
+      "start": 2276.64,
+      "end": 2277.64,
+      "text": "I want some matter."
+    },
+    {
+      "start": 2277.64,
+      "end": 2279.64,
+      "text": "jealous, I spent the day with Stephen."
+    },
+    {
+      "start": 2279.64,
+      "end": 2280.64,
+      "text": "No, two jealous."
+    },
+    {
+      "start": 2280.64,
+      "end": 2282.64,
+      "text": "Not with you."
+    },
+    {
+      "start": 2282.64,
+      "end": 2284.64,
+      "text": "Not anymore."
+    },
+    {
+      "start": 2284.64,
+      "end": 2288.24,
+      "text": "Then why are I so proud of you?"
+    },
+    {
+      "start": 2288.24,
+      "end": 2290.24,
+      "text": "Try to kill a werewolf and fail."
+    },
+    {
+      "start": 2290.24,
+      "end": 2293.24,
+      "text": "I feel like I'm not living up with my best self."
+    },
+    {
+      "start": 2293.24,
+      "end": 2295.24,
+      "text": "Well, werewolves aren't easy prey."
+    },
+    {
+      "start": 2295.24,
+      "end": 2297.24,
+      "text": "We know about werewolves."
+    },
+    {
+      "start": 2297.24,
+      "end": 2299.24,
+      "text": "What do you ask your brother?"
+    },
+    {
+      "start": 2299.24,
+      "end": 2302.24,
+      "text": "Don't try to be the hero out demon."
+    },
+    {
+      "start": 2302.24,
+      "end": 2303.24,
+      "text": "You'll end up dead."
+    },
+    {
+      "start": 2303.24,
+      "end": 2305.24,
+      "text": "And there, done that."
+    },
+    {
+      "start": 2305.24,
+      "end": 2307.24,
+      "text": "We system to be worth it."
+    },
+    {
+      "start": 2307.24,
+      "end": 2346.17,
+      "text": "I hate it that way."
+    },
+    {
+      "start": 2346.17,
+      "end": 2348.17,
+      "text": "I know me too."
+    },
+    {
+      "start": 2348.17,
+      "end": 2350.17,
+      "text": "I thought to real."
+    },
+    {
+      "start": 2350.17,
+      "end": 2358.64,
+      "text": "Did you see Caroline?"
+    },
+    {
+      "start": 2358.64,
+      "end": 2359.64,
+      "text": "Yeah."
+    },
+    {
+      "start": 2359.64,
+      "end": 2360.64,
+      "text": "We were right."
+    },
+    {
+      "start": 2360.64,
+      "end": 2363.64,
+      "text": "Katherine got to where she was hanging on to every single word."
+    },
+    {
+      "start": 2363.64,
+      "end": 2365.64,
+      "text": "And it won't be long before Katherine gets a play by by."
+    },
+    {
+      "start": 2365.64,
+      "end": 2367.64,
+      "text": "I wish I was wrong."
+    },
+    {
+      "start": 2367.64,
+      "end": 2369.64,
+      "text": "But I know Caroline too well."
+    },
+    {
+      "start": 2369.64,
+      "end": 2372.64,
+      "text": "It was so obvious something was up today."
+    },
+    {
+      "start": 2372.64,
+      "end": 2373.64,
+      "text": "You're not wrong."
+    },
+    {
+      "start": 2373.64,
+      "end": 2374.64,
+      "text": "It's pure Katherine."
+    },
+    {
+      "start": 2374.64,
+      "end": 2377.64,
+      "text": "She's always finding somebody to do her dirty work."
+    },
+    {
+      "start": 2377.64,
+      "end": 2380.64,
+      "text": "I think Damon was listening to us by too."
+    },
+    {
+      "start": 2380.64,
+      "end": 2382.64,
+      "text": "Are you going to tell him that it wasn't real?"
+    },
+    {
+      "start": 2382.64,
+      "end": 2385.64,
+      "text": "The only way Katherine is going to believe it is if everybody believes it."
+    },
+    {
+      "start": 2385.64,
+      "end": 2388.64,
+      "text": "It's the best way to make her think she's getting what she wants."
+    },
+    {
+      "start": 2389.64,
+      "end": 2390.64,
+      "text": "All this."
+    },
+    {
+      "start": 2390.64,
+      "end": 2392.64,
+      "text": "Just don't get you back."
+    },
+    {
+      "start": 2392.64,
+      "end": 2398.5,
+      "text": "She's here."
+    },
+    {
+      "start": 2398.5,
+      "end": 2402.48,
+      "text": "I don't know what she says."
+    },
+    {
+      "start": 2402.48,
+      "end": 2403.48,
+      "text": "I know her."
+    },
+    {
+      "start": 2403.48,
+      "end": 2408.48,
+      "text": "Katherine doesn't care about anybody but herself."
+    },
+    {
+      "start": 2408.48,
+      "end": 2411.48,
+      "text": "She never has."
+    },
+    {
+      "start": 2411.48,
+      "end": 2414.48,
+      "text": "She's incapable of love."
+    },
+    {
+      "start": 2414.48,
+      "end": 2419.34,
+      "text": "She's here for another reason."
+    },
+    {
+      "start": 2419.34,
+      "end": 2424.47,
+      "text": "George."
+    },
+    {
+      "start": 2424.47,
+      "end": 2426.47,
+      "text": "Your carriage is waiting."
+    },
+    {
+      "start": 2426.47,
+      "end": 2427.47,
+      "text": "Well done, George."
+    },
+    {
+      "start": 2427.47,
+      "end": 2428.47,
+      "text": "Thank you."
+    },
+    {
+      "start": 2428.47,
+      "end": 2430.47,
+      "text": "Now on to your part of the deal."
+    },
+    {
+      "start": 2430.47,
+      "end": 2437.19,
+      "text": "If anyone learns of my escape, I will find you and I will kill you."
+    },
+    {
+      "start": 2437.19,
+      "end": 2440.59,
+      "text": "I think that I won't."
+    },
+    {
+      "start": 2440.59,
+      "end": 2447.77,
+      "text": "Take each other's secrets to the grave."
+    },
+    {
+      "start": 2447.77,
+      "end": 2451.81,
+      "text": "You must hurry."
+    },
+    {
+      "start": 2451.81,
+      "end": 2474.7,
+      "text": "I love you, Katherine."
+    },
+    {
+      "start": 2474.7,
+      "end": 2480.22,
+      "text": "We will be together again."
+    }
+  ]
+}
