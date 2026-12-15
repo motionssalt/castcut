@@ -1,15 +1,15 @@
 {
   "job_id": "job-1797335750973-83kb",
-  "title": "I need the part where Caroline has saved Damon and Stefan. The part where they are standing up and Damon offers Stefan deputy blood and he refused.",
+  "title": "The Vampire Diaries (2009) S01-S08 (1080p BluRay x265 10bit EAC3 5.1 Celdra)",
   "torrent_name": "The Vampire Diaries (2009) S01-S08 (1080p BluRay x265 10bit EAC3 5.1 Celdra)",
   "content_type": "irl",
   "created_at_epoch": 1797335750,
   "created_at": "2026-12-15T11:55:50Z",
-  "updated_at": "2026-12-15T12:38:47Z",
-  "updated_at_epoch": 1797338327,
+  "updated_at": "2026-12-15T12:46:54Z",
+  "updated_at_epoch": 1797338814,
   "expires_at_epoch": 1797422150,
-  "state": "analyzing",
-  "message": "Scene file ready. Download from the release.",
+  "state": "ready",
+  "message": "Project ready \u2014 required release assets verified.",
   "selected_files": [
     {
       "index": 41,
@@ -34,16 +34,16 @@
     },
     "scene": {
       "name": "Scene",
-      "state": "running",
-      "message": "IRL scene analysis running",
-      "updated_at": "2026-12-15T12:34:10Z",
-      "percent": 10
+      "state": "ready",
+      "message": "scene complete; release verified",
+      "updated_at": "2026-12-15T12:46:54Z",
+      "percent": 100
     }
   },
   "release_tag": "castcut-job-1797335750973-83kb",
-  "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/49541160972",
+  "workflow_run_url": "https://github.com/motionssalt/castcut/actions/runs/49534295446",
   "video_in_release": true,
-  "release_verified": false,
+  "release_verified": true,
   "version": 1,
   "export_id": "exp-job-1797335750973-83kb-scene-mxooosqp",
   "project_id": "job-1797335750973-83kb",
@@ -67,5 +67,7 @@
   "audio_track_label": "Track 1 \u00b7 ENG \u00b7 5.1(side) \u00b7 eac3",
   "asset_name": "castcut-export-exp-job-1797335750973-83kb-scene-mxooosqp.mp4",
   "encode_path": "Mobile profile: H.264 Main@L4.1, 1080p, 0 B-frames, mp42, faststart, AAC 128k stereo, <=2000 kbps",
-  "status": "done"
+  "status": "done",
+  "missing_assets": [],
+  "release_url": "https://github.com/motionssalt/castcut/releases/tag/castcut-job-1797335750973-83kb"
 }
