@@ -1,0 +1,5443 @@
+{
+  "version": 1,
+  "content_type": "irl",
+  "threshold": 0.28,
+  "total_scenes": 301,
+  "duration": 2507.744,
+  "has_audio": true,
+  "audio_tracks": [
+    {
+      "audio_index": 0,
+      "stream_index": 1,
+      "language": "eng",
+      "language_name": "English",
+      "title": "",
+      "channels": 6,
+      "channel_layout": "5.1(side)",
+      "codec": "eac3",
+      "is_default": false,
+      "bitrate": 640000,
+      "label": "Track 1 \u00b7 ENG \u00b7 5.1(side) \u00b7 eac3"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "start": 0.0,
+      "end": 5.84,
+      "duration": 5.84,
+      "start_time": "00:00.000",
+      "end_time": "00:05.840",
+      "screenshot": "sheet_000000-000006.000.jpg",
+      "screenshot_pts": 2.92,
+      "sheet_timestamps": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    },
+    {
+      "scene_number": 2,
+      "start": 5.84,
+      "end": 12.85,
+      "duration": 7.01,
+      "start_time": "00:05.840",
+      "end_time": "00:12.850",
+      "screenshot": "sheet_000006-000012.000.jpg",
+      "screenshot_pts": 9.345,
+      "sheet_timestamps": [
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0
+      ]
+    },
+    {
+      "scene_number": 3,
+      "start": 12.85,
+      "end": 32.16,
+      "duration": 19.31,
+      "start_time": "00:12.850",
+      "end_time": "00:32.160",
+      "screenshot": "sheet_000018-000024.000.jpg",
+      "screenshot_pts": 22.505,
+      "sheet_timestamps": [
+        18.0,
+        19.0,
+        20.0,
+        21.0,
+        22.0,
+        23.0
+      ]
+    },
+    {
+      "scene_number": 4,
+      "start": 32.16,
+      "end": 96.22,
+      "duration": 64.06,
+      "start_time": "00:32.160",
+      "end_time": "01:36.220",
+      "screenshot": "sheet_000060-000066.000.jpg",
+      "screenshot_pts": 64.19,
+      "sheet_timestamps": [
+        60.0,
+        61.0,
+        62.0,
+        63.0,
+        64.0,
+        65.0
+      ]
+    },
+    {
+      "scene_number": 5,
+      "start": 96.22,
+      "end": 102.73,
+      "duration": 6.51,
+      "start_time": "01:36.220",
+      "end_time": "01:42.730",
+      "screenshot": "sheet_000096-000102.000.jpg",
+      "screenshot_pts": 99.475,
+      "sheet_timestamps": [
+        96.0,
+        97.0,
+        98.0,
+        99.0,
+        100.0,
+        101.0
+      ]
+    },
+    {
+      "scene_number": 6,
+      "start": 102.73,
+      "end": 104.77,
+      "duration": 2.04,
+      "start_time": "01:42.730",
+      "end_time": "01:44.770",
+      "screenshot": "sheet_000102-000108.000.jpg",
+      "screenshot_pts": 103.75,
+      "sheet_timestamps": [
+        102.0,
+        103.0,
+        104.0,
+        105.0,
+        106.0,
+        107.0
+      ]
+    },
+    {
+      "scene_number": 7,
+      "start": 104.77,
+      "end": 109.82,
+      "duration": 5.05,
+      "start_time": "01:44.770",
+      "end_time": "01:49.820",
+      "screenshot": "sheet_000102-000108.000.jpg",
+      "screenshot_pts": 107.295,
+      "sheet_timestamps": [
+        102.0,
+        103.0,
+        104.0,
+        105.0,
+        106.0,
+        107.0
+      ]
+    },
+    {
+      "scene_number": 8,
+      "start": 109.82,
+      "end": 124.75,
+      "duration": 14.93,
+      "start_time": "01:49.820",
+      "end_time": "02:04.750",
+      "screenshot": "sheet_000114-000120.000.jpg",
+      "screenshot_pts": 117.285,
+      "sheet_timestamps": [
+        114.0,
+        115.0,
+        116.0,
+        117.0,
+        118.0,
+        119.0
+      ]
+    },
+    {
+      "scene_number": 9,
+      "start": 124.75,
+      "end": 127.38,
+      "duration": 2.63,
+      "start_time": "02:04.750",
+      "end_time": "02:07.380",
+      "screenshot": "sheet_000126-000132.000.jpg",
+      "screenshot_pts": 126.065,
+      "sheet_timestamps": [
+        126.0,
+        127.0,
+        128.0,
+        129.0,
+        130.0,
+        131.0
+      ]
+    },
+    {
+      "scene_number": 10,
+      "start": 127.38,
+      "end": 130.8,
+      "duration": 3.42,
+      "start_time": "02:07.380",
+      "end_time": "02:10.800",
+      "screenshot": "sheet_000126-000132.000.jpg",
+      "screenshot_pts": 129.09,
+      "sheet_timestamps": [
+        126.0,
+        127.0,
+        128.0,
+        129.0,
+        130.0,
+        131.0
+      ]
+    },
+    {
+      "scene_number": 11,
+      "start": 130.8,
+      "end": 135.13,
+      "duration": 4.33,
+      "start_time": "02:10.800",
+      "end_time": "02:15.130",
+      "screenshot": "sheet_000132-000138.000.jpg",
+      "screenshot_pts": 132.965,
+      "sheet_timestamps": [
+        132.0,
+        133.0,
+        134.0,
+        135.0,
+        136.0,
+        137.0
+      ]
+    },
+    {
+      "scene_number": 12,
+      "start": 135.13,
+      "end": 139.35,
+      "duration": 4.22,
+      "start_time": "02:15.130",
+      "end_time": "02:19.350",
+      "screenshot": "sheet_000132-000138.000.jpg",
+      "screenshot_pts": 137.24,
+      "sheet_timestamps": [
+        132.0,
+        133.0,
+        134.0,
+        135.0,
+        136.0,
+        137.0
+      ]
+    },
+    {
+      "scene_number": 13,
+      "start": 139.35,
+      "end": 179.05,
+      "duration": 39.7,
+      "start_time": "02:19.350",
+      "end_time": "02:59.050",
+      "screenshot": "sheet_000156-000162.000.jpg",
+      "screenshot_pts": 159.2,
+      "sheet_timestamps": [
+        156.0,
+        157.0,
+        158.0,
+        159.0,
+        160.0,
+        161.0
+      ]
+    },
+    {
+      "scene_number": 14,
+      "start": 179.05,
+      "end": 182.56,
+      "duration": 3.51,
+      "start_time": "02:59.050",
+      "end_time": "03:02.560",
+      "screenshot": "sheet_000180-000186.000.jpg",
+      "screenshot_pts": 180.805,
+      "sheet_timestamps": [
+        180.0,
+        181.0,
+        182.0,
+        183.0,
+        184.0,
+        185.0
+      ]
+    },
+    {
+      "scene_number": 15,
+      "start": 182.56,
+      "end": 185.52,
+      "duration": 2.96,
+      "start_time": "03:02.560",
+      "end_time": "03:05.520",
+      "screenshot": "sheet_000180-000186.000.jpg",
+      "screenshot_pts": 184.04,
+      "sheet_timestamps": [
+        180.0,
+        181.0,
+        182.0,
+        183.0,
+        184.0,
+        185.0
+      ]
+    },
+    {
+      "scene_number": 16,
+      "start": 185.52,
+      "end": 188.65,
+      "duration": 3.13,
+      "start_time": "03:05.520",
+      "end_time": "03:08.650",
+      "screenshot": "sheet_000186-000192.000.jpg",
+      "screenshot_pts": 187.085,
+      "sheet_timestamps": [
+        186.0,
+        187.0,
+        188.0,
+        189.0,
+        190.0,
+        191.0
+      ]
+    },
+    {
+      "scene_number": 17,
+      "start": 188.65,
+      "end": 205.62,
+      "duration": 16.97,
+      "start_time": "03:08.650",
+      "end_time": "03:25.620",
+      "screenshot": "sheet_000192-000198.000.jpg",
+      "screenshot_pts": 197.135,
+      "sheet_timestamps": [
+        192.0,
+        193.0,
+        194.0,
+        195.0,
+        196.0,
+        197.0
+      ]
+    },
+    {
+      "scene_number": 18,
+      "start": 205.62,
+      "end": 208.58,
+      "duration": 2.96,
+      "start_time": "03:25.620",
+      "end_time": "03:28.580",
+      "screenshot": "sheet_000204-000210.000.jpg",
+      "screenshot_pts": 207.1,
+      "sheet_timestamps": [
+        204.0,
+        205.0,
+        206.0,
+        207.0,
+        208.0,
+        209.0
+      ]
+    },
+    {
+      "scene_number": 19,
+      "start": 208.58,
+      "end": 213.92,
+      "duration": 5.34,
+      "start_time": "03:28.580",
+      "end_time": "03:33.920",
+      "screenshot": "sheet_000210-000216.000.jpg",
+      "screenshot_pts": 211.25,
+      "sheet_timestamps": [
+        210.0,
+        211.0,
+        212.0,
+        213.0,
+        214.0,
+        215.0
+      ]
+    },
+    {
+      "scene_number": 20,
+      "start": 213.92,
+      "end": 220.51,
+      "duration": 6.59,
+      "start_time": "03:33.920",
+      "end_time": "03:40.510",
+      "screenshot": "sheet_000216-000222.000.jpg",
+      "screenshot_pts": 217.215,
+      "sheet_timestamps": [
+        216.0,
+        217.0,
+        218.0,
+        219.0,
+        220.0,
+        221.0
+      ]
+    },
+    {
+      "scene_number": 21,
+      "start": 220.51,
+      "end": 224.47,
+      "duration": 3.96,
+      "start_time": "03:40.510",
+      "end_time": "03:44.470",
+      "screenshot": "sheet_000222-000228.000.jpg",
+      "screenshot_pts": 222.49,
+      "sheet_timestamps": [
+        222.0,
+        223.0,
+        224.0,
+        225.0,
+        226.0,
+        227.0
+      ]
+    },
+    {
+      "scene_number": 22,
+      "start": 224.47,
+      "end": 227.73,
+      "duration": 3.26,
+      "start_time": "03:44.470",
+      "end_time": "03:47.730",
+      "screenshot": "sheet_000222-000228.000.jpg",
+      "screenshot_pts": 226.1,
+      "sheet_timestamps": [
+        222.0,
+        223.0,
+        224.0,
+        225.0,
+        226.0,
+        227.0
+      ]
+    },
+    {
+      "scene_number": 23,
+      "start": 227.73,
+      "end": 254.25,
+      "duration": 26.52,
+      "start_time": "03:47.730",
+      "end_time": "04:14.250",
+      "screenshot": "sheet_000240-000246.000.jpg",
+      "screenshot_pts": 240.99,
+      "sheet_timestamps": [
+        240.0,
+        241.0,
+        242.0,
+        243.0,
+        244.0,
+        245.0
+      ]
+    },
+    {
+      "scene_number": 24,
+      "start": 254.25,
+      "end": 260.05,
+      "duration": 5.8,
+      "start_time": "04:14.250",
+      "end_time": "04:20.050",
+      "screenshot": "sheet_000252-000258.000.jpg",
+      "screenshot_pts": 257.15,
+      "sheet_timestamps": [
+        252.0,
+        253.0,
+        254.0,
+        255.0,
+        256.0,
+        257.0
+      ]
+    },
+    {
+      "scene_number": 25,
+      "start": 260.05,
+      "end": 264.64,
+      "duration": 4.59,
+      "start_time": "04:20.050",
+      "end_time": "04:24.640",
+      "screenshot": "sheet_000258-000264.000.jpg",
+      "screenshot_pts": 262.345,
+      "sheet_timestamps": [
+        258.0,
+        259.0,
+        260.0,
+        261.0,
+        262.0,
+        263.0
+      ]
+    },
+    {
+      "scene_number": 26,
+      "start": 264.64,
+      "end": 272.48,
+      "duration": 7.84,
+      "start_time": "04:24.640",
+      "end_time": "04:32.480",
+      "screenshot": "sheet_000264-000270.000.jpg",
+      "screenshot_pts": 268.56,
+      "sheet_timestamps": [
+        264.0,
+        265.0,
+        266.0,
+        267.0,
+        268.0,
+        269.0
+      ]
+    },
+    {
+      "scene_number": 27,
+      "start": 272.48,
+      "end": 275.32,
+      "duration": 2.84,
+      "start_time": "04:32.480",
+      "end_time": "04:35.320",
+      "screenshot": "sheet_000270-000276.000.jpg",
+      "screenshot_pts": 273.9,
+      "sheet_timestamps": [
+        270.0,
+        271.0,
+        272.0,
+        273.0,
+        274.0,
+        275.0
+      ]
+    },
+    {
+      "scene_number": 28,
+      "start": 275.32,
+      "end": 289.21,
+      "duration": 13.89,
+      "start_time": "04:35.320",
+      "end_time": "04:49.210",
+      "screenshot": "sheet_000282-000288.000.jpg",
+      "screenshot_pts": 282.265,
+      "sheet_timestamps": [
+        282.0,
+        283.0,
+        284.0,
+        285.0,
+        286.0,
+        287.0
+      ]
+    },
+    {
+      "scene_number": 29,
+      "start": 289.21,
+      "end": 291.92,
+      "duration": 2.71,
+      "start_time": "04:49.210",
+      "end_time": "04:51.920",
+      "screenshot": "sheet_000288-000294.000.jpg",
+      "screenshot_pts": 290.565,
+      "sheet_timestamps": [
+        288.0,
+        289.0,
+        290.0,
+        291.0,
+        292.0,
+        293.0
+      ]
+    },
+    {
+      "scene_number": 30,
+      "start": 291.92,
+      "end": 295.46,
+      "duration": 3.54,
+      "start_time": "04:51.920",
+      "end_time": "04:55.460",
+      "screenshot": "sheet_000288-000294.000.jpg",
+      "screenshot_pts": 293.69,
+      "sheet_timestamps": [
+        288.0,
+        289.0,
+        290.0,
+        291.0,
+        292.0,
+        293.0
+      ]
+    },
+    {
+      "scene_number": 31,
+      "start": 295.46,
+      "end": 300.18,
+      "duration": 4.72,
+      "start_time": "04:55.460",
+      "end_time": "05:00.180",
+      "screenshot": "sheet_000294-000300.000.jpg",
+      "screenshot_pts": 297.82,
+      "sheet_timestamps": [
+        294.0,
+        295.0,
+        296.0,
+        297.0,
+        298.0,
+        299.0
+      ]
+    },
+    {
+      "scene_number": 32,
+      "start": 300.18,
+      "end": 304.51,
+      "duration": 4.33,
+      "start_time": "05:00.180",
+      "end_time": "05:04.510",
+      "screenshot": "sheet_000300-000306.000.jpg",
+      "screenshot_pts": 302.345,
+      "sheet_timestamps": [
+        300.0,
+        301.0,
+        302.0,
+        303.0,
+        304.0,
+        305.0
+      ]
+    },
+    {
+      "scene_number": 33,
+      "start": 304.51,
+      "end": 307.77,
+      "duration": 3.26,
+      "start_time": "05:04.510",
+      "end_time": "05:07.770",
+      "screenshot": "sheet_000306-000312.000.jpg",
+      "screenshot_pts": 306.14,
+      "sheet_timestamps": [
+        306.0,
+        307.0,
+        308.0,
+        309.0,
+        310.0,
+        311.0
+      ]
+    },
+    {
+      "scene_number": 34,
+      "start": 307.77,
+      "end": 314.11,
+      "duration": 6.34,
+      "start_time": "05:07.770",
+      "end_time": "05:14.110",
+      "screenshot": "sheet_000306-000312.000.jpg",
+      "screenshot_pts": 310.94,
+      "sheet_timestamps": [
+        306.0,
+        307.0,
+        308.0,
+        309.0,
+        310.0,
+        311.0
+      ]
+    },
+    {
+      "scene_number": 35,
+      "start": 314.11,
+      "end": 325.78,
+      "duration": 11.67,
+      "start_time": "05:14.110",
+      "end_time": "05:25.780",
+      "screenshot": "sheet_000318-000324.000.jpg",
+      "screenshot_pts": 319.945,
+      "sheet_timestamps": [
+        318.0,
+        319.0,
+        320.0,
+        321.0,
+        322.0,
+        323.0
+      ]
+    },
+    {
+      "scene_number": 36,
+      "start": 325.78,
+      "end": 333.96,
+      "duration": 8.18,
+      "start_time": "05:25.780",
+      "end_time": "05:33.960",
+      "screenshot": "sheet_000324-000330.000.jpg",
+      "screenshot_pts": 329.87,
+      "sheet_timestamps": [
+        324.0,
+        325.0,
+        326.0,
+        327.0,
+        328.0,
+        329.0
+      ]
+    },
+    {
+      "scene_number": 37,
+      "start": 333.96,
+      "end": 341.72,
+      "duration": 7.76,
+      "start_time": "05:33.960",
+      "end_time": "05:41.720",
+      "screenshot": "sheet_000336-000342.000.jpg",
+      "screenshot_pts": 337.84,
+      "sheet_timestamps": [
+        336.0,
+        337.0,
+        338.0,
+        339.0,
+        340.0,
+        341.0
+      ]
+    },
+    {
+      "scene_number": 38,
+      "start": 341.72,
+      "end": 344.72,
+      "duration": 3.0,
+      "start_time": "05:41.720",
+      "end_time": "05:44.720",
+      "screenshot": "sheet_000342-000348.000.jpg",
+      "screenshot_pts": 343.22,
+      "sheet_timestamps": [
+        342.0,
+        343.0,
+        344.0,
+        345.0,
+        346.0,
+        347.0
+      ]
+    },
+    {
+      "scene_number": 39,
+      "start": 344.72,
+      "end": 348.72,
+      "duration": 4.0,
+      "start_time": "05:44.720",
+      "end_time": "05:48.720",
+      "screenshot": "sheet_000342-000348.000.jpg",
+      "screenshot_pts": 346.72,
+      "sheet_timestamps": [
+        342.0,
+        343.0,
+        344.0,
+        345.0,
+        346.0,
+        347.0
+      ]
+    },
+    {
+      "scene_number": 40,
+      "start": 348.72,
+      "end": 354.19,
+      "duration": 5.47,
+      "start_time": "05:48.720",
+      "end_time": "05:54.190",
+      "screenshot": "sheet_000348-000354.000.jpg",
+      "screenshot_pts": 351.455,
+      "sheet_timestamps": [
+        348.0,
+        349.0,
+        350.0,
+        351.0,
+        352.0,
+        353.0
+      ]
+    },
+    {
+      "scene_number": 41,
+      "start": 354.19,
+      "end": 361.24,
+      "duration": 7.05,
+      "start_time": "05:54.190",
+      "end_time": "06:01.240",
+      "screenshot": "sheet_000354-000360.000.jpg",
+      "screenshot_pts": 357.715,
+      "sheet_timestamps": [
+        354.0,
+        355.0,
+        356.0,
+        357.0,
+        358.0,
+        359.0
+      ]
+    },
+    {
+      "scene_number": 42,
+      "start": 361.24,
+      "end": 367.24,
+      "duration": 6.0,
+      "start_time": "06:01.240",
+      "end_time": "06:07.240",
+      "screenshot": "sheet_000360-000366.000.jpg",
+      "screenshot_pts": 364.24,
+      "sheet_timestamps": [
+        360.0,
+        361.0,
+        362.0,
+        363.0,
+        364.0,
+        365.0
+      ]
+    },
+    {
+      "scene_number": 43,
+      "start": 367.24,
+      "end": 374.46,
+      "duration": 7.22,
+      "start_time": "06:07.240",
+      "end_time": "06:14.460",
+      "screenshot": "sheet_000366-000372.000.jpg",
+      "screenshot_pts": 370.85,
+      "sheet_timestamps": [
+        366.0,
+        367.0,
+        368.0,
+        369.0,
+        370.0,
+        371.0
+      ]
+    },
+    {
+      "scene_number": 44,
+      "start": 374.46,
+      "end": 379.21,
+      "duration": 4.75,
+      "start_time": "06:14.460",
+      "end_time": "06:19.210",
+      "screenshot": "sheet_000372-000378.000.jpg",
+      "screenshot_pts": 376.835,
+      "sheet_timestamps": [
+        372.0,
+        373.0,
+        374.0,
+        375.0,
+        376.0,
+        377.0
+      ]
+    },
+    {
+      "scene_number": 45,
+      "start": 379.21,
+      "end": 382.97,
+      "duration": 3.76,
+      "start_time": "06:19.210",
+      "end_time": "06:22.970",
+      "screenshot": "sheet_000378-000384.000.jpg",
+      "screenshot_pts": 381.09,
+      "sheet_timestamps": [
+        378.0,
+        379.0,
+        380.0,
+        381.0,
+        382.0,
+        383.0
+      ]
+    },
+    {
+      "scene_number": 46,
+      "start": 382.97,
+      "end": 388.31,
+      "duration": 5.34,
+      "start_time": "06:22.970",
+      "end_time": "06:28.310",
+      "screenshot": "sheet_000384-000390.000.jpg",
+      "screenshot_pts": 385.64,
+      "sheet_timestamps": [
+        384.0,
+        385.0,
+        386.0,
+        387.0,
+        388.0,
+        389.0
+      ]
+    },
+    {
+      "scene_number": 47,
+      "start": 388.31,
+      "end": 390.97,
+      "duration": 2.66,
+      "start_time": "06:28.310",
+      "end_time": "06:30.970",
+      "screenshot": "sheet_000384-000390.000.jpg",
+      "screenshot_pts": 389.64,
+      "sheet_timestamps": [
+        384.0,
+        385.0,
+        386.0,
+        387.0,
+        388.0,
+        389.0
+      ]
+    },
+    {
+      "scene_number": 48,
+      "start": 390.97,
+      "end": 395.02,
+      "duration": 4.05,
+      "start_time": "06:30.970",
+      "end_time": "06:35.020",
+      "screenshot": "sheet_000390-000396.000.jpg",
+      "screenshot_pts": 392.995,
+      "sheet_timestamps": [
+        390.0,
+        391.0,
+        392.0,
+        393.0,
+        394.0,
+        395.0
+      ]
+    },
+    {
+      "scene_number": 49,
+      "start": 395.02,
+      "end": 399.86,
+      "duration": 4.84,
+      "start_time": "06:35.020",
+      "end_time": "06:39.860",
+      "screenshot": "sheet_000396-000402.000.jpg",
+      "screenshot_pts": 397.44,
+      "sheet_timestamps": [
+        396.0,
+        397.0,
+        398.0,
+        399.0,
+        400.0,
+        401.0
+      ]
+    },
+    {
+      "scene_number": 50,
+      "start": 399.86,
+      "end": 403.57,
+      "duration": 3.71,
+      "start_time": "06:39.860",
+      "end_time": "06:43.570",
+      "screenshot": "sheet_000396-000402.000.jpg",
+      "screenshot_pts": 401.715,
+      "sheet_timestamps": [
+        396.0,
+        397.0,
+        398.0,
+        399.0,
+        400.0,
+        401.0
+      ]
+    },
+    {
+      "scene_number": 51,
+      "start": 403.57,
+      "end": 406.74,
+      "duration": 3.17,
+      "start_time": "06:43.570",
+      "end_time": "06:46.740",
+      "screenshot": "sheet_000402-000408.000.jpg",
+      "screenshot_pts": 405.155,
+      "sheet_timestamps": [
+        402.0,
+        403.0,
+        404.0,
+        405.0,
+        406.0,
+        407.0
+      ]
+    },
+    {
+      "scene_number": 52,
+      "start": 406.74,
+      "end": 411.7,
+      "duration": 4.96,
+      "start_time": "06:46.740",
+      "end_time": "06:51.700",
+      "screenshot": "sheet_000408-000414.000.jpg",
+      "screenshot_pts": 409.22,
+      "sheet_timestamps": [
+        408.0,
+        409.0,
+        410.0,
+        411.0,
+        412.0,
+        413.0
+      ]
+    },
+    {
+      "scene_number": 53,
+      "start": 411.7,
+      "end": 416.54,
+      "duration": 4.84,
+      "start_time": "06:51.700",
+      "end_time": "06:56.540",
+      "screenshot": "sheet_000414-000420.000.jpg",
+      "screenshot_pts": 414.12,
+      "sheet_timestamps": [
+        414.0,
+        415.0,
+        416.0,
+        417.0,
+        418.0,
+        419.0
+      ]
+    },
+    {
+      "scene_number": 54,
+      "start": 416.54,
+      "end": 426.22,
+      "duration": 9.68,
+      "start_time": "06:56.540",
+      "end_time": "07:06.220",
+      "screenshot": "sheet_000420-000426.000.jpg",
+      "screenshot_pts": 421.38,
+      "sheet_timestamps": [
+        420.0,
+        421.0,
+        422.0,
+        423.0,
+        424.0,
+        425.0
+      ]
+    },
+    {
+      "scene_number": 55,
+      "start": 426.22,
+      "end": 431.76,
+      "duration": 5.54,
+      "start_time": "07:06.220",
+      "end_time": "07:11.760",
+      "screenshot": "sheet_000426-000432.000.jpg",
+      "screenshot_pts": 428.99,
+      "sheet_timestamps": [
+        426.0,
+        427.0,
+        428.0,
+        429.0,
+        430.0,
+        431.0
+      ]
+    },
+    {
+      "scene_number": 56,
+      "start": 431.76,
+      "end": 435.56,
+      "duration": 3.8,
+      "start_time": "07:11.760",
+      "end_time": "07:15.560",
+      "screenshot": "sheet_000432-000438.000.jpg",
+      "screenshot_pts": 433.66,
+      "sheet_timestamps": [
+        432.0,
+        433.0,
+        434.0,
+        435.0,
+        436.0,
+        437.0
+      ]
+    },
+    {
+      "scene_number": 57,
+      "start": 435.56,
+      "end": 437.35,
+      "duration": 1.79,
+      "start_time": "07:15.560",
+      "end_time": "07:17.350",
+      "screenshot": "sheet_000432-000438.000.jpg",
+      "screenshot_pts": 436.455,
+      "sheet_timestamps": [
+        432.0,
+        433.0,
+        434.0,
+        435.0,
+        436.0,
+        437.0
+      ]
+    },
+    {
+      "scene_number": 58,
+      "start": 437.35,
+      "end": 440.48,
+      "duration": 3.13,
+      "start_time": "07:17.350",
+      "end_time": "07:20.480",
+      "screenshot": "sheet_000438-000444.000.jpg",
+      "screenshot_pts": 438.915,
+      "sheet_timestamps": [
+        438.0,
+        439.0,
+        440.0,
+        441.0,
+        442.0,
+        443.0
+      ]
+    },
+    {
+      "scene_number": 59,
+      "start": 440.48,
+      "end": 443.69,
+      "duration": 3.21,
+      "start_time": "07:20.480",
+      "end_time": "07:23.690",
+      "screenshot": "sheet_000438-000444.000.jpg",
+      "screenshot_pts": 442.085,
+      "sheet_timestamps": [
+        438.0,
+        439.0,
+        440.0,
+        441.0,
+        442.0,
+        443.0
+      ]
+    },
+    {
+      "scene_number": 60,
+      "start": 443.69,
+      "end": 448.57,
+      "duration": 4.88,
+      "start_time": "07:23.690",
+      "end_time": "07:28.570",
+      "screenshot": "sheet_000444-000450.000.jpg",
+      "screenshot_pts": 446.13,
+      "sheet_timestamps": [
+        444.0,
+        445.0,
+        446.0,
+        447.0,
+        448.0,
+        449.0
+      ]
+    },
+    {
+      "scene_number": 61,
+      "start": 448.57,
+      "end": 455.33,
+      "duration": 6.76,
+      "start_time": "07:28.570",
+      "end_time": "07:35.330",
+      "screenshot": "sheet_000450-000456.000.jpg",
+      "screenshot_pts": 451.95,
+      "sheet_timestamps": [
+        450.0,
+        451.0,
+        452.0,
+        453.0,
+        454.0,
+        455.0
+      ]
+    },
+    {
+      "scene_number": 62,
+      "start": 455.33,
+      "end": 458.25,
+      "duration": 2.92,
+      "start_time": "07:35.330",
+      "end_time": "07:38.250",
+      "screenshot": "sheet_000456-000462.000.jpg",
+      "screenshot_pts": 456.79,
+      "sheet_timestamps": [
+        456.0,
+        457.0,
+        458.0,
+        459.0,
+        460.0,
+        461.0
+      ]
+    },
+    {
+      "scene_number": 63,
+      "start": 458.25,
+      "end": 463.05,
+      "duration": 4.8,
+      "start_time": "07:38.250",
+      "end_time": "07:43.050",
+      "screenshot": "sheet_000456-000462.000.jpg",
+      "screenshot_pts": 460.65,
+      "sheet_timestamps": [
+        456.0,
+        457.0,
+        458.0,
+        459.0,
+        460.0,
+        461.0
+      ]
+    },
+    {
+      "scene_number": 64,
+      "start": 463.05,
+      "end": 466.55,
+      "duration": 3.5,
+      "start_time": "07:43.050",
+      "end_time": "07:46.550",
+      "screenshot": "sheet_000462-000468.000.jpg",
+      "screenshot_pts": 464.8,
+      "sheet_timestamps": [
+        462.0,
+        463.0,
+        464.0,
+        465.0,
+        466.0,
+        467.0
+      ]
+    },
+    {
+      "scene_number": 65,
+      "start": 466.55,
+      "end": 471.89,
+      "duration": 5.34,
+      "start_time": "07:46.550",
+      "end_time": "07:51.890",
+      "screenshot": "sheet_000468-000474.000.jpg",
+      "screenshot_pts": 469.22,
+      "sheet_timestamps": [
+        468.0,
+        469.0,
+        470.0,
+        471.0,
+        472.0,
+        473.0
+      ]
+    },
+    {
+      "scene_number": 66,
+      "start": 471.89,
+      "end": 475.77,
+      "duration": 3.88,
+      "start_time": "07:51.890",
+      "end_time": "07:55.770",
+      "screenshot": "sheet_000468-000474.000.jpg",
+      "screenshot_pts": 473.83,
+      "sheet_timestamps": [
+        468.0,
+        469.0,
+        470.0,
+        471.0,
+        472.0,
+        473.0
+      ]
+    },
+    {
+      "scene_number": 67,
+      "start": 475.77,
+      "end": 481.73,
+      "duration": 5.96,
+      "start_time": "07:55.770",
+      "end_time": "08:01.730",
+      "screenshot": "sheet_000474-000480.000.jpg",
+      "screenshot_pts": 478.75,
+      "sheet_timestamps": [
+        474.0,
+        475.0,
+        476.0,
+        477.0,
+        478.0,
+        479.0
+      ]
+    },
+    {
+      "scene_number": 68,
+      "start": 481.73,
+      "end": 490.66,
+      "duration": 8.93,
+      "start_time": "08:01.730",
+      "end_time": "08:10.660",
+      "screenshot": "sheet_000486-000492.000.jpg",
+      "screenshot_pts": 486.195,
+      "sheet_timestamps": [
+        486.0,
+        487.0,
+        488.0,
+        489.0,
+        490.0,
+        491.0
+      ]
+    },
+    {
+      "scene_number": 69,
+      "start": 490.66,
+      "end": 496.62,
+      "duration": 5.96,
+      "start_time": "08:10.660",
+      "end_time": "08:16.620",
+      "screenshot": "sheet_000492-000498.000.jpg",
+      "screenshot_pts": 493.64,
+      "sheet_timestamps": [
+        492.0,
+        493.0,
+        494.0,
+        495.0,
+        496.0,
+        497.0
+      ]
+    },
+    {
+      "scene_number": 70,
+      "start": 496.62,
+      "end": 502.38,
+      "duration": 5.76,
+      "start_time": "08:16.620",
+      "end_time": "08:22.380",
+      "screenshot": "sheet_000498-000504.000.jpg",
+      "screenshot_pts": 499.5,
+      "sheet_timestamps": [
+        498.0,
+        499.0,
+        500.0,
+        501.0,
+        502.0,
+        503.0
+      ]
+    },
+    {
+      "scene_number": 71,
+      "start": 502.38,
+      "end": 506.17,
+      "duration": 3.79,
+      "start_time": "08:22.380",
+      "end_time": "08:26.170",
+      "screenshot": "sheet_000504-000510.000.jpg",
+      "screenshot_pts": 504.275,
+      "sheet_timestamps": [
+        504.0,
+        505.0,
+        506.0,
+        507.0,
+        508.0,
+        509.0
+      ]
+    },
+    {
+      "scene_number": 72,
+      "start": 506.17,
+      "end": 510.93,
+      "duration": 4.76,
+      "start_time": "08:26.170",
+      "end_time": "08:30.930",
+      "screenshot": "sheet_000504-000510.000.jpg",
+      "screenshot_pts": 508.55,
+      "sheet_timestamps": [
+        504.0,
+        505.0,
+        506.0,
+        507.0,
+        508.0,
+        509.0
+      ]
+    },
+    {
+      "scene_number": 73,
+      "start": 510.93,
+      "end": 515.81,
+      "duration": 4.88,
+      "start_time": "08:30.930",
+      "end_time": "08:35.810",
+      "screenshot": "sheet_000510-000516.000.jpg",
+      "screenshot_pts": 513.37,
+      "sheet_timestamps": [
+        510.0,
+        511.0,
+        512.0,
+        513.0,
+        514.0,
+        515.0
+      ]
+    },
+    {
+      "scene_number": 74,
+      "start": 515.81,
+      "end": 524.9,
+      "duration": 9.09,
+      "start_time": "08:35.810",
+      "end_time": "08:44.900",
+      "screenshot": "sheet_000516-000522.000.jpg",
+      "screenshot_pts": 520.355,
+      "sheet_timestamps": [
+        516.0,
+        517.0,
+        518.0,
+        519.0,
+        520.0,
+        521.0
+      ]
+    },
+    {
+      "scene_number": 75,
+      "start": 524.9,
+      "end": 532.99,
+      "duration": 8.09,
+      "start_time": "08:44.900",
+      "end_time": "08:52.990",
+      "screenshot": "sheet_000528-000534.000.jpg",
+      "screenshot_pts": 528.945,
+      "sheet_timestamps": [
+        528.0,
+        529.0,
+        530.0,
+        531.0,
+        532.0,
+        533.0
+      ]
+    },
+    {
+      "scene_number": 76,
+      "start": 532.99,
+      "end": 540.12,
+      "duration": 7.13,
+      "start_time": "08:52.990",
+      "end_time": "09:00.120",
+      "screenshot": "sheet_000534-000540.000.jpg",
+      "screenshot_pts": 536.555,
+      "sheet_timestamps": [
+        534.0,
+        535.0,
+        536.0,
+        537.0,
+        538.0,
+        539.0
+      ]
+    },
+    {
+      "scene_number": 77,
+      "start": 540.12,
+      "end": 543.29,
+      "duration": 3.17,
+      "start_time": "09:00.120",
+      "end_time": "09:03.290",
+      "screenshot": "sheet_000540-000546.000.jpg",
+      "screenshot_pts": 541.705,
+      "sheet_timestamps": [
+        540.0,
+        541.0,
+        542.0,
+        543.0,
+        544.0,
+        545.0
+      ]
+    },
+    {
+      "scene_number": 78,
+      "start": 543.29,
+      "end": 552.43,
+      "duration": 9.14,
+      "start_time": "09:03.290",
+      "end_time": "09:12.430",
+      "screenshot": "sheet_000546-000552.000.jpg",
+      "screenshot_pts": 547.86,
+      "sheet_timestamps": [
+        546.0,
+        547.0,
+        548.0,
+        549.0,
+        550.0,
+        551.0
+      ]
+    },
+    {
+      "scene_number": 79,
+      "start": 552.43,
+      "end": 557.18,
+      "duration": 4.75,
+      "start_time": "09:12.430",
+      "end_time": "09:17.180",
+      "screenshot": "sheet_000552-000558.000.jpg",
+      "screenshot_pts": 554.805,
+      "sheet_timestamps": [
+        552.0,
+        553.0,
+        554.0,
+        555.0,
+        556.0,
+        557.0
+      ]
+    },
+    {
+      "scene_number": 80,
+      "start": 557.18,
+      "end": 569.49,
+      "duration": 12.31,
+      "start_time": "09:17.180",
+      "end_time": "09:29.490",
+      "screenshot": "sheet_000558-000564.000.jpg",
+      "screenshot_pts": 563.335,
+      "sheet_timestamps": [
+        558.0,
+        559.0,
+        560.0,
+        561.0,
+        562.0,
+        563.0
+      ]
+    },
+    {
+      "scene_number": 81,
+      "start": 569.49,
+      "end": 571.74,
+      "duration": 2.25,
+      "start_time": "09:29.490",
+      "end_time": "09:31.740",
+      "screenshot": "sheet_000570-000576.000.jpg",
+      "screenshot_pts": 570.615,
+      "sheet_timestamps": [
+        570.0,
+        571.0,
+        572.0,
+        573.0,
+        574.0,
+        575.0
+      ]
+    },
+    {
+      "scene_number": 82,
+      "start": 571.74,
+      "end": 575.87,
+      "duration": 4.13,
+      "start_time": "09:31.740",
+      "end_time": "09:35.870",
+      "screenshot": "sheet_000570-000576.000.jpg",
+      "screenshot_pts": 573.805,
+      "sheet_timestamps": [
+        570.0,
+        571.0,
+        572.0,
+        573.0,
+        574.0,
+        575.0
+      ]
+    },
+    {
+      "scene_number": 83,
+      "start": 575.87,
+      "end": 602.98,
+      "duration": 27.11,
+      "start_time": "09:35.870",
+      "end_time": "10:02.980",
+      "screenshot": "sheet_000588-000594.000.jpg",
+      "screenshot_pts": 589.425,
+      "sheet_timestamps": [
+        588.0,
+        589.0,
+        590.0,
+        591.0,
+        592.0,
+        593.0
+      ]
+    },
+    {
+      "scene_number": 84,
+      "start": 602.98,
+      "end": 606.61,
+      "duration": 3.63,
+      "start_time": "10:02.980",
+      "end_time": "10:06.610",
+      "screenshot": "sheet_000600-000606.000.jpg",
+      "screenshot_pts": 604.795,
+      "sheet_timestamps": [
+        600.0,
+        601.0,
+        602.0,
+        603.0,
+        604.0,
+        605.0
+      ]
+    },
+    {
+      "scene_number": 85,
+      "start": 606.61,
+      "end": 611.4,
+      "duration": 4.79,
+      "start_time": "10:06.610",
+      "end_time": "10:11.400",
+      "screenshot": "sheet_000606-000612.000.jpg",
+      "screenshot_pts": 609.005,
+      "sheet_timestamps": [
+        606.0,
+        607.0,
+        608.0,
+        609.0,
+        610.0,
+        611.0
+      ]
+    },
+    {
+      "scene_number": 86,
+      "start": 611.4,
+      "end": 614.49,
+      "duration": 3.09,
+      "start_time": "10:11.400",
+      "end_time": "10:14.490",
+      "screenshot": "sheet_000612-000618.000.jpg",
+      "screenshot_pts": 612.945,
+      "sheet_timestamps": [
+        612.0,
+        613.0,
+        614.0,
+        615.0,
+        616.0,
+        617.0
+      ]
+    },
+    {
+      "scene_number": 87,
+      "start": 614.49,
+      "end": 619.62,
+      "duration": 5.13,
+      "start_time": "10:14.490",
+      "end_time": "10:19.620",
+      "screenshot": "sheet_000612-000618.000.jpg",
+      "screenshot_pts": 617.055,
+      "sheet_timestamps": [
+        612.0,
+        613.0,
+        614.0,
+        615.0,
+        616.0,
+        617.0
+      ]
+    },
+    {
+      "scene_number": 88,
+      "start": 619.62,
+      "end": 628.0,
+      "duration": 8.38,
+      "start_time": "10:19.620",
+      "end_time": "10:28.000",
+      "screenshot": "sheet_000618-000624.000.jpg",
+      "screenshot_pts": 623.81,
+      "sheet_timestamps": [
+        618.0,
+        619.0,
+        620.0,
+        621.0,
+        622.0,
+        623.0
+      ]
+    },
+    {
+      "scene_number": 89,
+      "start": 628.0,
+      "end": 633.97,
+      "duration": 5.97,
+      "start_time": "10:28.000",
+      "end_time": "10:33.970",
+      "screenshot": "sheet_000630-000636.000.jpg",
+      "screenshot_pts": 630.985,
+      "sheet_timestamps": [
+        630.0,
+        631.0,
+        632.0,
+        633.0,
+        634.0,
+        635.0
+      ]
+    },
+    {
+      "scene_number": 90,
+      "start": 633.97,
+      "end": 636.34,
+      "duration": 2.37,
+      "start_time": "10:33.970",
+      "end_time": "10:36.340",
+      "screenshot": "sheet_000630-000636.000.jpg",
+      "screenshot_pts": 635.155,
+      "sheet_timestamps": [
+        630.0,
+        631.0,
+        632.0,
+        633.0,
+        634.0,
+        635.0
+      ]
+    },
+    {
+      "scene_number": 91,
+      "start": 636.34,
+      "end": 639.64,
+      "duration": 3.3,
+      "start_time": "10:36.340",
+      "end_time": "10:39.640",
+      "screenshot": "sheet_000636-000642.000.jpg",
+      "screenshot_pts": 637.99,
+      "sheet_timestamps": [
+        636.0,
+        637.0,
+        638.0,
+        639.0,
+        640.0,
+        641.0
+      ]
+    },
+    {
+      "scene_number": 92,
+      "start": 639.64,
+      "end": 643.6,
+      "duration": 3.96,
+      "start_time": "10:39.640",
+      "end_time": "10:43.600",
+      "screenshot": "sheet_000636-000642.000.jpg",
+      "screenshot_pts": 641.62,
+      "sheet_timestamps": [
+        636.0,
+        637.0,
+        638.0,
+        639.0,
+        640.0,
+        641.0
+      ]
+    },
+    {
+      "scene_number": 93,
+      "start": 643.6,
+      "end": 647.15,
+      "duration": 3.55,
+      "start_time": "10:43.600",
+      "end_time": "10:47.150",
+      "screenshot": "sheet_000642-000648.000.jpg",
+      "screenshot_pts": 645.375,
+      "sheet_timestamps": [
+        642.0,
+        643.0,
+        644.0,
+        645.0,
+        646.0,
+        647.0
+      ]
+    },
+    {
+      "scene_number": 94,
+      "start": 647.15,
+      "end": 650.73,
+      "duration": 3.58,
+      "start_time": "10:47.150",
+      "end_time": "10:50.730",
+      "screenshot": "sheet_000648-000654.000.jpg",
+      "screenshot_pts": 648.94,
+      "sheet_timestamps": [
+        648.0,
+        649.0,
+        650.0,
+        651.0,
+        652.0,
+        653.0
+      ]
+    },
+    {
+      "scene_number": 95,
+      "start": 650.73,
+      "end": 655.7,
+      "duration": 4.97,
+      "start_time": "10:50.730",
+      "end_time": "10:55.700",
+      "screenshot": "sheet_000648-000654.000.jpg",
+      "screenshot_pts": 653.215,
+      "sheet_timestamps": [
+        648.0,
+        649.0,
+        650.0,
+        651.0,
+        652.0,
+        653.0
+      ]
+    },
+    {
+      "scene_number": 96,
+      "start": 655.7,
+      "end": 659.28,
+      "duration": 3.58,
+      "start_time": "10:55.700",
+      "end_time": "10:59.280",
+      "screenshot": "sheet_000654-000660.000.jpg",
+      "screenshot_pts": 657.49,
+      "sheet_timestamps": [
+        654.0,
+        655.0,
+        656.0,
+        657.0,
+        658.0,
+        659.0
+      ]
+    },
+    {
+      "scene_number": 97,
+      "start": 659.28,
+      "end": 662.29,
+      "duration": 3.01,
+      "start_time": "10:59.280",
+      "end_time": "11:02.290",
+      "screenshot": "sheet_000660-000666.000.jpg",
+      "screenshot_pts": 660.785,
+      "sheet_timestamps": [
+        660.0,
+        661.0,
+        662.0,
+        663.0,
+        664.0,
+        665.0
+      ]
+    },
+    {
+      "scene_number": 98,
+      "start": 662.29,
+      "end": 664.79,
+      "duration": 2.5,
+      "start_time": "11:02.290",
+      "end_time": "11:04.790",
+      "screenshot": "sheet_000660-000666.000.jpg",
+      "screenshot_pts": 663.54,
+      "sheet_timestamps": [
+        660.0,
+        661.0,
+        662.0,
+        663.0,
+        664.0,
+        665.0
+      ]
+    },
+    {
+      "scene_number": 99,
+      "start": 664.79,
+      "end": 668.29,
+      "duration": 3.5,
+      "start_time": "11:04.790",
+      "end_time": "11:08.290",
+      "screenshot": "sheet_000666-000672.000.jpg",
+      "screenshot_pts": 666.54,
+      "sheet_timestamps": [
+        666.0,
+        667.0,
+        668.0,
+        669.0,
+        670.0,
+        671.0
+      ]
+    },
+    {
+      "scene_number": 100,
+      "start": 668.29,
+      "end": 670.54,
+      "duration": 2.25,
+      "start_time": "11:08.290",
+      "end_time": "11:10.540",
+      "screenshot": "sheet_000666-000672.000.jpg",
+      "screenshot_pts": 669.415,
+      "sheet_timestamps": [
+        666.0,
+        667.0,
+        668.0,
+        669.0,
+        670.0,
+        671.0
+      ]
+    },
+    {
+      "scene_number": 101,
+      "start": 670.54,
+      "end": 674.13,
+      "duration": 3.59,
+      "start_time": "11:10.540",
+      "end_time": "11:14.130",
+      "screenshot": "sheet_000672-000678.000.jpg",
+      "screenshot_pts": 672.335,
+      "sheet_timestamps": [
+        672.0,
+        673.0,
+        674.0,
+        675.0,
+        676.0,
+        677.0
+      ]
+    },
+    {
+      "scene_number": 102,
+      "start": 674.13,
+      "end": 683.35,
+      "duration": 9.22,
+      "start_time": "11:14.130",
+      "end_time": "11:23.350",
+      "screenshot": "sheet_000678-000684.000.jpg",
+      "screenshot_pts": 678.74,
+      "sheet_timestamps": [
+        678.0,
+        679.0,
+        680.0,
+        681.0,
+        682.0,
+        683.0
+      ]
+    },
+    {
+      "scene_number": 103,
+      "start": 683.35,
+      "end": 685.02,
+      "duration": 1.67,
+      "start_time": "11:23.350",
+      "end_time": "11:25.020",
+      "screenshot": "sheet_000684-000690.000.jpg",
+      "screenshot_pts": 684.185,
+      "sheet_timestamps": [
+        684.0,
+        685.0,
+        686.0,
+        687.0,
+        688.0,
+        689.0
+      ]
+    },
+    {
+      "scene_number": 104,
+      "start": 685.02,
+      "end": 696.32,
+      "duration": 11.3,
+      "start_time": "11:25.020",
+      "end_time": "11:36.320",
+      "screenshot": "sheet_000690-000696.000.jpg",
+      "screenshot_pts": 690.67,
+      "sheet_timestamps": [
+        690.0,
+        691.0,
+        692.0,
+        693.0,
+        694.0,
+        695.0
+      ]
+    },
+    {
+      "scene_number": 105,
+      "start": 696.32,
+      "end": 700.83,
+      "duration": 4.51,
+      "start_time": "11:36.320",
+      "end_time": "11:40.830",
+      "screenshot": "sheet_000696-000702.000.jpg",
+      "screenshot_pts": 698.575,
+      "sheet_timestamps": [
+        696.0,
+        697.0,
+        698.0,
+        699.0,
+        700.0,
+        701.0
+      ]
+    },
+    {
+      "scene_number": 106,
+      "start": 700.83,
+      "end": 703.75,
+      "duration": 2.92,
+      "start_time": "11:40.830",
+      "end_time": "11:43.750",
+      "screenshot": "sheet_000702-000708.000.jpg",
+      "screenshot_pts": 702.29,
+      "sheet_timestamps": [
+        702.0,
+        703.0,
+        704.0,
+        705.0,
+        706.0,
+        707.0
+      ]
+    },
+    {
+      "scene_number": 107,
+      "start": 703.75,
+      "end": 706.58,
+      "duration": 2.83,
+      "start_time": "11:43.750",
+      "end_time": "11:46.580",
+      "screenshot": "sheet_000702-000708.000.jpg",
+      "screenshot_pts": 705.165,
+      "sheet_timestamps": [
+        702.0,
+        703.0,
+        704.0,
+        705.0,
+        706.0,
+        707.0
+      ]
+    },
+    {
+      "scene_number": 108,
+      "start": 706.58,
+      "end": 710.13,
+      "duration": 3.55,
+      "start_time": "11:46.580",
+      "end_time": "11:50.130",
+      "screenshot": "sheet_000708-000714.000.jpg",
+      "screenshot_pts": 708.355,
+      "sheet_timestamps": [
+        708.0,
+        709.0,
+        710.0,
+        711.0,
+        712.0,
+        713.0
+      ]
+    },
+    {
+      "scene_number": 109,
+      "start": 710.13,
+      "end": 716.01,
+      "duration": 5.88,
+      "start_time": "11:50.130",
+      "end_time": "11:56.010",
+      "screenshot": "sheet_000708-000714.000.jpg",
+      "screenshot_pts": 713.07,
+      "sheet_timestamps": [
+        708.0,
+        709.0,
+        710.0,
+        711.0,
+        712.0,
+        713.0
+      ]
+    },
+    {
+      "scene_number": 110,
+      "start": 716.01,
+      "end": 722.22,
+      "duration": 6.21,
+      "start_time": "11:56.010",
+      "end_time": "12:02.220",
+      "screenshot": "sheet_000714-000720.000.jpg",
+      "screenshot_pts": 719.115,
+      "sheet_timestamps": [
+        714.0,
+        715.0,
+        716.0,
+        717.0,
+        718.0,
+        719.0
+      ]
+    },
+    {
+      "scene_number": 111,
+      "start": 722.22,
+      "end": 727.94,
+      "duration": 5.72,
+      "start_time": "12:02.220",
+      "end_time": "12:07.940",
+      "screenshot": "sheet_000720-000726.000.jpg",
+      "screenshot_pts": 725.08,
+      "sheet_timestamps": [
+        720.0,
+        721.0,
+        722.0,
+        723.0,
+        724.0,
+        725.0
+      ]
+    },
+    {
+      "scene_number": 112,
+      "start": 727.94,
+      "end": 732.15,
+      "duration": 4.21,
+      "start_time": "12:07.940",
+      "end_time": "12:12.150",
+      "screenshot": "sheet_000726-000732.000.jpg",
+      "screenshot_pts": 730.045,
+      "sheet_timestamps": [
+        726.0,
+        727.0,
+        728.0,
+        729.0,
+        730.0,
+        731.0
+      ]
+    },
+    {
+      "scene_number": 113,
+      "start": 732.15,
+      "end": 748.54,
+      "duration": 16.39,
+      "start_time": "12:12.150",
+      "end_time": "12:28.540",
+      "screenshot": "sheet_000738-000744.000.jpg",
+      "screenshot_pts": 740.345,
+      "sheet_timestamps": [
+        738.0,
+        739.0,
+        740.0,
+        741.0,
+        742.0,
+        743.0
+      ]
+    },
+    {
+      "scene_number": 114,
+      "start": 748.54,
+      "end": 752.79,
+      "duration": 4.25,
+      "start_time": "12:28.540",
+      "end_time": "12:32.790",
+      "screenshot": "sheet_000750-000756.000.jpg",
+      "screenshot_pts": 750.665,
+      "sheet_timestamps": [
+        750.0,
+        751.0,
+        752.0,
+        753.0,
+        754.0,
+        755.0
+      ]
+    },
+    {
+      "scene_number": 115,
+      "start": 752.79,
+      "end": 759.76,
+      "duration": 6.97,
+      "start_time": "12:32.790",
+      "end_time": "12:39.760",
+      "screenshot": "sheet_000756-000762.000.jpg",
+      "screenshot_pts": 756.275,
+      "sheet_timestamps": [
+        756.0,
+        757.0,
+        758.0,
+        759.0,
+        760.0,
+        761.0
+      ]
+    },
+    {
+      "scene_number": 116,
+      "start": 759.76,
+      "end": 765.93,
+      "duration": 6.17,
+      "start_time": "12:39.760",
+      "end_time": "12:45.930",
+      "screenshot": "sheet_000762-000768.000.jpg",
+      "screenshot_pts": 762.845,
+      "sheet_timestamps": [
+        762.0,
+        763.0,
+        764.0,
+        765.0,
+        766.0,
+        767.0
+      ]
+    },
+    {
+      "scene_number": 117,
+      "start": 765.93,
+      "end": 770.06,
+      "duration": 4.13,
+      "start_time": "12:45.930",
+      "end_time": "12:50.060",
+      "screenshot": "sheet_000762-000768.000.jpg",
+      "screenshot_pts": 767.995,
+      "sheet_timestamps": [
+        762.0,
+        763.0,
+        764.0,
+        765.0,
+        766.0,
+        767.0
+      ]
+    },
+    {
+      "scene_number": 118,
+      "start": 770.06,
+      "end": 778.19,
+      "duration": 8.13,
+      "start_time": "12:50.060",
+      "end_time": "12:58.190",
+      "screenshot": "sheet_000774-000780.000.jpg",
+      "screenshot_pts": 774.125,
+      "sheet_timestamps": [
+        774.0,
+        775.0,
+        776.0,
+        777.0,
+        778.0,
+        779.0
+      ]
+    },
+    {
+      "scene_number": 119,
+      "start": 778.19,
+      "end": 784.03,
+      "duration": 5.84,
+      "start_time": "12:58.190",
+      "end_time": "13:04.030",
+      "screenshot": "sheet_000780-000786.000.jpg",
+      "screenshot_pts": 781.11,
+      "sheet_timestamps": [
+        780.0,
+        781.0,
+        782.0,
+        783.0,
+        784.0,
+        785.0
+      ]
+    },
+    {
+      "scene_number": 120,
+      "start": 784.03,
+      "end": 789.62,
+      "duration": 5.59,
+      "start_time": "13:04.030",
+      "end_time": "13:09.620",
+      "screenshot": "sheet_000786-000792.000.jpg",
+      "screenshot_pts": 786.825,
+      "sheet_timestamps": [
+        786.0,
+        787.0,
+        788.0,
+        789.0,
+        790.0,
+        791.0
+      ]
+    },
+    {
+      "scene_number": 121,
+      "start": 789.62,
+      "end": 796.88,
+      "duration": 7.26,
+      "start_time": "13:09.620",
+      "end_time": "13:16.880",
+      "screenshot": "sheet_000792-000798.000.jpg",
+      "screenshot_pts": 793.25,
+      "sheet_timestamps": [
+        792.0,
+        793.0,
+        794.0,
+        795.0,
+        796.0,
+        797.0
+      ]
+    },
+    {
+      "scene_number": 122,
+      "start": 796.88,
+      "end": 800.67,
+      "duration": 3.79,
+      "start_time": "13:16.880",
+      "end_time": "13:20.670",
+      "screenshot": "sheet_000798-000804.000.jpg",
+      "screenshot_pts": 798.775,
+      "sheet_timestamps": [
+        798.0,
+        799.0,
+        800.0,
+        801.0,
+        802.0,
+        803.0
+      ]
+    },
+    {
+      "scene_number": 123,
+      "start": 800.67,
+      "end": 807.68,
+      "duration": 7.01,
+      "start_time": "13:20.670",
+      "end_time": "13:27.680",
+      "screenshot": "sheet_000804-000810.000.jpg",
+      "screenshot_pts": 804.175,
+      "sheet_timestamps": [
+        804.0,
+        805.0,
+        806.0,
+        807.0,
+        808.0,
+        809.0
+      ]
+    },
+    {
+      "scene_number": 124,
+      "start": 807.68,
+      "end": 811.06,
+      "duration": 3.38,
+      "start_time": "13:27.680",
+      "end_time": "13:31.060",
+      "screenshot": "sheet_000804-000810.000.jpg",
+      "screenshot_pts": 809.37,
+      "sheet_timestamps": [
+        804.0,
+        805.0,
+        806.0,
+        807.0,
+        808.0,
+        809.0
+      ]
+    },
+    {
+      "scene_number": 125,
+      "start": 811.06,
+      "end": 818.03,
+      "duration": 6.97,
+      "start_time": "13:31.060",
+      "end_time": "13:38.030",
+      "screenshot": "sheet_000810-000816.000.jpg",
+      "screenshot_pts": 814.545,
+      "sheet_timestamps": [
+        810.0,
+        811.0,
+        812.0,
+        813.0,
+        814.0,
+        815.0
+      ]
+    },
+    {
+      "scene_number": 126,
+      "start": 818.03,
+      "end": 820.86,
+      "duration": 2.83,
+      "start_time": "13:38.030",
+      "end_time": "13:40.860",
+      "screenshot": "sheet_000816-000822.000.jpg",
+      "screenshot_pts": 819.445,
+      "sheet_timestamps": [
+        816.0,
+        817.0,
+        818.0,
+        819.0,
+        820.0,
+        821.0
+      ]
+    },
+    {
+      "scene_number": 127,
+      "start": 820.86,
+      "end": 825.32,
+      "duration": 4.46,
+      "start_time": "13:40.860",
+      "end_time": "13:45.320",
+      "screenshot": "sheet_000822-000828.000.jpg",
+      "screenshot_pts": 823.09,
+      "sheet_timestamps": [
+        822.0,
+        823.0,
+        824.0,
+        825.0,
+        826.0,
+        827.0
+      ]
+    },
+    {
+      "scene_number": 128,
+      "start": 825.32,
+      "end": 828.87,
+      "duration": 3.55,
+      "start_time": "13:45.320",
+      "end_time": "13:48.870",
+      "screenshot": "sheet_000822-000828.000.jpg",
+      "screenshot_pts": 827.095,
+      "sheet_timestamps": [
+        822.0,
+        823.0,
+        824.0,
+        825.0,
+        826.0,
+        827.0
+      ]
+    },
+    {
+      "scene_number": 129,
+      "start": 828.87,
+      "end": 831.83,
+      "duration": 2.96,
+      "start_time": "13:48.870",
+      "end_time": "13:51.830",
+      "screenshot": "sheet_000828-000834.000.jpg",
+      "screenshot_pts": 830.35,
+      "sheet_timestamps": [
+        828.0,
+        829.0,
+        830.0,
+        831.0,
+        832.0,
+        833.0
+      ]
+    },
+    {
+      "scene_number": 130,
+      "start": 831.83,
+      "end": 835.67,
+      "duration": 3.84,
+      "start_time": "13:51.830",
+      "end_time": "13:55.670",
+      "screenshot": "sheet_000828-000834.000.jpg",
+      "screenshot_pts": 833.75,
+      "sheet_timestamps": [
+        828.0,
+        829.0,
+        830.0,
+        831.0,
+        832.0,
+        833.0
+      ]
+    },
+    {
+      "scene_number": 131,
+      "start": 835.67,
+      "end": 841.26,
+      "duration": 5.59,
+      "start_time": "13:55.670",
+      "end_time": "14:01.260",
+      "screenshot": "sheet_000834-000840.000.jpg",
+      "screenshot_pts": 838.465,
+      "sheet_timestamps": [
+        834.0,
+        835.0,
+        836.0,
+        837.0,
+        838.0,
+        839.0
+      ]
+    },
+    {
+      "scene_number": 132,
+      "start": 841.26,
+      "end": 844.51,
+      "duration": 3.25,
+      "start_time": "14:01.260",
+      "end_time": "14:04.510",
+      "screenshot": "sheet_000840-000846.000.jpg",
+      "screenshot_pts": 842.885,
+      "sheet_timestamps": [
+        840.0,
+        841.0,
+        842.0,
+        843.0,
+        844.0,
+        845.0
+      ]
+    },
+    {
+      "scene_number": 133,
+      "start": 844.51,
+      "end": 847.05,
+      "duration": 2.54,
+      "start_time": "14:04.510",
+      "end_time": "14:07.050",
+      "screenshot": "sheet_000840-000846.000.jpg",
+      "screenshot_pts": 845.78,
+      "sheet_timestamps": [
+        840.0,
+        841.0,
+        842.0,
+        843.0,
+        844.0,
+        845.0
+      ]
+    },
+    {
+      "scene_number": 134,
+      "start": 847.05,
+      "end": 850.27,
+      "duration": 3.22,
+      "start_time": "14:07.050",
+      "end_time": "14:10.270",
+      "screenshot": "sheet_000846-000852.000.jpg",
+      "screenshot_pts": 848.66,
+      "sheet_timestamps": [
+        846.0,
+        847.0,
+        848.0,
+        849.0,
+        850.0,
+        851.0
+      ]
+    },
+    {
+      "scene_number": 135,
+      "start": 850.27,
+      "end": 855.35,
+      "duration": 5.08,
+      "start_time": "14:10.270",
+      "end_time": "14:15.350",
+      "screenshot": "sheet_000852-000858.000.jpg",
+      "screenshot_pts": 852.81,
+      "sheet_timestamps": [
+        852.0,
+        853.0,
+        854.0,
+        855.0,
+        856.0,
+        857.0
+      ]
+    },
+    {
+      "scene_number": 136,
+      "start": 855.35,
+      "end": 858.11,
+      "duration": 2.76,
+      "start_time": "14:15.350",
+      "end_time": "14:18.110",
+      "screenshot": "sheet_000852-000858.000.jpg",
+      "screenshot_pts": 856.73,
+      "sheet_timestamps": [
+        852.0,
+        853.0,
+        854.0,
+        855.0,
+        856.0,
+        857.0
+      ]
+    },
+    {
+      "scene_number": 137,
+      "start": 858.11,
+      "end": 872.21,
+      "duration": 14.1,
+      "start_time": "14:18.110",
+      "end_time": "14:32.210",
+      "screenshot": "sheet_000864-000870.000.jpg",
+      "screenshot_pts": 865.16,
+      "sheet_timestamps": [
+        864.0,
+        865.0,
+        866.0,
+        867.0,
+        868.0,
+        869.0
+      ]
+    },
+    {
+      "scene_number": 138,
+      "start": 872.21,
+      "end": 874.96,
+      "duration": 2.75,
+      "start_time": "14:32.210",
+      "end_time": "14:34.960",
+      "screenshot": "sheet_000870-000876.000.jpg",
+      "screenshot_pts": 873.585,
+      "sheet_timestamps": [
+        870.0,
+        871.0,
+        872.0,
+        873.0,
+        874.0,
+        875.0
+      ]
+    },
+    {
+      "scene_number": 139,
+      "start": 874.96,
+      "end": 878.0,
+      "duration": 3.04,
+      "start_time": "14:34.960",
+      "end_time": "14:38.000",
+      "screenshot": "sheet_000876-000882.000.jpg",
+      "screenshot_pts": 876.48,
+      "sheet_timestamps": [
+        876.0,
+        877.0,
+        878.0,
+        879.0,
+        880.0,
+        881.0
+      ]
+    },
+    {
+      "scene_number": 140,
+      "start": 878.0,
+      "end": 885.26,
+      "duration": 7.26,
+      "start_time": "14:38.000",
+      "end_time": "14:45.260",
+      "screenshot": "sheet_000876-000882.000.jpg",
+      "screenshot_pts": 881.63,
+      "sheet_timestamps": [
+        876.0,
+        877.0,
+        878.0,
+        879.0,
+        880.0,
+        881.0
+      ]
+    },
+    {
+      "scene_number": 141,
+      "start": 885.26,
+      "end": 887.55,
+      "duration": 2.29,
+      "start_time": "14:45.260",
+      "end_time": "14:47.550",
+      "screenshot": "sheet_000882-000888.000.jpg",
+      "screenshot_pts": 886.405,
+      "sheet_timestamps": [
+        882.0,
+        883.0,
+        884.0,
+        885.0,
+        886.0,
+        887.0
+      ]
+    },
+    {
+      "scene_number": 142,
+      "start": 887.55,
+      "end": 891.47,
+      "duration": 3.92,
+      "start_time": "14:47.550",
+      "end_time": "14:51.470",
+      "screenshot": "sheet_000888-000894.000.jpg",
+      "screenshot_pts": 889.51,
+      "sheet_timestamps": [
+        888.0,
+        889.0,
+        890.0,
+        891.0,
+        892.0,
+        893.0
+      ]
+    },
+    {
+      "scene_number": 143,
+      "start": 891.47,
+      "end": 893.14,
+      "duration": 1.67,
+      "start_time": "14:51.470",
+      "end_time": "14:53.140",
+      "screenshot": "sheet_000888-000894.000.jpg",
+      "screenshot_pts": 892.305,
+      "sheet_timestamps": [
+        888.0,
+        889.0,
+        890.0,
+        891.0,
+        892.0,
+        893.0
+      ]
+    },
+    {
+      "scene_number": 144,
+      "start": 893.14,
+      "end": 896.77,
+      "duration": 3.63,
+      "start_time": "14:53.140",
+      "end_time": "14:56.770",
+      "screenshot": "sheet_000894-000900.000.jpg",
+      "screenshot_pts": 894.955,
+      "sheet_timestamps": [
+        894.0,
+        895.0,
+        896.0,
+        897.0,
+        898.0,
+        899.0
+      ]
+    },
+    {
+      "scene_number": 145,
+      "start": 896.77,
+      "end": 904.24,
+      "duration": 7.47,
+      "start_time": "14:56.770",
+      "end_time": "15:04.240",
+      "screenshot": "sheet_000900-000906.000.jpg",
+      "screenshot_pts": 900.505,
+      "sheet_timestamps": [
+        900.0,
+        901.0,
+        902.0,
+        903.0,
+        904.0,
+        905.0
+      ]
+    },
+    {
+      "scene_number": 146,
+      "start": 904.24,
+      "end": 907.45,
+      "duration": 3.21,
+      "start_time": "15:04.240",
+      "end_time": "15:07.450",
+      "screenshot": "sheet_000900-000906.000.jpg",
+      "screenshot_pts": 905.845,
+      "sheet_timestamps": [
+        900.0,
+        901.0,
+        902.0,
+        903.0,
+        904.0,
+        905.0
+      ]
+    },
+    {
+      "scene_number": 147,
+      "start": 907.45,
+      "end": 910.49,
+      "duration": 3.04,
+      "start_time": "15:07.450",
+      "end_time": "15:10.490",
+      "screenshot": "sheet_000906-000912.000.jpg",
+      "screenshot_pts": 908.97,
+      "sheet_timestamps": [
+        906.0,
+        907.0,
+        908.0,
+        909.0,
+        910.0,
+        911.0
+      ]
+    },
+    {
+      "scene_number": 148,
+      "start": 910.49,
+      "end": 922.92,
+      "duration": 12.43,
+      "start_time": "15:10.490",
+      "end_time": "15:22.920",
+      "screenshot": "sheet_000912-000918.000.jpg",
+      "screenshot_pts": 916.705,
+      "sheet_timestamps": [
+        912.0,
+        913.0,
+        914.0,
+        915.0,
+        916.0,
+        917.0
+      ]
+    },
+    {
+      "scene_number": 149,
+      "start": 922.92,
+      "end": 927.22,
+      "duration": 4.3,
+      "start_time": "15:22.920",
+      "end_time": "15:27.220",
+      "screenshot": "sheet_000924-000930.000.jpg",
+      "screenshot_pts": 925.07,
+      "sheet_timestamps": [
+        924.0,
+        925.0,
+        926.0,
+        927.0,
+        928.0,
+        929.0
+      ]
+    },
+    {
+      "scene_number": 150,
+      "start": 927.22,
+      "end": 931.14,
+      "duration": 3.92,
+      "start_time": "15:27.220",
+      "end_time": "15:31.140",
+      "screenshot": "sheet_000924-000930.000.jpg",
+      "screenshot_pts": 929.18,
+      "sheet_timestamps": [
+        924.0,
+        925.0,
+        926.0,
+        927.0,
+        928.0,
+        929.0
+      ]
+    },
+    {
+      "scene_number": 151,
+      "start": 931.14,
+      "end": 935.98,
+      "duration": 4.84,
+      "start_time": "15:31.140",
+      "end_time": "15:35.980",
+      "screenshot": "sheet_000930-000936.000.jpg",
+      "screenshot_pts": 933.56,
+      "sheet_timestamps": [
+        930.0,
+        931.0,
+        932.0,
+        933.0,
+        934.0,
+        935.0
+      ]
+    },
+    {
+      "scene_number": 152,
+      "start": 935.98,
+      "end": 940.69,
+      "duration": 4.71,
+      "start_time": "15:35.980",
+      "end_time": "15:40.690",
+      "screenshot": "sheet_000936-000942.000.jpg",
+      "screenshot_pts": 938.335,
+      "sheet_timestamps": [
+        936.0,
+        937.0,
+        938.0,
+        939.0,
+        940.0,
+        941.0
+      ]
+    },
+    {
+      "scene_number": 153,
+      "start": 940.69,
+      "end": 944.19,
+      "duration": 3.5,
+      "start_time": "15:40.690",
+      "end_time": "15:44.190",
+      "screenshot": "sheet_000942-000948.000.jpg",
+      "screenshot_pts": 942.44,
+      "sheet_timestamps": [
+        942.0,
+        943.0,
+        944.0,
+        945.0,
+        946.0,
+        947.0
+      ]
+    },
+    {
+      "scene_number": 154,
+      "start": 944.19,
+      "end": 950.03,
+      "duration": 5.84,
+      "start_time": "15:44.190",
+      "end_time": "15:50.030",
+      "screenshot": "sheet_000942-000948.000.jpg",
+      "screenshot_pts": 947.11,
+      "sheet_timestamps": [
+        942.0,
+        943.0,
+        944.0,
+        945.0,
+        946.0,
+        947.0
+      ]
+    },
+    {
+      "scene_number": 155,
+      "start": 950.03,
+      "end": 955.5,
+      "duration": 5.47,
+      "start_time": "15:50.030",
+      "end_time": "15:55.500",
+      "screenshot": "sheet_000948-000954.000.jpg",
+      "screenshot_pts": 952.765,
+      "sheet_timestamps": [
+        948.0,
+        949.0,
+        950.0,
+        951.0,
+        952.0,
+        953.0
+      ]
+    },
+    {
+      "scene_number": 156,
+      "start": 955.5,
+      "end": 958.92,
+      "duration": 3.42,
+      "start_time": "15:55.500",
+      "end_time": "15:58.920",
+      "screenshot": "sheet_000954-000960.000.jpg",
+      "screenshot_pts": 957.21,
+      "sheet_timestamps": [
+        954.0,
+        955.0,
+        956.0,
+        957.0,
+        958.0,
+        959.0
+      ]
+    },
+    {
+      "scene_number": 157,
+      "start": 958.92,
+      "end": 961.84,
+      "duration": 2.92,
+      "start_time": "15:58.920",
+      "end_time": "16:01.840",
+      "screenshot": "sheet_000960-000966.000.jpg",
+      "screenshot_pts": 960.38,
+      "sheet_timestamps": [
+        960.0,
+        961.0,
+        962.0,
+        963.0,
+        964.0,
+        965.0
+      ]
+    },
+    {
+      "scene_number": 158,
+      "start": 961.84,
+      "end": 964.3,
+      "duration": 2.46,
+      "start_time": "16:01.840",
+      "end_time": "16:04.300",
+      "screenshot": "sheet_000960-000966.000.jpg",
+      "screenshot_pts": 963.07,
+      "sheet_timestamps": [
+        960.0,
+        961.0,
+        962.0,
+        963.0,
+        964.0,
+        965.0
+      ]
+    },
+    {
+      "scene_number": 159,
+      "start": 964.3,
+      "end": 973.85,
+      "duration": 9.55,
+      "start_time": "16:04.300",
+      "end_time": "16:13.850",
+      "screenshot": "sheet_000966-000972.000.jpg",
+      "screenshot_pts": 969.075,
+      "sheet_timestamps": [
+        966.0,
+        967.0,
+        968.0,
+        969.0,
+        970.0,
+        971.0
+      ]
+    },
+    {
+      "scene_number": 160,
+      "start": 973.85,
+      "end": 976.93,
+      "duration": 3.08,
+      "start_time": "16:13.850",
+      "end_time": "16:16.930",
+      "screenshot": "sheet_000972-000978.000.jpg",
+      "screenshot_pts": 975.39,
+      "sheet_timestamps": [
+        972.0,
+        973.0,
+        974.0,
+        975.0,
+        976.0,
+        977.0
+      ]
+    },
+    {
+      "scene_number": 161,
+      "start": 976.93,
+      "end": 987.74,
+      "duration": 10.81,
+      "start_time": "16:16.930",
+      "end_time": "16:27.740",
+      "screenshot": "sheet_000978-000984.000.jpg",
+      "screenshot_pts": 982.335,
+      "sheet_timestamps": [
+        978.0,
+        979.0,
+        980.0,
+        981.0,
+        982.0,
+        983.0
+      ]
+    },
+    {
+      "scene_number": 162,
+      "start": 987.74,
+      "end": 990.49,
+      "duration": 2.75,
+      "start_time": "16:27.740",
+      "end_time": "16:30.490",
+      "screenshot": "sheet_000984-000990.000.jpg",
+      "screenshot_pts": 989.115,
+      "sheet_timestamps": [
+        984.0,
+        985.0,
+        986.0,
+        987.0,
+        988.0,
+        989.0
+      ]
+    },
+    {
+      "scene_number": 163,
+      "start": 990.49,
+      "end": 994.33,
+      "duration": 3.84,
+      "start_time": "16:30.490",
+      "end_time": "16:34.330",
+      "screenshot": "sheet_000990-000996.000.jpg",
+      "screenshot_pts": 992.41,
+      "sheet_timestamps": [
+        990.0,
+        991.0,
+        992.0,
+        993.0,
+        994.0,
+        995.0
+      ]
+    },
+    {
+      "scene_number": 164,
+      "start": 994.33,
+      "end": 998.0,
+      "duration": 3.67,
+      "start_time": "16:34.330",
+      "end_time": "16:38.000",
+      "screenshot": "sheet_000996-001002.000.jpg",
+      "screenshot_pts": 996.165,
+      "sheet_timestamps": [
+        996.0,
+        997.0,
+        998.0,
+        999.0,
+        1000.0,
+        1001.0
+      ]
+    },
+    {
+      "scene_number": 165,
+      "start": 998.0,
+      "end": 1001.33,
+      "duration": 3.33,
+      "start_time": "16:38.000",
+      "end_time": "16:41.330",
+      "screenshot": "sheet_000996-001002.000.jpg",
+      "screenshot_pts": 999.665,
+      "sheet_timestamps": [
+        996.0,
+        997.0,
+        998.0,
+        999.0,
+        1000.0,
+        1001.0
+      ]
+    },
+    {
+      "scene_number": 166,
+      "start": 1001.33,
+      "end": 1005.42,
+      "duration": 4.09,
+      "start_time": "16:41.330",
+      "end_time": "16:45.420",
+      "screenshot": "sheet_001002-001008.000.jpg",
+      "screenshot_pts": 1003.375,
+      "sheet_timestamps": [
+        1002.0,
+        1003.0,
+        1004.0,
+        1005.0,
+        1006.0,
+        1007.0
+      ]
+    },
+    {
+      "scene_number": 167,
+      "start": 1005.42,
+      "end": 1008.26,
+      "duration": 2.84,
+      "start_time": "16:45.420",
+      "end_time": "16:48.260",
+      "screenshot": "sheet_001002-001008.000.jpg",
+      "screenshot_pts": 1006.84,
+      "sheet_timestamps": [
+        1002.0,
+        1003.0,
+        1004.0,
+        1005.0,
+        1006.0,
+        1007.0
+      ]
+    },
+    {
+      "scene_number": 168,
+      "start": 1008.26,
+      "end": 1016.81,
+      "duration": 8.55,
+      "start_time": "16:48.260",
+      "end_time": "16:56.810",
+      "screenshot": "sheet_001008-001014.000.jpg",
+      "screenshot_pts": 1012.535,
+      "sheet_timestamps": [
+        1008.0,
+        1009.0,
+        1010.0,
+        1011.0,
+        1012.0,
+        1013.0
+      ]
+    },
+    {
+      "scene_number": 169,
+      "start": 1016.81,
+      "end": 1057.35,
+      "duration": 40.54,
+      "start_time": "16:56.810",
+      "end_time": "17:37.350",
+      "screenshot": "sheet_001032-001038.000.jpg",
+      "screenshot_pts": 1037.08,
+      "sheet_timestamps": [
+        1032.0,
+        1033.0,
+        1034.0,
+        1035.0,
+        1036.0,
+        1037.0
+      ]
+    },
+    {
+      "scene_number": 170,
+      "start": 1057.35,
+      "end": 1061.1,
+      "duration": 3.75,
+      "start_time": "17:37.350",
+      "end_time": "17:41.100",
+      "screenshot": "sheet_001056-001062.000.jpg",
+      "screenshot_pts": 1059.225,
+      "sheet_timestamps": [
+        1056.0,
+        1057.0,
+        1058.0,
+        1059.0,
+        1060.0,
+        1061.0
+      ]
+    },
+    {
+      "scene_number": 171,
+      "start": 1061.1,
+      "end": 1064.11,
+      "duration": 3.01,
+      "start_time": "17:41.100",
+      "end_time": "17:44.110",
+      "screenshot": "sheet_001062-001068.000.jpg",
+      "screenshot_pts": 1062.605,
+      "sheet_timestamps": [
+        1062.0,
+        1063.0,
+        1064.0,
+        1065.0,
+        1066.0,
+        1067.0
+      ]
+    },
+    {
+      "scene_number": 172,
+      "start": 1064.11,
+      "end": 1066.69,
+      "duration": 2.58,
+      "start_time": "17:44.110",
+      "end_time": "17:46.690",
+      "screenshot": "sheet_001062-001068.000.jpg",
+      "screenshot_pts": 1065.4,
+      "sheet_timestamps": [
+        1062.0,
+        1063.0,
+        1064.0,
+        1065.0,
+        1066.0,
+        1067.0
+      ]
+    },
+    {
+      "scene_number": 173,
+      "start": 1066.69,
+      "end": 1069.82,
+      "duration": 3.13,
+      "start_time": "17:46.690",
+      "end_time": "17:49.820",
+      "screenshot": "sheet_001068-001074.000.jpg",
+      "screenshot_pts": 1068.255,
+      "sheet_timestamps": [
+        1068.0,
+        1069.0,
+        1070.0,
+        1071.0,
+        1072.0,
+        1073.0
+      ]
+    },
+    {
+      "scene_number": 174,
+      "start": 1069.82,
+      "end": 1073.2,
+      "duration": 3.38,
+      "start_time": "17:49.820",
+      "end_time": "17:53.200",
+      "screenshot": "sheet_001068-001074.000.jpg",
+      "screenshot_pts": 1071.51,
+      "sheet_timestamps": [
+        1068.0,
+        1069.0,
+        1070.0,
+        1071.0,
+        1072.0,
+        1073.0
+      ]
+    },
+    {
+      "scene_number": 175,
+      "start": 1073.2,
+      "end": 1076.95,
+      "duration": 3.75,
+      "start_time": "17:53.200",
+      "end_time": "17:56.950",
+      "screenshot": "sheet_001074-001080.000.jpg",
+      "screenshot_pts": 1075.075,
+      "sheet_timestamps": [
+        1074.0,
+        1075.0,
+        1076.0,
+        1077.0,
+        1078.0,
+        1079.0
+      ]
+    },
+    {
+      "scene_number": 176,
+      "start": 1076.95,
+      "end": 1082.46,
+      "duration": 5.51,
+      "start_time": "17:56.950",
+      "end_time": "18:02.460",
+      "screenshot": "sheet_001074-001080.000.jpg",
+      "screenshot_pts": 1079.705,
+      "sheet_timestamps": [
+        1074.0,
+        1075.0,
+        1076.0,
+        1077.0,
+        1078.0,
+        1079.0
+      ]
+    },
+    {
+      "scene_number": 177,
+      "start": 1082.46,
+      "end": 1086.75,
+      "duration": 4.29,
+      "start_time": "18:02.460",
+      "end_time": "18:06.750",
+      "screenshot": "sheet_001080-001086.000.jpg",
+      "screenshot_pts": 1084.605,
+      "sheet_timestamps": [
+        1080.0,
+        1081.0,
+        1082.0,
+        1083.0,
+        1084.0,
+        1085.0
+      ]
+    },
+    {
+      "scene_number": 178,
+      "start": 1086.75,
+      "end": 1093.59,
+      "duration": 6.84,
+      "start_time": "18:06.750",
+      "end_time": "18:13.590",
+      "screenshot": "sheet_001086-001092.000.jpg",
+      "screenshot_pts": 1090.17,
+      "sheet_timestamps": [
+        1086.0,
+        1087.0,
+        1088.0,
+        1089.0,
+        1090.0,
+        1091.0
+      ]
+    },
+    {
+      "scene_number": 179,
+      "start": 1093.59,
+      "end": 1096.68,
+      "duration": 3.09,
+      "start_time": "18:13.590",
+      "end_time": "18:16.680",
+      "screenshot": "sheet_001092-001098.000.jpg",
+      "screenshot_pts": 1095.135,
+      "sheet_timestamps": [
+        1092.0,
+        1093.0,
+        1094.0,
+        1095.0,
+        1096.0,
+        1097.0
+      ]
+    },
+    {
+      "scene_number": 180,
+      "start": 1096.68,
+      "end": 1099.35,
+      "duration": 2.67,
+      "start_time": "18:16.680",
+      "end_time": "18:19.350",
+      "screenshot": "sheet_001098-001104.000.jpg",
+      "screenshot_pts": 1098.015,
+      "sheet_timestamps": [
+        1098.0,
+        1099.0,
+        1100.0,
+        1101.0,
+        1102.0,
+        1103.0
+      ]
+    },
+    {
+      "scene_number": 181,
+      "start": 1099.35,
+      "end": 1106.15,
+      "duration": 6.8,
+      "start_time": "18:19.350",
+      "end_time": "18:26.150",
+      "screenshot": "sheet_001098-001104.000.jpg",
+      "screenshot_pts": 1102.75,
+      "sheet_timestamps": [
+        1098.0,
+        1099.0,
+        1100.0,
+        1101.0,
+        1102.0,
+        1103.0
+      ]
+    },
+    {
+      "scene_number": 182,
+      "start": 1106.15,
+      "end": 1110.28,
+      "duration": 4.13,
+      "start_time": "18:26.150",
+      "end_time": "18:30.280",
+      "screenshot": "sheet_001104-001110.000.jpg",
+      "screenshot_pts": 1108.215,
+      "sheet_timestamps": [
+        1104.0,
+        1105.0,
+        1106.0,
+        1107.0,
+        1108.0,
+        1109.0
+      ]
+    },
+    {
+      "scene_number": 183,
+      "start": 1110.28,
+      "end": 1114.36,
+      "duration": 4.08,
+      "start_time": "18:30.280",
+      "end_time": "18:34.360",
+      "screenshot": "sheet_001110-001116.000.jpg",
+      "screenshot_pts": 1112.32,
+      "sheet_timestamps": [
+        1110.0,
+        1111.0,
+        1112.0,
+        1113.0,
+        1114.0,
+        1115.0
+      ]
+    },
+    {
+      "scene_number": 184,
+      "start": 1114.36,
+      "end": 1118.66,
+      "duration": 4.3,
+      "start_time": "18:34.360",
+      "end_time": "18:38.660",
+      "screenshot": "sheet_001116-001122.000.jpg",
+      "screenshot_pts": 1116.51,
+      "sheet_timestamps": [
+        1116.0,
+        1117.0,
+        1118.0,
+        1119.0,
+        1120.0,
+        1121.0
+      ]
+    },
+    {
+      "scene_number": 185,
+      "start": 1118.66,
+      "end": 1125.92,
+      "duration": 7.26,
+      "start_time": "18:38.660",
+      "end_time": "18:45.920",
+      "screenshot": "sheet_001122-001128.000.jpg",
+      "screenshot_pts": 1122.29,
+      "sheet_timestamps": [
+        1122.0,
+        1123.0,
+        1124.0,
+        1125.0,
+        1126.0,
+        1127.0
+      ]
+    },
+    {
+      "scene_number": 186,
+      "start": 1125.92,
+      "end": 1167.62,
+      "duration": 41.7,
+      "start_time": "18:45.920",
+      "end_time": "19:27.620",
+      "screenshot": "sheet_001146-001152.000.jpg",
+      "screenshot_pts": 1146.77,
+      "sheet_timestamps": [
+        1146.0,
+        1147.0,
+        1148.0,
+        1149.0,
+        1150.0,
+        1151.0
+      ]
+    },
+    {
+      "scene_number": 187,
+      "start": 1167.62,
+      "end": 1170.59,
+      "duration": 2.97,
+      "start_time": "19:27.620",
+      "end_time": "19:30.590",
+      "screenshot": "sheet_001164-001170.000.jpg",
+      "screenshot_pts": 1169.105,
+      "sheet_timestamps": [
+        1164.0,
+        1165.0,
+        1166.0,
+        1167.0,
+        1168.0,
+        1169.0
+      ]
+    },
+    {
+      "scene_number": 188,
+      "start": 1170.59,
+      "end": 1175.38,
+      "duration": 4.79,
+      "start_time": "19:30.590",
+      "end_time": "19:35.380",
+      "screenshot": "sheet_001170-001176.000.jpg",
+      "screenshot_pts": 1172.985,
+      "sheet_timestamps": [
+        1170.0,
+        1171.0,
+        1172.0,
+        1173.0,
+        1174.0,
+        1175.0
+      ]
+    },
+    {
+      "scene_number": 189,
+      "start": 1175.38,
+      "end": 1188.31,
+      "duration": 12.93,
+      "start_time": "19:35.380",
+      "end_time": "19:48.310",
+      "screenshot": "sheet_001176-001182.000.jpg",
+      "screenshot_pts": 1181.845,
+      "sheet_timestamps": [
+        1176.0,
+        1177.0,
+        1178.0,
+        1179.0,
+        1180.0,
+        1181.0
+      ]
+    },
+    {
+      "scene_number": 190,
+      "start": 1188.31,
+      "end": 1191.36,
+      "duration": 3.05,
+      "start_time": "19:48.310",
+      "end_time": "19:51.360",
+      "screenshot": "sheet_001188-001194.000.jpg",
+      "screenshot_pts": 1189.835,
+      "sheet_timestamps": [
+        1188.0,
+        1189.0,
+        1190.0,
+        1191.0,
+        1192.0,
+        1193.0
+      ]
+    },
+    {
+      "scene_number": 191,
+      "start": 1191.36,
+      "end": 1194.19,
+      "duration": 2.83,
+      "start_time": "19:51.360",
+      "end_time": "19:54.190",
+      "screenshot": "sheet_001188-001194.000.jpg",
+      "screenshot_pts": 1192.775,
+      "sheet_timestamps": [
+        1188.0,
+        1189.0,
+        1190.0,
+        1191.0,
+        1192.0,
+        1193.0
+      ]
+    },
+    {
+      "scene_number": 192,
+      "start": 1194.19,
+      "end": 1199.32,
+      "duration": 5.13,
+      "start_time": "19:54.190",
+      "end_time": "19:59.320",
+      "screenshot": "sheet_001194-001200.000.jpg",
+      "screenshot_pts": 1196.755,
+      "sheet_timestamps": [
+        1194.0,
+        1195.0,
+        1196.0,
+        1197.0,
+        1198.0,
+        1199.0
+      ]
+    },
+    {
+      "scene_number": 193,
+      "start": 1199.32,
+      "end": 1204.62,
+      "duration": 5.3,
+      "start_time": "19:59.320",
+      "end_time": "20:04.620",
+      "screenshot": "sheet_001200-001206.000.jpg",
+      "screenshot_pts": 1201.97,
+      "sheet_timestamps": [
+        1200.0,
+        1201.0,
+        1202.0,
+        1203.0,
+        1204.0,
+        1205.0
+      ]
+    },
+    {
+      "scene_number": 194,
+      "start": 1204.62,
+      "end": 1210.29,
+      "duration": 5.67,
+      "start_time": "20:04.620",
+      "end_time": "20:10.290",
+      "screenshot": "sheet_001206-001212.000.jpg",
+      "screenshot_pts": 1207.455,
+      "sheet_timestamps": [
+        1206.0,
+        1207.0,
+        1208.0,
+        1209.0,
+        1210.0,
+        1211.0
+      ]
+    },
+    {
+      "scene_number": 195,
+      "start": 1210.29,
+      "end": 1216.3,
+      "duration": 6.01,
+      "start_time": "20:10.290",
+      "end_time": "20:16.300",
+      "screenshot": "sheet_001212-001218.000.jpg",
+      "screenshot_pts": 1213.295,
+      "sheet_timestamps": [
+        1212.0,
+        1213.0,
+        1214.0,
+        1215.0,
+        1216.0,
+        1217.0
+      ]
+    },
+    {
+      "scene_number": 196,
+      "start": 1216.3,
+      "end": 1224.27,
+      "duration": 7.97,
+      "start_time": "20:16.300",
+      "end_time": "20:24.270",
+      "screenshot": "sheet_001218-001224.000.jpg",
+      "screenshot_pts": 1220.285,
+      "sheet_timestamps": [
+        1218.0,
+        1219.0,
+        1220.0,
+        1221.0,
+        1222.0,
+        1223.0
+      ]
+    },
+    {
+      "scene_number": 197,
+      "start": 1224.27,
+      "end": 1228.56,
+      "duration": 4.29,
+      "start_time": "20:24.270",
+      "end_time": "20:28.560",
+      "screenshot": "sheet_001224-001230.000.jpg",
+      "screenshot_pts": 1226.415,
+      "sheet_timestamps": [
+        1224.0,
+        1225.0,
+        1226.0,
+        1227.0,
+        1228.0,
+        1229.0
+      ]
+    },
+    {
+      "scene_number": 198,
+      "start": 1228.56,
+      "end": 1234.78,
+      "duration": 6.22,
+      "start_time": "20:28.560",
+      "end_time": "20:34.780",
+      "screenshot": "sheet_001230-001236.000.jpg",
+      "screenshot_pts": 1231.67,
+      "sheet_timestamps": [
+        1230.0,
+        1231.0,
+        1232.0,
+        1233.0,
+        1234.0,
+        1235.0
+      ]
+    },
+    {
+      "scene_number": 199,
+      "start": 1234.78,
+      "end": 1237.74,
+      "duration": 2.96,
+      "start_time": "20:34.780",
+      "end_time": "20:37.740",
+      "screenshot": "sheet_001236-001242.000.jpg",
+      "screenshot_pts": 1236.26,
+      "sheet_timestamps": [
+        1236.0,
+        1237.0,
+        1238.0,
+        1239.0,
+        1240.0,
+        1241.0
+      ]
+    },
+    {
+      "scene_number": 200,
+      "start": 1237.74,
+      "end": 1243.2,
+      "duration": 5.46,
+      "start_time": "20:37.740",
+      "end_time": "20:43.200",
+      "screenshot": "sheet_001236-001242.000.jpg",
+      "screenshot_pts": 1240.47,
+      "sheet_timestamps": [
+        1236.0,
+        1237.0,
+        1238.0,
+        1239.0,
+        1240.0,
+        1241.0
+      ]
+    },
+    {
+      "scene_number": 201,
+      "start": 1243.2,
+      "end": 1249.25,
+      "duration": 6.05,
+      "start_time": "20:43.200",
+      "end_time": "20:49.250",
+      "screenshot": "sheet_001242-001248.000.jpg",
+      "screenshot_pts": 1246.225,
+      "sheet_timestamps": [
+        1242.0,
+        1243.0,
+        1244.0,
+        1245.0,
+        1246.0,
+        1247.0
+      ]
+    },
+    {
+      "scene_number": 202,
+      "start": 1249.25,
+      "end": 1256.3,
+      "duration": 7.05,
+      "start_time": "20:49.250",
+      "end_time": "20:56.300",
+      "screenshot": "sheet_001248-001254.000.jpg",
+      "screenshot_pts": 1252.775,
+      "sheet_timestamps": [
+        1248.0,
+        1249.0,
+        1250.0,
+        1251.0,
+        1252.0,
+        1253.0
+      ]
+    },
+    {
+      "scene_number": 203,
+      "start": 1256.3,
+      "end": 1257.76,
+      "duration": 1.46,
+      "start_time": "20:56.300",
+      "end_time": "20:57.760",
+      "screenshot": "sheet_001254-001260.000.jpg",
+      "screenshot_pts": 1257.03,
+      "sheet_timestamps": [
+        1254.0,
+        1255.0,
+        1256.0,
+        1257.0,
+        1258.0,
+        1259.0
+      ]
+    },
+    {
+      "scene_number": 204,
+      "start": 1257.76,
+      "end": 1261.93,
+      "duration": 4.17,
+      "start_time": "20:57.760",
+      "end_time": "21:01.930",
+      "screenshot": "sheet_001254-001260.000.jpg",
+      "screenshot_pts": 1259.845,
+      "sheet_timestamps": [
+        1254.0,
+        1255.0,
+        1256.0,
+        1257.0,
+        1258.0,
+        1259.0
+      ]
+    },
+    {
+      "scene_number": 205,
+      "start": 1261.93,
+      "end": 1265.1,
+      "duration": 3.17,
+      "start_time": "21:01.930",
+      "end_time": "21:05.100",
+      "screenshot": "sheet_001260-001266.000.jpg",
+      "screenshot_pts": 1263.515,
+      "sheet_timestamps": [
+        1260.0,
+        1261.0,
+        1262.0,
+        1263.0,
+        1264.0,
+        1265.0
+      ]
+    },
+    {
+      "scene_number": 206,
+      "start": 1265.1,
+      "end": 1269.85,
+      "duration": 4.75,
+      "start_time": "21:05.100",
+      "end_time": "21:09.850",
+      "screenshot": "sheet_001266-001272.000.jpg",
+      "screenshot_pts": 1267.475,
+      "sheet_timestamps": [
+        1266.0,
+        1267.0,
+        1268.0,
+        1269.0,
+        1270.0,
+        1271.0
+      ]
+    },
+    {
+      "scene_number": 207,
+      "start": 1269.85,
+      "end": 1276.23,
+      "duration": 6.38,
+      "start_time": "21:09.850",
+      "end_time": "21:16.230",
+      "screenshot": "sheet_001272-001278.000.jpg",
+      "screenshot_pts": 1273.04,
+      "sheet_timestamps": [
+        1272.0,
+        1273.0,
+        1274.0,
+        1275.0,
+        1276.0,
+        1277.0
+      ]
+    },
+    {
+      "scene_number": 208,
+      "start": 1276.23,
+      "end": 1278.61,
+      "duration": 2.38,
+      "start_time": "21:16.230",
+      "end_time": "21:18.610",
+      "screenshot": "sheet_001272-001278.000.jpg",
+      "screenshot_pts": 1277.42,
+      "sheet_timestamps": [
+        1272.0,
+        1273.0,
+        1274.0,
+        1275.0,
+        1276.0,
+        1277.0
+      ]
+    },
+    {
+      "scene_number": 209,
+      "start": 1278.61,
+      "end": 1281.45,
+      "duration": 2.84,
+      "start_time": "21:18.610",
+      "end_time": "21:21.450",
+      "screenshot": "sheet_001278-001284.000.jpg",
+      "screenshot_pts": 1280.03,
+      "sheet_timestamps": [
+        1278.0,
+        1279.0,
+        1280.0,
+        1281.0,
+        1282.0,
+        1283.0
+      ]
+    },
+    {
+      "scene_number": 210,
+      "start": 1281.45,
+      "end": 1291.04,
+      "duration": 9.59,
+      "start_time": "21:21.450",
+      "end_time": "21:31.040",
+      "screenshot": "sheet_001284-001290.000.jpg",
+      "screenshot_pts": 1286.245,
+      "sheet_timestamps": [
+        1284.0,
+        1285.0,
+        1286.0,
+        1287.0,
+        1288.0,
+        1289.0
+      ]
+    },
+    {
+      "scene_number": 211,
+      "start": 1291.04,
+      "end": 1295.75,
+      "duration": 4.71,
+      "start_time": "21:31.040",
+      "end_time": "21:35.750",
+      "screenshot": "sheet_001290-001296.000.jpg",
+      "screenshot_pts": 1293.395,
+      "sheet_timestamps": [
+        1290.0,
+        1291.0,
+        1292.0,
+        1293.0,
+        1294.0,
+        1295.0
+      ]
+    },
+    {
+      "scene_number": 212,
+      "start": 1295.75,
+      "end": 1306.89,
+      "duration": 11.14,
+      "start_time": "21:35.750",
+      "end_time": "21:46.890",
+      "screenshot": "sheet_001296-001302.000.jpg",
+      "screenshot_pts": 1301.32,
+      "sheet_timestamps": [
+        1296.0,
+        1297.0,
+        1298.0,
+        1299.0,
+        1300.0,
+        1301.0
+      ]
+    },
+    {
+      "scene_number": 213,
+      "start": 1306.89,
+      "end": 1322.61,
+      "duration": 15.72,
+      "start_time": "21:46.890",
+      "end_time": "22:02.610",
+      "screenshot": "sheet_001314-001320.000.jpg",
+      "screenshot_pts": 1314.75,
+      "sheet_timestamps": [
+        1314.0,
+        1315.0,
+        1316.0,
+        1317.0,
+        1318.0,
+        1319.0
+      ]
+    },
+    {
+      "scene_number": 214,
+      "start": 1322.61,
+      "end": 1325.7,
+      "duration": 3.09,
+      "start_time": "22:02.610",
+      "end_time": "22:05.700",
+      "screenshot": "sheet_001320-001326.000.jpg",
+      "screenshot_pts": 1324.155,
+      "sheet_timestamps": [
+        1320.0,
+        1321.0,
+        1322.0,
+        1323.0,
+        1324.0,
+        1325.0
+      ]
+    },
+    {
+      "scene_number": 215,
+      "start": 1325.7,
+      "end": 1328.99,
+      "duration": 3.29,
+      "start_time": "22:05.700",
+      "end_time": "22:08.990",
+      "screenshot": "sheet_001326-001332.000.jpg",
+      "screenshot_pts": 1327.345,
+      "sheet_timestamps": [
+        1326.0,
+        1327.0,
+        1328.0,
+        1329.0,
+        1330.0,
+        1331.0
+      ]
+    },
+    {
+      "scene_number": 216,
+      "start": 1328.99,
+      "end": 1332.08,
+      "duration": 3.09,
+      "start_time": "22:08.990",
+      "end_time": "22:12.080",
+      "screenshot": "sheet_001326-001332.000.jpg",
+      "screenshot_pts": 1330.535,
+      "sheet_timestamps": [
+        1326.0,
+        1327.0,
+        1328.0,
+        1329.0,
+        1330.0,
+        1331.0
+      ]
+    },
+    {
+      "scene_number": 217,
+      "start": 1332.08,
+      "end": 1336.29,
+      "duration": 4.21,
+      "start_time": "22:12.080",
+      "end_time": "22:16.290",
+      "screenshot": "sheet_001332-001338.000.jpg",
+      "screenshot_pts": 1334.185,
+      "sheet_timestamps": [
+        1332.0,
+        1333.0,
+        1334.0,
+        1335.0,
+        1336.0,
+        1337.0
+      ]
+    },
+    {
+      "scene_number": 218,
+      "start": 1336.29,
+      "end": 1340.71,
+      "duration": 4.42,
+      "start_time": "22:16.290",
+      "end_time": "22:20.710",
+      "screenshot": "sheet_001338-001344.000.jpg",
+      "screenshot_pts": 1338.5,
+      "sheet_timestamps": [
+        1338.0,
+        1339.0,
+        1340.0,
+        1341.0,
+        1342.0,
+        1343.0
+      ]
+    },
+    {
+      "scene_number": 219,
+      "start": 1340.71,
+      "end": 1342.97,
+      "duration": 2.26,
+      "start_time": "22:20.710",
+      "end_time": "22:22.970",
+      "screenshot": "sheet_001338-001344.000.jpg",
+      "screenshot_pts": 1341.84,
+      "sheet_timestamps": [
+        1338.0,
+        1339.0,
+        1340.0,
+        1341.0,
+        1342.0,
+        1343.0
+      ]
+    },
+    {
+      "scene_number": 220,
+      "start": 1342.97,
+      "end": 1347.26,
+      "duration": 4.29,
+      "start_time": "22:22.970",
+      "end_time": "22:27.260",
+      "screenshot": "sheet_001344-001350.000.jpg",
+      "screenshot_pts": 1345.115,
+      "sheet_timestamps": [
+        1344.0,
+        1345.0,
+        1346.0,
+        1347.0,
+        1348.0,
+        1349.0
+      ]
+    },
+    {
+      "scene_number": 221,
+      "start": 1347.26,
+      "end": 1351.47,
+      "duration": 4.21,
+      "start_time": "22:27.260",
+      "end_time": "22:31.470",
+      "screenshot": "sheet_001344-001350.000.jpg",
+      "screenshot_pts": 1349.365,
+      "sheet_timestamps": [
+        1344.0,
+        1345.0,
+        1346.0,
+        1347.0,
+        1348.0,
+        1349.0
+      ]
+    },
+    {
+      "scene_number": 222,
+      "start": 1351.47,
+      "end": 1354.02,
+      "duration": 2.55,
+      "start_time": "22:31.470",
+      "end_time": "22:34.020",
+      "screenshot": "sheet_001350-001356.000.jpg",
+      "screenshot_pts": 1352.745,
+      "sheet_timestamps": [
+        1350.0,
+        1351.0,
+        1352.0,
+        1353.0,
+        1354.0,
+        1355.0
+      ]
+    },
+    {
+      "scene_number": 223,
+      "start": 1354.02,
+      "end": 1357.4,
+      "duration": 3.38,
+      "start_time": "22:34.020",
+      "end_time": "22:37.400",
+      "screenshot": "sheet_001350-001356.000.jpg",
+      "screenshot_pts": 1355.71,
+      "sheet_timestamps": [
+        1350.0,
+        1351.0,
+        1352.0,
+        1353.0,
+        1354.0,
+        1355.0
+      ]
+    },
+    {
+      "scene_number": 224,
+      "start": 1357.4,
+      "end": 1372.66,
+      "duration": 15.26,
+      "start_time": "22:37.400",
+      "end_time": "22:52.660",
+      "screenshot": "sheet_001362-001368.000.jpg",
+      "screenshot_pts": 1365.03,
+      "sheet_timestamps": [
+        1362.0,
+        1363.0,
+        1364.0,
+        1365.0,
+        1366.0,
+        1367.0
+      ]
+    },
+    {
+      "scene_number": 225,
+      "start": 1372.66,
+      "end": 1375.42,
+      "duration": 2.76,
+      "start_time": "22:52.660",
+      "end_time": "22:55.420",
+      "screenshot": "sheet_001374-001380.000.jpg",
+      "screenshot_pts": 1374.04,
+      "sheet_timestamps": [
+        1374.0,
+        1375.0,
+        1376.0,
+        1377.0,
+        1378.0,
+        1379.0
+      ]
+    },
+    {
+      "scene_number": 226,
+      "start": 1375.42,
+      "end": 1380.34,
+      "duration": 4.92,
+      "start_time": "22:55.420",
+      "end_time": "23:00.340",
+      "screenshot": "sheet_001374-001380.000.jpg",
+      "screenshot_pts": 1377.88,
+      "sheet_timestamps": [
+        1374.0,
+        1375.0,
+        1376.0,
+        1377.0,
+        1378.0,
+        1379.0
+      ]
+    },
+    {
+      "scene_number": 227,
+      "start": 1380.34,
+      "end": 1387.34,
+      "duration": 7.0,
+      "start_time": "23:00.340",
+      "end_time": "23:07.340",
+      "screenshot": "sheet_001380-001386.000.jpg",
+      "screenshot_pts": 1383.84,
+      "sheet_timestamps": [
+        1380.0,
+        1381.0,
+        1382.0,
+        1383.0,
+        1384.0,
+        1385.0
+      ]
+    },
+    {
+      "scene_number": 228,
+      "start": 1387.34,
+      "end": 1393.35,
+      "duration": 6.01,
+      "start_time": "23:07.340",
+      "end_time": "23:13.350",
+      "screenshot": "sheet_001386-001392.000.jpg",
+      "screenshot_pts": 1390.345,
+      "sheet_timestamps": [
+        1386.0,
+        1387.0,
+        1388.0,
+        1389.0,
+        1390.0,
+        1391.0
+      ]
+    },
+    {
+      "scene_number": 229,
+      "start": 1393.35,
+      "end": 1396.31,
+      "duration": 2.96,
+      "start_time": "23:13.350",
+      "end_time": "23:16.310",
+      "screenshot": "sheet_001392-001398.000.jpg",
+      "screenshot_pts": 1394.83,
+      "sheet_timestamps": [
+        1392.0,
+        1393.0,
+        1394.0,
+        1395.0,
+        1396.0,
+        1397.0
+      ]
+    },
+    {
+      "scene_number": 230,
+      "start": 1396.31,
+      "end": 1404.03,
+      "duration": 7.72,
+      "start_time": "23:16.310",
+      "end_time": "23:24.030",
+      "screenshot": "sheet_001398-001404.000.jpg",
+      "screenshot_pts": 1400.17,
+      "sheet_timestamps": [
+        1398.0,
+        1399.0,
+        1400.0,
+        1401.0,
+        1402.0,
+        1403.0
+      ]
+    },
+    {
+      "scene_number": 231,
+      "start": 1404.03,
+      "end": 1408.24,
+      "duration": 4.21,
+      "start_time": "23:24.030",
+      "end_time": "23:28.240",
+      "screenshot": "sheet_001404-001410.000.jpg",
+      "screenshot_pts": 1406.135,
+      "sheet_timestamps": [
+        1404.0,
+        1405.0,
+        1406.0,
+        1407.0,
+        1408.0,
+        1409.0
+      ]
+    },
+    {
+      "scene_number": 232,
+      "start": 1408.24,
+      "end": 1427.18,
+      "duration": 18.94,
+      "start_time": "23:28.240",
+      "end_time": "23:47.180",
+      "screenshot": "sheet_001416-001422.000.jpg",
+      "screenshot_pts": 1417.71,
+      "sheet_timestamps": [
+        1416.0,
+        1417.0,
+        1418.0,
+        1419.0,
+        1420.0,
+        1421.0
+      ]
+    },
+    {
+      "scene_number": 233,
+      "start": 1427.18,
+      "end": 1441.61,
+      "duration": 14.43,
+      "start_time": "23:47.180",
+      "end_time": "24:01.610",
+      "screenshot": "sheet_001434-001440.000.jpg",
+      "screenshot_pts": 1434.395,
+      "sheet_timestamps": [
+        1434.0,
+        1435.0,
+        1436.0,
+        1437.0,
+        1438.0,
+        1439.0
+      ]
+    },
+    {
+      "scene_number": 234,
+      "start": 1441.61,
+      "end": 1443.44,
+      "duration": 1.83,
+      "start_time": "24:01.610",
+      "end_time": "24:03.440",
+      "screenshot": "sheet_001440-001446.000.jpg",
+      "screenshot_pts": 1442.525,
+      "sheet_timestamps": [
+        1440.0,
+        1441.0,
+        1442.0,
+        1443.0,
+        1444.0,
+        1445.0
+      ]
+    },
+    {
+      "scene_number": 235,
+      "start": 1443.44,
+      "end": 1447.86,
+      "duration": 4.42,
+      "start_time": "24:03.440",
+      "end_time": "24:07.860",
+      "screenshot": "sheet_001440-001446.000.jpg",
+      "screenshot_pts": 1445.65,
+      "sheet_timestamps": [
+        1440.0,
+        1441.0,
+        1442.0,
+        1443.0,
+        1444.0,
+        1445.0
+      ]
+    },
+    {
+      "scene_number": 236,
+      "start": 1447.86,
+      "end": 1450.7,
+      "duration": 2.84,
+      "start_time": "24:07.860",
+      "end_time": "24:10.700",
+      "screenshot": "sheet_001446-001452.000.jpg",
+      "screenshot_pts": 1449.28,
+      "sheet_timestamps": [
+        1446.0,
+        1447.0,
+        1448.0,
+        1449.0,
+        1450.0,
+        1451.0
+      ]
+    },
+    {
+      "scene_number": 237,
+      "start": 1450.7,
+      "end": 1452.91,
+      "duration": 2.21,
+      "start_time": "24:10.700",
+      "end_time": "24:12.910",
+      "screenshot": "sheet_001446-001452.000.jpg",
+      "screenshot_pts": 1451.805,
+      "sheet_timestamps": [
+        1446.0,
+        1447.0,
+        1448.0,
+        1449.0,
+        1450.0,
+        1451.0
+      ]
+    },
+    {
+      "scene_number": 238,
+      "start": 1452.91,
+      "end": 1457.12,
+      "duration": 4.21,
+      "start_time": "24:12.910",
+      "end_time": "24:17.120",
+      "screenshot": "sheet_001452-001458.000.jpg",
+      "screenshot_pts": 1455.015,
+      "sheet_timestamps": [
+        1452.0,
+        1453.0,
+        1454.0,
+        1455.0,
+        1456.0,
+        1457.0
+      ]
+    },
+    {
+      "scene_number": 239,
+      "start": 1457.12,
+      "end": 1466.76,
+      "duration": 9.64,
+      "start_time": "24:17.120",
+      "end_time": "24:26.760",
+      "screenshot": "sheet_001458-001464.000.jpg",
+      "screenshot_pts": 1461.94,
+      "sheet_timestamps": [
+        1458.0,
+        1459.0,
+        1460.0,
+        1461.0,
+        1462.0,
+        1463.0
+      ]
+    },
+    {
+      "scene_number": 240,
+      "start": 1466.76,
+      "end": 1468.68,
+      "duration": 1.92,
+      "start_time": "24:26.760",
+      "end_time": "24:28.680",
+      "screenshot": "sheet_001464-001470.000.jpg",
+      "screenshot_pts": 1467.72,
+      "sheet_timestamps": [
+        1464.0,
+        1465.0,
+        1466.0,
+        1467.0,
+        1468.0,
+        1469.0
+      ]
+    },
+    {
+      "scene_number": 241,
+      "start": 1468.68,
+      "end": 1476.56,
+      "duration": 7.88,
+      "start_time": "24:28.680",
+      "end_time": "24:36.560",
+      "screenshot": "sheet_001470-001476.000.jpg",
+      "screenshot_pts": 1472.62,
+      "sheet_timestamps": [
+        1470.0,
+        1471.0,
+        1472.0,
+        1473.0,
+        1474.0,
+        1475.0
+      ]
+    },
+    {
+      "scene_number": 242,
+      "start": 1476.56,
+      "end": 1479.89,
+      "duration": 3.33,
+      "start_time": "24:36.560",
+      "end_time": "24:39.890",
+      "screenshot": "sheet_001476-001482.000.jpg",
+      "screenshot_pts": 1478.225,
+      "sheet_timestamps": [
+        1476.0,
+        1477.0,
+        1478.0,
+        1479.0,
+        1480.0,
+        1481.0
+      ]
+    },
+    {
+      "scene_number": 243,
+      "start": 1479.89,
+      "end": 1485.57,
+      "duration": 5.68,
+      "start_time": "24:39.890",
+      "end_time": "24:45.570",
+      "screenshot": "sheet_001482-001488.000.jpg",
+      "screenshot_pts": 1482.73,
+      "sheet_timestamps": [
+        1482.0,
+        1483.0,
+        1484.0,
+        1485.0,
+        1486.0,
+        1487.0
+      ]
+    },
+    {
+      "scene_number": 244,
+      "start": 1485.57,
+      "end": 1491.74,
+      "duration": 6.17,
+      "start_time": "24:45.570",
+      "end_time": "24:51.740",
+      "screenshot": "sheet_001488-001494.000.jpg",
+      "screenshot_pts": 1488.655,
+      "sheet_timestamps": [
+        1488.0,
+        1489.0,
+        1490.0,
+        1491.0,
+        1492.0,
+        1493.0
+      ]
+    },
+    {
+      "scene_number": 245,
+      "start": 1491.74,
+      "end": 1494.16,
+      "duration": 2.42,
+      "start_time": "24:51.740",
+      "end_time": "24:54.160",
+      "screenshot": "sheet_001488-001494.000.jpg",
+      "screenshot_pts": 1492.95,
+      "sheet_timestamps": [
+        1488.0,
+        1489.0,
+        1490.0,
+        1491.0,
+        1492.0,
+        1493.0
+      ]
+    },
+    {
+      "scene_number": 246,
+      "start": 1494.16,
+      "end": 1496.74,
+      "duration": 2.58,
+      "start_time": "24:54.160",
+      "end_time": "24:56.740",
+      "screenshot": "sheet_001494-001500.000.jpg",
+      "screenshot_pts": 1495.45,
+      "sheet_timestamps": [
+        1494.0,
+        1495.0,
+        1496.0,
+        1497.0,
+        1498.0,
+        1499.0
+      ]
+    },
+    {
+      "scene_number": 247,
+      "start": 1496.74,
+      "end": 1504.84,
+      "duration": 8.1,
+      "start_time": "24:56.740",
+      "end_time": "25:04.840",
+      "screenshot": "sheet_001500-001506.000.jpg",
+      "screenshot_pts": 1500.79,
+      "sheet_timestamps": [
+        1500.0,
+        1501.0,
+        1502.0,
+        1503.0,
+        1504.0,
+        1505.0
+      ]
+    },
+    {
+      "scene_number": 248,
+      "start": 1504.84,
+      "end": 1509.38,
+      "duration": 4.54,
+      "start_time": "25:04.840",
+      "end_time": "25:09.380",
+      "screenshot": "sheet_001506-001512.000.jpg",
+      "screenshot_pts": 1507.11,
+      "sheet_timestamps": [
+        1506.0,
+        1507.0,
+        1508.0,
+        1509.0,
+        1510.0,
+        1511.0
+      ]
+    },
+    {
+      "scene_number": 249,
+      "start": 1509.38,
+      "end": 1514.47,
+      "duration": 5.09,
+      "start_time": "25:09.380",
+      "end_time": "25:14.470",
+      "screenshot": "sheet_001506-001512.000.jpg",
+      "screenshot_pts": 1511.925,
+      "sheet_timestamps": [
+        1506.0,
+        1507.0,
+        1508.0,
+        1509.0,
+        1510.0,
+        1511.0
+      ]
+    },
+    {
+      "scene_number": 250,
+      "start": 1514.47,
+      "end": 1518.52,
+      "duration": 4.05,
+      "start_time": "25:14.470",
+      "end_time": "25:18.520",
+      "screenshot": "sheet_001512-001518.000.jpg",
+      "screenshot_pts": 1516.495,
+      "sheet_timestamps": [
+        1512.0,
+        1513.0,
+        1514.0,
+        1515.0,
+        1516.0,
+        1517.0
+      ]
+    },
+    {
+      "scene_number": 251,
+      "start": 1518.52,
+      "end": 1520.85,
+      "duration": 2.33,
+      "start_time": "25:18.520",
+      "end_time": "25:20.850",
+      "screenshot": "sheet_001518-001524.000.jpg",
+      "screenshot_pts": 1519.685,
+      "sheet_timestamps": [
+        1518.0,
+        1519.0,
+        1520.0,
+        1521.0,
+        1522.0,
+        1523.0
+      ]
+    },
+    {
+      "scene_number": 252,
+      "start": 1520.85,
+      "end": 1523.48,
+      "duration": 2.63,
+      "start_time": "25:20.850",
+      "end_time": "25:23.480",
+      "screenshot": "sheet_001518-001524.000.jpg",
+      "screenshot_pts": 1522.165,
+      "sheet_timestamps": [
+        1518.0,
+        1519.0,
+        1520.0,
+        1521.0,
+        1522.0,
+        1523.0
+      ]
+    },
+    {
+      "scene_number": 253,
+      "start": 1523.48,
+      "end": 1527.94,
+      "duration": 4.46,
+      "start_time": "25:23.480",
+      "end_time": "25:27.940",
+      "screenshot": "sheet_001524-001530.000.jpg",
+      "screenshot_pts": 1525.71,
+      "sheet_timestamps": [
+        1524.0,
+        1525.0,
+        1526.0,
+        1527.0,
+        1528.0,
+        1529.0
+      ]
+    },
+    {
+      "scene_number": 254,
+      "start": 1527.94,
+      "end": 1530.28,
+      "duration": 2.34,
+      "start_time": "25:27.940",
+      "end_time": "25:30.280",
+      "screenshot": "sheet_001524-001530.000.jpg",
+      "screenshot_pts": 1529.11,
+      "sheet_timestamps": [
+        1524.0,
+        1525.0,
+        1526.0,
+        1527.0,
+        1528.0,
+        1529.0
+      ]
+    },
+    {
+      "scene_number": 255,
+      "start": 1530.28,
+      "end": 1533.87,
+      "duration": 3.59,
+      "start_time": "25:30.280",
+      "end_time": "25:33.870",
+      "screenshot": "sheet_001530-001536.000.jpg",
+      "screenshot_pts": 1532.075,
+      "sheet_timestamps": [
+        1530.0,
+        1531.0,
+        1532.0,
+        1533.0,
+        1534.0,
+        1535.0
+      ]
+    },
+    {
+      "scene_number": 256,
+      "start": 1533.87,
+      "end": 1539.58,
+      "duration": 5.71,
+      "start_time": "25:33.870",
+      "end_time": "25:39.580",
+      "screenshot": "sheet_001536-001542.000.jpg",
+      "screenshot_pts": 1536.725,
+      "sheet_timestamps": [
+        1536.0,
+        1537.0,
+        1538.0,
+        1539.0,
+        1540.0,
+        1541.0
+      ]
+    },
+    {
+      "scene_number": 257,
+      "start": 1539.58,
+      "end": 1543.25,
+      "duration": 3.67,
+      "start_time": "25:39.580",
+      "end_time": "25:43.250",
+      "screenshot": "sheet_001536-001542.000.jpg",
+      "screenshot_pts": 1541.415,
+      "sheet_timestamps": [
+        1536.0,
+        1537.0,
+        1538.0,
+        1539.0,
+        1540.0,
+        1541.0
+      ]
+    },
+    {
+      "scene_number": 258,
+      "start": 1543.25,
+      "end": 1547.76,
+      "duration": 4.51,
+      "start_time": "25:43.250",
+      "end_time": "25:47.760",
+      "screenshot": "sheet_001542-001548.000.jpg",
+      "screenshot_pts": 1545.505,
+      "sheet_timestamps": [
+        1542.0,
+        1543.0,
+        1544.0,
+        1545.0,
+        1546.0,
+        1547.0
+      ]
+    },
+    {
+      "scene_number": 259,
+      "start": 1547.76,
+      "end": 1556.81,
+      "duration": 9.05,
+      "start_time": "25:47.760",
+      "end_time": "25:56.810",
+      "screenshot": "sheet_001548-001554.000.jpg",
+      "screenshot_pts": 1552.285,
+      "sheet_timestamps": [
+        1548.0,
+        1549.0,
+        1550.0,
+        1551.0,
+        1552.0,
+        1553.0
+      ]
+    },
+    {
+      "scene_number": 260,
+      "start": 1556.81,
+      "end": 1563.19,
+      "duration": 6.38,
+      "start_time": "25:56.810",
+      "end_time": "26:03.190",
+      "screenshot": "sheet_001560-001566.000.jpg",
+      "screenshot_pts": 1560.0,
+      "sheet_timestamps": [
+        1560.0,
+        1561.0,
+        1562.0,
+        1563.0,
+        1564.0,
+        1565.0
+      ]
+    },
+    {
+      "scene_number": 261,
+      "start": 1563.19,
+      "end": 1565.81,
+      "duration": 2.62,
+      "start_time": "26:03.190",
+      "end_time": "26:05.810",
+      "screenshot": "sheet_001560-001566.000.jpg",
+      "screenshot_pts": 1564.5,
+      "sheet_timestamps": [
+        1560.0,
+        1561.0,
+        1562.0,
+        1563.0,
+        1564.0,
+        1565.0
+      ]
+    },
+    {
+      "scene_number": 262,
+      "start": 1565.81,
+      "end": 1567.44,
+      "duration": 1.63,
+      "start_time": "26:05.810",
+      "end_time": "26:07.440",
+      "screenshot": "sheet_001566-001572.000.jpg",
+      "screenshot_pts": 1566.625,
+      "sheet_timestamps": [
+        1566.0,
+        1567.0,
+        1568.0,
+        1569.0,
+        1570.0,
+        1571.0
+      ]
+    },
+    {
+      "scene_number": 263,
+      "start": 1567.44,
+      "end": 1569.82,
+      "duration": 2.38,
+      "start_time": "26:07.440",
+      "end_time": "26:09.820",
+      "screenshot": "sheet_001566-001572.000.jpg",
+      "screenshot_pts": 1568.63,
+      "sheet_timestamps": [
+        1566.0,
+        1567.0,
+        1568.0,
+        1569.0,
+        1570.0,
+        1571.0
+      ]
+    },
+    {
+      "scene_number": 264,
+      "start": 1569.82,
+      "end": 1573.32,
+      "duration": 3.5,
+      "start_time": "26:09.820",
+      "end_time": "26:13.320",
+      "screenshot": "sheet_001566-001572.000.jpg",
+      "screenshot_pts": 1571.57,
+      "sheet_timestamps": [
+        1566.0,
+        1567.0,
+        1568.0,
+        1569.0,
+        1570.0,
+        1571.0
+      ]
+    },
+    {
+      "scene_number": 265,
+      "start": 1573.32,
+      "end": 1585.08,
+      "duration": 11.76,
+      "start_time": "26:13.320",
+      "end_time": "26:25.080",
+      "screenshot": "sheet_001578-001584.000.jpg",
+      "screenshot_pts": 1579.2,
+      "sheet_timestamps": [
+        1578.0,
+        1579.0,
+        1580.0,
+        1581.0,
+        1582.0,
+        1583.0
+      ]
+    },
+    {
+      "scene_number": 266,
+      "start": 1585.08,
+      "end": 1598.14,
+      "duration": 13.06,
+      "start_time": "26:25.080",
+      "end_time": "26:38.140",
+      "screenshot": "sheet_001590-001596.000.jpg",
+      "screenshot_pts": 1591.61,
+      "sheet_timestamps": [
+        1590.0,
+        1591.0,
+        1592.0,
+        1593.0,
+        1594.0,
+        1595.0
+      ]
+    },
+    {
+      "scene_number": 267,
+      "start": 1598.14,
+      "end": 1628.59,
+      "duration": 30.45,
+      "start_time": "26:38.140",
+      "end_time": "27:08.590",
+      "screenshot": "sheet_001608-001614.000.jpg",
+      "screenshot_pts": 1613.365,
+      "sheet_timestamps": [
+        1608.0,
+        1609.0,
+        1610.0,
+        1611.0,
+        1612.0,
+        1613.0
+      ]
+    },
+    {
+      "scene_number": 268,
+      "start": 1628.59,
+      "end": 1748.75,
+      "duration": 120.16,
+      "start_time": "27:08.590",
+      "end_time": "29:08.750",
+      "screenshot": "sheet_001686-001692.000.jpg",
+      "screenshot_pts": 1688.67,
+      "sheet_timestamps": [
+        1686.0,
+        1687.0,
+        1688.0,
+        1689.0,
+        1690.0,
+        1691.0
+      ]
+    },
+    {
+      "scene_number": 269,
+      "start": 1748.75,
+      "end": 1755.13,
+      "duration": 6.38,
+      "start_time": "29:08.750",
+      "end_time": "29:15.130",
+      "screenshot": "sheet_001746-001752.000.jpg",
+      "screenshot_pts": 1751.94,
+      "sheet_timestamps": [
+        1746.0,
+        1747.0,
+        1748.0,
+        1749.0,
+        1750.0,
+        1751.0
+      ]
+    },
+    {
+      "scene_number": 270,
+      "start": 1755.13,
+      "end": 1759.72,
+      "duration": 4.59,
+      "start_time": "29:15.130",
+      "end_time": "29:19.720",
+      "screenshot": "sheet_001752-001758.000.jpg",
+      "screenshot_pts": 1757.425,
+      "sheet_timestamps": [
+        1752.0,
+        1753.0,
+        1754.0,
+        1755.0,
+        1756.0,
+        1757.0
+      ]
+    },
+    {
+      "scene_number": 271,
+      "start": 1759.72,
+      "end": 1764.6,
+      "duration": 4.88,
+      "start_time": "29:19.720",
+      "end_time": "29:24.600",
+      "screenshot": "sheet_001758-001764.000.jpg",
+      "screenshot_pts": 1762.16,
+      "sheet_timestamps": [
+        1758.0,
+        1759.0,
+        1760.0,
+        1761.0,
+        1762.0,
+        1763.0
+      ]
+    },
+    {
+      "scene_number": 272,
+      "start": 1764.6,
+      "end": 1771.1,
+      "duration": 6.5,
+      "start_time": "29:24.600",
+      "end_time": "29:31.100",
+      "screenshot": "sheet_001764-001770.000.jpg",
+      "screenshot_pts": 1767.85,
+      "sheet_timestamps": [
+        1764.0,
+        1765.0,
+        1766.0,
+        1767.0,
+        1768.0,
+        1769.0
+      ]
+    },
+    {
+      "scene_number": 273,
+      "start": 1771.1,
+      "end": 1777.11,
+      "duration": 6.01,
+      "start_time": "29:31.100",
+      "end_time": "29:37.110",
+      "screenshot": "sheet_001770-001776.000.jpg",
+      "screenshot_pts": 1774.105,
+      "sheet_timestamps": [
+        1770.0,
+        1771.0,
+        1772.0,
+        1773.0,
+        1774.0,
+        1775.0
+      ]
+    },
+    {
+      "scene_number": 274,
+      "start": 1777.11,
+      "end": 1780.11,
+      "duration": 3.0,
+      "start_time": "29:37.110",
+      "end_time": "29:40.110",
+      "screenshot": "sheet_001776-001782.000.jpg",
+      "screenshot_pts": 1778.61,
+      "sheet_timestamps": [
+        1776.0,
+        1777.0,
+        1778.0,
+        1779.0,
+        1780.0,
+        1781.0
+      ]
+    },
+    {
+      "scene_number": 275,
+      "start": 1780.11,
+      "end": 1785.62,
+      "duration": 5.51,
+      "start_time": "29:40.110",
+      "end_time": "29:45.620",
+      "screenshot": "sheet_001782-001788.000.jpg",
+      "screenshot_pts": 1782.865,
+      "sheet_timestamps": [
+        1782.0,
+        1783.0,
+        1784.0,
+        1785.0,
+        1786.0,
+        1787.0
+      ]
+    },
+    {
+      "scene_number": 276,
+      "start": 1785.62,
+      "end": 1789.04,
+      "duration": 3.42,
+      "start_time": "29:45.620",
+      "end_time": "29:49.040",
+      "screenshot": "sheet_001782-001788.000.jpg",
+      "screenshot_pts": 1787.33,
+      "sheet_timestamps": [
+        1782.0,
+        1783.0,
+        1784.0,
+        1785.0,
+        1786.0,
+        1787.0
+      ]
+    },
+    {
+      "scene_number": 277,
+      "start": 1789.04,
+      "end": 1791.08,
+      "duration": 2.04,
+      "start_time": "29:49.040",
+      "end_time": "29:51.080",
+      "screenshot": "sheet_001788-001794.000.jpg",
+      "screenshot_pts": 1790.06,
+      "sheet_timestamps": [
+        1788.0,
+        1789.0,
+        1790.0,
+        1791.0,
+        1792.0,
+        1793.0
+      ]
+    },
+    {
+      "scene_number": 278,
+      "start": 1791.08,
+      "end": 1794.96,
+      "duration": 3.88,
+      "start_time": "29:51.080",
+      "end_time": "29:54.960",
+      "screenshot": "sheet_001788-001794.000.jpg",
+      "screenshot_pts": 1793.02,
+      "sheet_timestamps": [
+        1788.0,
+        1789.0,
+        1790.0,
+        1791.0,
+        1792.0,
+        1793.0
+      ]
+    },
+    {
+      "scene_number": 279,
+      "start": 1794.96,
+      "end": 1798.51,
+      "duration": 3.55,
+      "start_time": "29:54.960",
+      "end_time": "29:58.510",
+      "screenshot": "sheet_001794-001800.000.jpg",
+      "screenshot_pts": 1796.735,
+      "sheet_timestamps": [
+        1794.0,
+        1795.0,
+        1796.0,
+        1797.0,
+        1798.0,
+        1799.0
+      ]
+    },
+    {
+      "scene_number": 280,
+      "start": 1798.51,
+      "end": 1802.8,
+      "duration": 4.29,
+      "start_time": "29:58.510",
+      "end_time": "30:02.800",
+      "screenshot": "sheet_001800-001806.000.jpg",
+      "screenshot_pts": 1800.655,
+      "sheet_timestamps": [
+        1800.0,
+        1801.0,
+        1802.0,
+        1803.0,
+        1804.0,
+        1805.0
+      ]
+    },
+    {
+      "scene_number": 281,
+      "start": 1802.8,
+      "end": 1809.97,
+      "duration": 7.17,
+      "start_time": "30:02.800",
+      "end_time": "30:09.970",
+      "screenshot": "sheet_001806-001812.000.jpg",
+      "screenshot_pts": 1806.385,
+      "sheet_timestamps": [
+        1806.0,
+        1807.0,
+        1808.0,
+        1809.0,
+        1810.0,
+        1811.0
+      ]
+    },
+    {
+      "scene_number": 282,
+      "start": 1809.97,
+      "end": 1813.69,
+      "duration": 3.72,
+      "start_time": "30:09.970",
+      "end_time": "30:13.690",
+      "screenshot": "sheet_001806-001812.000.jpg",
+      "screenshot_pts": 1811.83,
+      "sheet_timestamps": [
+        1806.0,
+        1807.0,
+        1808.0,
+        1809.0,
+        1810.0,
+        1811.0
+      ]
+    },
+    {
+      "scene_number": 283,
+      "start": 1813.69,
+      "end": 1816.65,
+      "duration": 2.96,
+      "start_time": "30:13.690",
+      "end_time": "30:16.650",
+      "screenshot": "sheet_001812-001818.000.jpg",
+      "screenshot_pts": 1815.17,
+      "sheet_timestamps": [
+        1812.0,
+        1813.0,
+        1814.0,
+        1815.0,
+        1816.0,
+        1817.0
+      ]
+    },
+    {
+      "scene_number": 284,
+      "start": 1816.65,
+      "end": 1823.36,
+      "duration": 6.71,
+      "start_time": "30:16.650",
+      "end_time": "30:23.360",
+      "screenshot": "sheet_001818-001824.000.jpg",
+      "screenshot_pts": 1820.005,
+      "sheet_timestamps": [
+        1818.0,
+        1819.0,
+        1820.0,
+        1821.0,
+        1822.0,
+        1823.0
+      ]
+    },
+    {
+      "scene_number": 285,
+      "start": 1823.36,
+      "end": 1825.41,
+      "duration": 2.05,
+      "start_time": "30:23.360",
+      "end_time": "30:25.410",
+      "screenshot": "sheet_001824-001830.000.jpg",
+      "screenshot_pts": 1824.385,
+      "sheet_timestamps": [
+        1824.0,
+        1825.0,
+        1826.0,
+        1827.0,
+        1828.0,
+        1829.0
+      ]
+    },
+    {
+      "scene_number": 286,
+      "start": 1825.41,
+      "end": 1827.78,
+      "duration": 2.37,
+      "start_time": "30:25.410",
+      "end_time": "30:27.780",
+      "screenshot": "sheet_001824-001830.000.jpg",
+      "screenshot_pts": 1826.595,
+      "sheet_timestamps": [
+        1824.0,
+        1825.0,
+        1826.0,
+        1827.0,
+        1828.0,
+        1829.0
+      ]
+    },
+    {
+      "scene_number": 287,
+      "start": 1827.78,
+      "end": 1830.29,
+      "duration": 2.51,
+      "start_time": "30:27.780",
+      "end_time": "30:30.290",
+      "screenshot": "sheet_001824-001830.000.jpg",
+      "screenshot_pts": 1829.035,
+      "sheet_timestamps": [
+        1824.0,
+        1825.0,
+        1826.0,
+        1827.0,
+        1828.0,
+        1829.0
+      ]
+    },
+    {
+      "scene_number": 288,
+      "start": 1830.29,
+      "end": 1831.91,
+      "duration": 1.62,
+      "start_time": "30:30.290",
+      "end_time": "30:31.910",
+      "screenshot": "sheet_001830-001836.000.jpg",
+      "screenshot_pts": 1831.1,
+      "sheet_timestamps": [
+        1830.0,
+        1831.0,
+        1832.0,
+        1833.0,
+        1834.0,
+        1835.0
+      ]
+    },
+    {
+      "scene_number": 289,
+      "start": 1831.91,
+      "end": 1834.08,
+      "duration": 2.17,
+      "start_time": "30:31.910",
+      "end_time": "30:34.080",
+      "screenshot": "sheet_001830-001836.000.jpg",
+      "screenshot_pts": 1832.995,
+      "sheet_timestamps": [
+        1830.0,
+        1831.0,
+        1832.0,
+        1833.0,
+        1834.0,
+        1835.0
+      ]
+    },
+    {
+      "scene_number": 290,
+      "start": 1834.08,
+      "end": 1838.13,
+      "duration": 4.05,
+      "start_time": "30:34.080",
+      "end_time": "30:38.130",
+      "screenshot": "sheet_001836-001842.000.jpg",
+      "screenshot_pts": 1836.105,
+      "sheet_timestamps": [
+        1836.0,
+        1837.0,
+        1838.0,
+        1839.0,
+        1840.0,
+        1841.0
+      ]
+    },
+    {
+      "scene_number": 291,
+      "start": 1838.13,
+      "end": 1842.13,
+      "duration": 4.0,
+      "start_time": "30:38.130",
+      "end_time": "30:42.130",
+      "screenshot": "sheet_001836-001842.000.jpg",
+      "screenshot_pts": 1840.13,
+      "sheet_timestamps": [
+        1836.0,
+        1837.0,
+        1838.0,
+        1839.0,
+        1840.0,
+        1841.0
+      ]
+    },
+    {
+      "scene_number": 292,
+      "start": 1842.13,
+      "end": 1845.89,
+      "duration": 3.76,
+      "start_time": "30:42.130",
+      "end_time": "30:45.890",
+      "screenshot": "sheet_001842-001848.000.jpg",
+      "screenshot_pts": 1844.01,
+      "sheet_timestamps": [
+        1842.0,
+        1843.0,
+        1844.0,
+        1845.0,
+        1846.0,
+        1847.0
+      ]
+    },
+    {
+      "scene_number": 293,
+      "start": 1845.89,
+      "end": 1850.77,
+      "duration": 4.88,
+      "start_time": "30:45.890",
+      "end_time": "30:50.770",
+      "screenshot": "sheet_001848-001854.000.jpg",
+      "screenshot_pts": 1848.33,
+      "sheet_timestamps": [
+        1848.0,
+        1849.0,
+        1850.0,
+        1851.0,
+        1852.0,
+        1853.0
+      ]
+    },
+    {
+      "scene_number": 294,
+      "start": 1850.77,
+      "end": 1890.39,
+      "duration": 39.62,
+      "start_time": "30:50.770",
+      "end_time": "31:30.390",
+      "screenshot": "sheet_001866-001872.000.jpg",
+      "screenshot_pts": 1870.58,
+      "sheet_timestamps": [
+        1866.0,
+        1867.0,
+        1868.0,
+        1869.0,
+        1870.0,
+        1871.0
+      ]
+    },
+    {
+      "scene_number": 295,
+      "start": 1890.39,
+      "end": 1926.51,
+      "duration": 36.12,
+      "start_time": "31:30.390",
+      "end_time": "32:06.510",
+      "screenshot": "sheet_001908-001914.000.jpg",
+      "screenshot_pts": 1908.45,
+      "sheet_timestamps": [
+        1908.0,
+        1909.0,
+        1910.0,
+        1911.0,
+        1912.0,
+        1913.0
+      ]
+    },
+    {
+      "scene_number": 296,
+      "start": 1926.51,
+      "end": 2001.33,
+      "duration": 74.82,
+      "start_time": "32:06.510",
+      "end_time": "33:21.330",
+      "screenshot": "sheet_001962-001968.000.jpg",
+      "screenshot_pts": 1963.92,
+      "sheet_timestamps": [
+        1962.0,
+        1963.0,
+        1964.0,
+        1965.0,
+        1966.0,
+        1967.0
+      ]
+    },
+    {
+      "scene_number": 297,
+      "start": 2001.33,
+      "end": 2010.22,
+      "duration": 8.89,
+      "start_time": "33:21.330",
+      "end_time": "33:30.220",
+      "screenshot": "sheet_002004-002010.000.jpg",
+      "screenshot_pts": 2005.775,
+      "sheet_timestamps": [
+        2004.0,
+        2005.0,
+        2006.0,
+        2007.0,
+        2008.0,
+        2009.0
+      ]
+    },
+    {
+      "scene_number": 298,
+      "start": 2010.22,
+      "end": 2014.18,
+      "duration": 3.96,
+      "start_time": "33:30.220",
+      "end_time": "33:34.180",
+      "screenshot": "sheet_002010-002016.000.jpg",
+      "screenshot_pts": 2012.2,
+      "sheet_timestamps": [
+        2010.0,
+        2011.0,
+        2012.0,
+        2013.0,
+        2014.0,
+        2015.0
+      ]
+    },
+    {
+      "scene_number": 299,
+      "start": 2014.18,
+      "end": 2498.66,
+      "duration": 484.48,
+      "start_time": "33:34.180",
+      "end_time": "41:38.660",
+      "screenshot": "sheet_002256-002262.000.jpg",
+      "screenshot_pts": 2256.42,
+      "sheet_timestamps": [
+        2256.0,
+        2257.0,
+        2258.0,
+        2259.0,
+        2260.0,
+        2261.0
+      ]
+    },
+    {
+      "scene_number": 300,
+      "start": 2498.66,
+      "end": 2501.33,
+      "duration": 2.67,
+      "start_time": "41:38.660",
+      "end_time": "41:41.330",
+      "screenshot": "sheet_002496-002502.000.jpg",
+      "screenshot_pts": 2499.995,
+      "sheet_timestamps": [
+        2496.0,
+        2497.0,
+        2498.0,
+        2499.0,
+        2500.0,
+        2501.0
+      ]
+    },
+    {
+      "scene_number": 301,
+      "start": 2501.33,
+      "end": 2507.744,
+      "duration": 6.414,
+      "start_time": "41:41.330",
+      "end_time": "41:47.744",
+      "screenshot": "sheet_002502-002507.744.jpg",
+      "screenshot_pts": 2504.537,
+      "sheet_timestamps": [
+        2502.0,
+        2502.957,
+        2503.915,
+        2504.872,
+        2505.829,
+        2506.787
+      ]
+    }
+  ]
+}
