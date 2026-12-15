@@ -1,0 +1,19 @@
+{
+  "content_type": "irl",
+  "assets": [
+    {
+      "name": "faces-manifest.json",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 151294,
+      "sha256": "30659408635cbf3c08439484d877ed5e46ab618904342c4bfe6ae048fb8ad2e3",
+      "purpose": "face_manifest"
+    },
+    {
+      "name": "face_thumbnails.zip",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 27153,
+      "sha256": "9038a36e46847cd1110cdbe719d359736cb3d6984fbe062d49f3f29b2c273cb1",
+      "purpose": "face_thumbnails"
+    }
+  ]
+}
