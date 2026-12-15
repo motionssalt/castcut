@@ -5,8 +5,8 @@
   "content_type": "irl",
   "created_at_epoch": 1797335750,
   "created_at": "2026-12-15T11:55:50Z",
-  "updated_at": "2026-12-15T12:23:50Z",
-  "updated_at_epoch": 1797337430,
+  "updated_at": "2026-12-15T12:24:33Z",
+  "updated_at_epoch": 1797337473,
   "expires_at_epoch": 1797422150,
   "state": "analyzing",
   "message": "",
@@ -27,9 +27,10 @@
     },
     "faces": {
       "name": "Faces",
-      "state": "queued",
-      "message": "Queued for analysis",
-      "updated_at": "2026-12-15T12:23:50Z"
+      "state": "running",
+      "message": "IRL faces analysis running",
+      "updated_at": "2026-12-15T12:24:33Z",
+      "percent": 10
     }
   },
   "release_tag": "castcut-job-1797335750973-83kb",
