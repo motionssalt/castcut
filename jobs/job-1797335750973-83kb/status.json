@@ -5,8 +5,8 @@
   "content_type": "irl",
   "created_at_epoch": 1797335750,
   "created_at": "2026-12-15T11:55:50Z",
-  "updated_at": "2026-12-15T12:32:43Z",
-  "updated_at_epoch": 1797337963,
+  "updated_at": "2026-12-15T12:33:23Z",
+  "updated_at_epoch": 1797338003,
   "expires_at_epoch": 1797422150,
   "state": "analyzing",
   "message": "",
@@ -31,6 +31,12 @@
       "message": "faces assets uploaded; waiting for scene",
       "updated_at": "2026-12-15T12:32:43Z",
       "percent": 100
+    },
+    "scene": {
+      "name": "Scene",
+      "state": "queued",
+      "message": "Queued for analysis",
+      "updated_at": "2026-12-15T12:33:23Z"
     }
   },
   "release_tag": "castcut-job-1797335750973-83kb",
