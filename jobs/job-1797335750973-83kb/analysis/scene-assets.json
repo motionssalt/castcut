@@ -1,0 +1,54 @@
+{
+  "content_type": "irl",
+  "assets": [
+    {
+      "name": "00_READ_THIS_FIRST.txt",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 5322,
+      "sha256": "31e1ea68500cbd3e244c99064e5c88136b54c237ebf6078fc20006bc3b9810a6",
+      "purpose": "instructions"
+    },
+    {
+      "name": "scene_index.json",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 116066,
+      "sha256": "373fad1c213630afa200c92bac00f83175efb360103d2f488f020ebb405d1730",
+      "purpose": "scene_index"
+    },
+    {
+      "name": "transcript.json",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 73796,
+      "sha256": "2900d324cfd51b3ac434dd3f944b0a32a57b3440368643c72796e8d8cc6bbb51",
+      "purpose": "transcript"
+    },
+    {
+      "name": "video_meta.json",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 509,
+      "sha256": "90350ddb1319eaed1e1cfb675d60f26615d465b0ca6d0877777e8e25ac9ea4e7",
+      "purpose": "video_metadata"
+    },
+    {
+      "name": "sheets.json",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 92114,
+      "sha256": "517b57164d4f5ad4a1668267c39dd8863267aca7626a180c158fbc55448502e8",
+      "purpose": "sheet_index"
+    },
+    {
+      "name": "screenshots.zip",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 37912754,
+      "sha256": "6706a8f8bf093db65efa38d61eb4c800d35619f76f065657a57e2aad1aa38d42",
+      "purpose": "screenshot_sheets"
+    },
+    {
+      "name": "agent_prompt.txt",
+      "release_tag": "castcut-job-1797335750973-83kb",
+      "size": 1658,
+      "sha256": "52c044b4ea28b6c023ef98bf7a837a4216254d2a2cd9e1bf679411e2908849ed",
+      "purpose": "short_prompt"
+    }
+  ]
+}
